@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1>{{ site.title }}</h1>
+  <p>I build data pipelines and dashboards from messy public and financial data. Each project here starts from the raw source, goes through tested models in dbt and Postgres, and ends in dashboards that are defined as code.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <ul class="project-list">
+    {% assign projects = site.projects | sort: "date" | reverse %}
+    {% for p in projects %}
+    <li>
+      <a href="{{ p.url }}">{{ p.title }}</a>
+      <p>{{ p.summary }}</p>
+      <span class="meta">{{ p.date | date: "%B %Y" }} · {{ p.tools }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

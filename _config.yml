@@ -1,0 +1,24 @@
+title: isaactonyloi
+description: Data projects on Kenyan public and financial data, from raw sources to tested models and dashboards.
+url: https://isaactony.github.io
+github: https://github.com/isaactony
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope: {type: projects}
+    values: {layout: project}
+  - scope: {path: ""}
+    values: {layout: default}
+
+exclude:
+  - README.md
+  - preview
