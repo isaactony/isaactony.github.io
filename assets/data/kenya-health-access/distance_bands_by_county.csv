@@ -1,0 +1,808 @@
+county_code,county_name,facility_kind,kind_order,band_order,distance_band,people
+1,Mombasa,Any public facility,1,0,Under 1 km,936771
+1,Mombasa,Any public facility,1,1,1 to 2 km,390177
+1,Mombasa,Any public facility,1,2,2 to 5 km,135743
+1,Mombasa,Health centre or hospital,2,0,Under 1 km,486473
+1,Mombasa,Health centre or hospital,2,1,1 to 2 km,512377
+1,Mombasa,Health centre or hospital,2,2,2 to 5 km,444395
+1,Mombasa,Health centre or hospital,2,3,5 to 10 km,19446
+1,Mombasa,Hospital,3,0,Under 1 km,262231
+1,Mombasa,Hospital,3,1,1 to 2 km,404237
+1,Mombasa,Hospital,3,2,2 to 5 km,688552
+1,Mombasa,Hospital,3,3,5 to 10 km,104305
+1,Mombasa,Hospital,3,4,10 to 20 km,3366
+2,Kwale,Any public facility,1,0,Under 1 km,187872
+2,Kwale,Any public facility,1,1,1 to 2 km,239438
+2,Kwale,Any public facility,1,2,2 to 5 km,428427
+2,Kwale,Any public facility,1,3,5 to 10 km,167369
+2,Kwale,Any public facility,1,4,10 to 20 km,27802
+2,Kwale,Any public facility,1,5,20 to 50 km,963
+2,Kwale,Health centre or hospital,2,0,Under 1 km,65851
+2,Kwale,Health centre or hospital,2,1,1 to 2 km,78227
+2,Kwale,Health centre or hospital,2,2,2 to 5 km,245248
+2,Kwale,Health centre or hospital,2,3,5 to 10 km,246161
+2,Kwale,Health centre or hospital,2,4,10 to 20 km,279765
+2,Kwale,Health centre or hospital,2,5,20 to 50 km,136245
+2,Kwale,Health centre or hospital,2,6,Over 50 km,375
+2,Kwale,Hospital,3,0,Under 1 km,23179
+2,Kwale,Hospital,3,1,1 to 2 km,19122
+2,Kwale,Hospital,3,2,2 to 5 km,57800
+2,Kwale,Hospital,3,3,5 to 10 km,129253
+2,Kwale,Hospital,3,4,10 to 20 km,446275
+2,Kwale,Hospital,3,5,20 to 50 km,352901
+2,Kwale,Hospital,3,6,Over 50 km,23343
+3,Kilifi,Any public facility,1,0,Under 1 km,418475
+3,Kilifi,Any public facility,1,1,1 to 2 km,531671
+3,Kilifi,Any public facility,1,2,2 to 5 km,653192
+3,Kilifi,Any public facility,1,3,5 to 10 km,130745
+3,Kilifi,Any public facility,1,4,10 to 20 km,8582
+3,Kilifi,Any public facility,1,5,20 to 50 km,2480
+3,Kilifi,Health centre or hospital,2,0,Under 1 km,176506
+3,Kilifi,Health centre or hospital,2,1,1 to 2 km,245625
+3,Kilifi,Health centre or hospital,2,2,2 to 5 km,510502
+3,Kilifi,Health centre or hospital,2,3,5 to 10 km,509981
+3,Kilifi,Health centre or hospital,2,4,10 to 20 km,243449
+3,Kilifi,Health centre or hospital,2,5,20 to 50 km,58532
+3,Kilifi,Health centre or hospital,2,6,Over 50 km,550
+3,Kilifi,Hospital,3,0,Under 1 km,99667
+3,Kilifi,Hospital,3,1,1 to 2 km,130199
+3,Kilifi,Hospital,3,2,2 to 5 km,244204
+3,Kilifi,Hospital,3,3,5 to 10 km,337776
+3,Kilifi,Hospital,3,4,10 to 20 km,658715
+3,Kilifi,Hospital,3,5,20 to 50 km,270921
+3,Kilifi,Hospital,3,6,Over 50 km,3662
+4,Tana River,Any public facility,1,0,Under 1 km,382191
+4,Tana River,Any public facility,1,1,1 to 2 km,99808
+4,Tana River,Any public facility,1,2,2 to 5 km,118058
+4,Tana River,Any public facility,1,3,5 to 10 km,75877
+4,Tana River,Any public facility,1,4,10 to 20 km,27696
+4,Tana River,Any public facility,1,5,20 to 50 km,15966
+4,Tana River,Any public facility,1,6,Over 50 km,2172
+4,Tana River,Health centre or hospital,2,0,Under 1 km,284774
+4,Tana River,Health centre or hospital,2,1,1 to 2 km,63290
+4,Tana River,Health centre or hospital,2,2,2 to 5 km,84500
+4,Tana River,Health centre or hospital,2,3,5 to 10 km,112401
+4,Tana River,Health centre or hospital,2,4,10 to 20 km,95360
+4,Tana River,Health centre or hospital,2,5,20 to 50 km,36804
+4,Tana River,Health centre or hospital,2,6,Over 50 km,44639
+4,Tana River,Hospital,3,0,Under 1 km,118963
+4,Tana River,Hospital,3,1,1 to 2 km,32556
+4,Tana River,Hospital,3,2,2 to 5 km,62874
+4,Tana River,Hospital,3,3,5 to 10 km,185893
+4,Tana River,Hospital,3,4,10 to 20 km,128671
+4,Tana River,Hospital,3,5,20 to 50 km,146596
+4,Tana River,Hospital,3,6,Over 50 km,46215
+5,Lamu,Any public facility,1,0,Under 1 km,40357
+5,Lamu,Any public facility,1,1,1 to 2 km,27840
+5,Lamu,Any public facility,1,2,2 to 5 km,60661
+5,Lamu,Any public facility,1,3,5 to 10 km,33608
+5,Lamu,Any public facility,1,4,10 to 20 km,7468
+5,Lamu,Any public facility,1,5,20 to 50 km,196
+5,Lamu,Health centre or hospital,2,0,Under 1 km,17871
+5,Lamu,Health centre or hospital,2,1,1 to 2 km,17547
+5,Lamu,Health centre or hospital,2,2,2 to 5 km,39695
+5,Lamu,Health centre or hospital,2,3,5 to 10 km,49888
+5,Lamu,Health centre or hospital,2,4,10 to 20 km,37935
+5,Lamu,Health centre or hospital,2,5,20 to 50 km,7193
+5,Lamu,Hospital,3,0,Under 1 km,9686
+5,Lamu,Hospital,3,1,1 to 2 km,11100
+5,Lamu,Hospital,3,2,2 to 5 km,26079
+5,Lamu,Hospital,3,3,5 to 10 km,37661
+5,Lamu,Hospital,3,4,10 to 20 km,55585
+5,Lamu,Hospital,3,5,20 to 50 km,29732
+5,Lamu,Hospital,3,6,Over 50 km,287
+6,Taita Taveta,Any public facility,1,0,Under 1 km,110598
+6,Taita Taveta,Any public facility,1,1,1 to 2 km,123644
+6,Taita Taveta,Any public facility,1,2,2 to 5 km,134264
+6,Taita Taveta,Any public facility,1,3,5 to 10 km,19723
+6,Taita Taveta,Any public facility,1,4,10 to 20 km,3569
+6,Taita Taveta,Any public facility,1,5,20 to 50 km,1683
+6,Taita Taveta,Any public facility,1,6,Over 50 km,6
+6,Taita Taveta,Health centre or hospital,2,0,Under 1 km,72654
+6,Taita Taveta,Health centre or hospital,2,1,1 to 2 km,89355
+6,Taita Taveta,Health centre or hospital,2,2,2 to 5 km,124178
+6,Taita Taveta,Health centre or hospital,2,3,5 to 10 km,78628
+6,Taita Taveta,Health centre or hospital,2,4,10 to 20 km,23239
+6,Taita Taveta,Health centre or hospital,2,5,20 to 50 km,5419
+6,Taita Taveta,Health centre or hospital,2,6,Over 50 km,14
+6,Taita Taveta,Hospital,3,0,Under 1 km,37722
+6,Taita Taveta,Hospital,3,1,1 to 2 km,51096
+6,Taita Taveta,Hospital,3,2,2 to 5 km,83794
+6,Taita Taveta,Hospital,3,3,5 to 10 km,92980
+6,Taita Taveta,Hospital,3,4,10 to 20 km,73096
+6,Taita Taveta,Hospital,3,5,20 to 50 km,52683
+6,Taita Taveta,Hospital,3,6,Over 50 km,2118
+7,Garissa,Any public facility,1,0,Under 1 km,390296
+7,Garissa,Any public facility,1,1,1 to 2 km,276411
+7,Garissa,Any public facility,1,2,2 to 5 km,268454
+7,Garissa,Any public facility,1,3,5 to 10 km,92735
+7,Garissa,Any public facility,1,4,10 to 20 km,78192
+7,Garissa,Any public facility,1,5,20 to 50 km,23716
+7,Garissa,Health centre or hospital,2,0,Under 1 km,262217
+7,Garissa,Health centre or hospital,2,1,1 to 2 km,283029
+7,Garissa,Health centre or hospital,2,2,2 to 5 km,175776
+7,Garissa,Health centre or hospital,2,3,5 to 10 km,136525
+7,Garissa,Health centre or hospital,2,4,10 to 20 km,187283
+7,Garissa,Health centre or hospital,2,5,20 to 50 km,83373
+7,Garissa,Health centre or hospital,2,6,Over 50 km,1602
+7,Garissa,Hospital,3,0,Under 1 km,151816
+7,Garissa,Hospital,3,1,1 to 2 km,267937
+7,Garissa,Hospital,3,2,2 to 5 km,165946
+7,Garissa,Hospital,3,3,5 to 10 km,107731
+7,Garissa,Hospital,3,4,10 to 20 km,81029
+7,Garissa,Hospital,3,5,20 to 50 km,342120
+7,Garissa,Hospital,3,6,Over 50 km,13226
+8,Wajir,Any public facility,1,0,Under 1 km,420380
+8,Wajir,Any public facility,1,1,1 to 2 km,140475
+8,Wajir,Any public facility,1,2,2 to 5 km,66182
+8,Wajir,Any public facility,1,3,5 to 10 km,94844
+8,Wajir,Any public facility,1,4,10 to 20 km,128067
+8,Wajir,Any public facility,1,5,20 to 50 km,57499
+8,Wajir,Health centre or hospital,2,0,Under 1 km,327270
+8,Wajir,Health centre or hospital,2,1,1 to 2 km,146574
+8,Wajir,Health centre or hospital,2,2,2 to 5 km,50148
+8,Wajir,Health centre or hospital,2,3,5 to 10 km,65172
+8,Wajir,Health centre or hospital,2,4,10 to 20 km,136858
+8,Wajir,Health centre or hospital,2,5,20 to 50 km,180641
+8,Wajir,Health centre or hospital,2,6,Over 50 km,784
+8,Wajir,Hospital,3,0,Under 1 km,163893
+8,Wajir,Hospital,3,1,1 to 2 km,133418
+8,Wajir,Hospital,3,2,2 to 5 km,62306
+8,Wajir,Hospital,3,3,5 to 10 km,25409
+8,Wajir,Hospital,3,4,10 to 20 km,62407
+8,Wajir,Hospital,3,5,20 to 50 km,309167
+8,Wajir,Hospital,3,6,Over 50 km,150845
+9,Mandera,Any public facility,1,0,Under 1 km,578261
+9,Mandera,Any public facility,1,1,1 to 2 km,228738
+9,Mandera,Any public facility,1,2,2 to 5 km,60135
+9,Mandera,Any public facility,1,3,5 to 10 km,65919
+9,Mandera,Any public facility,1,4,10 to 20 km,76907
+9,Mandera,Any public facility,1,5,20 to 50 km,15472
+9,Mandera,Health centre or hospital,2,0,Under 1 km,443169
+9,Mandera,Health centre or hospital,2,1,1 to 2 km,232465
+9,Mandera,Health centre or hospital,2,2,2 to 5 km,110945
+9,Mandera,Health centre or hospital,2,3,5 to 10 km,63599
+9,Mandera,Health centre or hospital,2,4,10 to 20 km,116762
+9,Mandera,Health centre or hospital,2,5,20 to 50 km,58492
+9,Mandera,Hospital,3,0,Under 1 km,223186
+9,Mandera,Hospital,3,1,1 to 2 km,179345
+9,Mandera,Hospital,3,2,2 to 5 km,89538
+9,Mandera,Hospital,3,3,5 to 10 km,41534
+9,Mandera,Hospital,3,4,10 to 20 km,130645
+9,Mandera,Hospital,3,5,20 to 50 km,332745
+9,Mandera,Hospital,3,6,Over 50 km,28440
+10,Marsabit,Any public facility,1,0,Under 1 km,306272
+10,Marsabit,Any public facility,1,1,1 to 2 km,90257
+10,Marsabit,Any public facility,1,2,2 to 5 km,58757
+10,Marsabit,Any public facility,1,3,5 to 10 km,46377
+10,Marsabit,Any public facility,1,4,10 to 20 km,72778
+10,Marsabit,Any public facility,1,5,20 to 50 km,40504
+10,Marsabit,Any public facility,1,6,Over 50 km,1574
+10,Marsabit,Health centre or hospital,2,0,Under 1 km,145537
+10,Marsabit,Health centre or hospital,2,1,1 to 2 km,117977
+10,Marsabit,Health centre or hospital,2,2,2 to 5 km,102409
+10,Marsabit,Health centre or hospital,2,3,5 to 10 km,50389
+10,Marsabit,Health centre or hospital,2,4,10 to 20 km,41679
+10,Marsabit,Health centre or hospital,2,5,20 to 50 km,139421
+10,Marsabit,Health centre or hospital,2,6,Over 50 km,19107
+10,Marsabit,Hospital,3,0,Under 1 km,78269
+10,Marsabit,Hospital,3,1,1 to 2 km,95444
+10,Marsabit,Hospital,3,2,2 to 5 km,66062
+10,Marsabit,Hospital,3,3,5 to 10 km,42509
+10,Marsabit,Hospital,3,4,10 to 20 km,32581
+10,Marsabit,Hospital,3,5,20 to 50 km,175041
+10,Marsabit,Hospital,3,6,Over 50 km,126611
+11,Isiolo,Any public facility,1,0,Under 1 km,273428
+11,Isiolo,Any public facility,1,1,1 to 2 km,70003
+11,Isiolo,Any public facility,1,2,2 to 5 km,21034
+11,Isiolo,Any public facility,1,3,5 to 10 km,15325
+11,Isiolo,Any public facility,1,4,10 to 20 km,20253
+11,Isiolo,Any public facility,1,5,20 to 50 km,6824
+11,Isiolo,Any public facility,1,6,Over 50 km,50
+11,Isiolo,Health centre or hospital,2,0,Under 1 km,124597
+11,Isiolo,Health centre or hospital,2,1,1 to 2 km,102786
+11,Isiolo,Health centre or hospital,2,2,2 to 5 km,66844
+11,Isiolo,Health centre or hospital,2,3,5 to 10 km,18402
+11,Isiolo,Health centre or hospital,2,4,10 to 20 km,34725
+11,Isiolo,Health centre or hospital,2,5,20 to 50 km,58487
+11,Isiolo,Health centre or hospital,2,6,Over 50 km,1075
+11,Isiolo,Hospital,3,0,Under 1 km,59421
+11,Isiolo,Hospital,3,1,1 to 2 km,71452
+11,Isiolo,Hospital,3,2,2 to 5 km,62214
+11,Isiolo,Hospital,3,3,5 to 10 km,5565
+11,Isiolo,Hospital,3,4,10 to 20 km,15976
+11,Isiolo,Hospital,3,5,20 to 50 km,118198
+11,Isiolo,Hospital,3,6,Over 50 km,74089
+12,Meru,Any public facility,1,0,Under 1 km,543684
+12,Meru,Any public facility,1,1,1 to 2 km,670245
+12,Meru,Any public facility,1,2,2 to 5 km,467957
+12,Meru,Any public facility,1,3,5 to 10 km,28971
+12,Meru,Any public facility,1,4,10 to 20 km,2373
+12,Meru,Any public facility,1,5,20 to 50 km,30
+12,Meru,Health centre or hospital,2,0,Under 1 km,216174
+12,Meru,Health centre or hospital,2,1,1 to 2 km,340942
+12,Meru,Health centre or hospital,2,2,2 to 5 km,795013
+12,Meru,Health centre or hospital,2,3,5 to 10 km,308800
+12,Meru,Health centre or hospital,2,4,10 to 20 km,50894
+12,Meru,Health centre or hospital,2,5,20 to 50 km,1437
+12,Meru,Hospital,3,0,Under 1 km,132539
+12,Meru,Hospital,3,1,1 to 2 km,199760
+12,Meru,Hospital,3,2,2 to 5 km,636175
+12,Meru,Hospital,3,3,5 to 10 km,583108
+12,Meru,Hospital,3,4,10 to 20 km,159194
+12,Meru,Hospital,3,5,20 to 50 km,2483
+13,Tharaka-Nithi,Any public facility,1,0,Under 1 km,121603
+13,Tharaka-Nithi,Any public facility,1,1,1 to 2 km,140195
+13,Tharaka-Nithi,Any public facility,1,2,2 to 5 km,128526
+13,Tharaka-Nithi,Any public facility,1,3,5 to 10 km,18531
+13,Tharaka-Nithi,Any public facility,1,4,10 to 20 km,931
+13,Tharaka-Nithi,Any public facility,1,5,20 to 50 km,11
+13,Tharaka-Nithi,Health centre or hospital,2,0,Under 1 km,44775
+13,Tharaka-Nithi,Health centre or hospital,2,1,1 to 2 km,83132
+13,Tharaka-Nithi,Health centre or hospital,2,2,2 to 5 km,149534
+13,Tharaka-Nithi,Health centre or hospital,2,3,5 to 10 km,102109
+13,Tharaka-Nithi,Health centre or hospital,2,4,10 to 20 km,28493
+13,Tharaka-Nithi,Health centre or hospital,2,5,20 to 50 km,1754
+13,Tharaka-Nithi,Hospital,3,0,Under 1 km,19436
+13,Tharaka-Nithi,Hospital,3,1,1 to 2 km,28691
+13,Tharaka-Nithi,Hospital,3,2,2 to 5 km,130439
+13,Tharaka-Nithi,Hospital,3,3,5 to 10 km,154018
+13,Tharaka-Nithi,Hospital,3,4,10 to 20 km,68560
+13,Tharaka-Nithi,Hospital,3,5,20 to 50 km,8653
+14,Embu,Any public facility,1,0,Under 1 km,208857
+14,Embu,Any public facility,1,1,1 to 2 km,211537
+14,Embu,Any public facility,1,2,2 to 5 km,236289
+14,Embu,Any public facility,1,3,5 to 10 km,26793
+14,Embu,Any public facility,1,4,10 to 20 km,1
+14,Embu,Any public facility,1,5,20 to 50 km,3
+14,Embu,Health centre or hospital,2,0,Under 1 km,64254
+14,Embu,Health centre or hospital,2,1,1 to 2 km,99384
+14,Embu,Health centre or hospital,2,2,2 to 5 km,274080
+14,Embu,Health centre or hospital,2,3,5 to 10 km,190273
+14,Embu,Health centre or hospital,2,4,10 to 20 km,55485
+14,Embu,Health centre or hospital,2,5,20 to 50 km,3
+14,Embu,Hospital,3,0,Under 1 km,39772
+14,Embu,Hospital,3,1,1 to 2 km,45716
+14,Embu,Hospital,3,2,2 to 5 km,148913
+14,Embu,Hospital,3,3,5 to 10 km,246940
+14,Embu,Hospital,3,4,10 to 20 km,163477
+14,Embu,Hospital,3,5,20 to 50 km,38661
+15,Kitui,Any public facility,1,0,Under 1 km,223641
+15,Kitui,Any public facility,1,1,1 to 2 km,320025
+15,Kitui,Any public facility,1,2,2 to 5 km,564967
+15,Kitui,Any public facility,1,3,5 to 10 km,127910
+15,Kitui,Any public facility,1,4,10 to 20 km,8090
+15,Kitui,Any public facility,1,5,20 to 50 km,829
+15,Kitui,Any public facility,1,6,Over 50 km,28
+15,Kitui,Health centre or hospital,2,0,Under 1 km,71397
+15,Kitui,Health centre or hospital,2,1,1 to 2 km,83070
+15,Kitui,Health centre or hospital,2,2,2 to 5 km,350780
+15,Kitui,Health centre or hospital,2,3,5 to 10 km,503835
+15,Kitui,Health centre or hospital,2,4,10 to 20 km,208728
+15,Kitui,Health centre or hospital,2,5,20 to 50 km,27500
+15,Kitui,Health centre or hospital,2,6,Over 50 km,181
+15,Kitui,Hospital,3,0,Under 1 km,45655
+15,Kitui,Hospital,3,1,1 to 2 km,39955
+15,Kitui,Hospital,3,2,2 to 5 km,146420
+15,Kitui,Hospital,3,3,5 to 10 km,316558
+15,Kitui,Hospital,3,4,10 to 20 km,450190
+15,Kitui,Hospital,3,5,20 to 50 km,245817
+15,Kitui,Hospital,3,6,Over 50 km,896
+16,Machakos,Any public facility,1,0,Under 1 km,393435
+16,Machakos,Any public facility,1,1,1 to 2 km,539707
+16,Machakos,Any public facility,1,2,2 to 5 km,706226
+16,Machakos,Any public facility,1,3,5 to 10 km,106891
+16,Machakos,Any public facility,1,4,10 to 20 km,2848
+16,Machakos,Health centre or hospital,2,0,Under 1 km,135863
+16,Machakos,Health centre or hospital,2,1,1 to 2 km,240098
+16,Machakos,Health centre or hospital,2,2,2 to 5 km,781105
+16,Machakos,Health centre or hospital,2,3,5 to 10 km,502100
+16,Machakos,Health centre or hospital,2,4,10 to 20 km,89941
+16,Machakos,Health centre or hospital,2,5,20 to 50 km,1
+16,Machakos,Hospital,3,0,Under 1 km,42330
+16,Machakos,Hospital,3,1,1 to 2 km,46395
+16,Machakos,Hospital,3,2,2 to 5 km,213400
+16,Machakos,Hospital,3,3,5 to 10 km,638966
+16,Machakos,Hospital,3,4,10 to 20 km,653211
+16,Machakos,Hospital,3,5,20 to 50 km,154803
+17,Makueni,Any public facility,1,0,Under 1 km,194135
+17,Makueni,Any public facility,1,1,1 to 2 km,295669
+17,Makueni,Any public facility,1,2,2 to 5 km,530261
+17,Makueni,Any public facility,1,3,5 to 10 km,65641
+17,Makueni,Any public facility,1,4,10 to 20 km,1367
+17,Makueni,Any public facility,1,5,20 to 50 km,92
+17,Makueni,Health centre or hospital,2,0,Under 1 km,81329
+17,Makueni,Health centre or hospital,2,1,1 to 2 km,99274
+17,Makueni,Health centre or hospital,2,2,2 to 5 km,389086
+17,Makueni,Health centre or hospital,2,3,5 to 10 km,397106
+17,Makueni,Health centre or hospital,2,4,10 to 20 km,118949
+17,Makueni,Health centre or hospital,2,5,20 to 50 km,1423
+17,Makueni,Hospital,3,0,Under 1 km,46029
+17,Makueni,Hospital,3,1,1 to 2 km,49890
+17,Makueni,Hospital,3,2,2 to 5 km,166989
+17,Makueni,Hospital,3,3,5 to 10 km,351746
+17,Makueni,Hospital,3,4,10 to 20 km,370673
+17,Makueni,Hospital,3,5,20 to 50 km,101838
+18,Nyandarua,Any public facility,1,0,Under 1 km,111792
+18,Nyandarua,Any public facility,1,1,1 to 2 km,176572
+18,Nyandarua,Any public facility,1,2,2 to 5 km,359306
+18,Nyandarua,Any public facility,1,3,5 to 10 km,30091
+18,Nyandarua,Any public facility,1,4,10 to 20 km,4
+18,Nyandarua,Health centre or hospital,2,0,Under 1 km,59810
+18,Nyandarua,Health centre or hospital,2,1,1 to 2 km,93324
+18,Nyandarua,Health centre or hospital,2,2,2 to 5 km,336601
+18,Nyandarua,Health centre or hospital,2,3,5 to 10 km,176426
+18,Nyandarua,Health centre or hospital,2,4,10 to 20 km,11603
+18,Nyandarua,Hospital,3,0,Under 1 km,15283
+18,Nyandarua,Hospital,3,1,1 to 2 km,16962
+18,Nyandarua,Hospital,3,2,2 to 5 km,79323
+18,Nyandarua,Hospital,3,3,5 to 10 km,192936
+18,Nyandarua,Hospital,3,4,10 to 20 km,340531
+18,Nyandarua,Hospital,3,5,20 to 50 km,32729
+19,Nyeri,Any public facility,1,0,Under 1 km,271169
+19,Nyeri,Any public facility,1,1,1 to 2 km,324654
+19,Nyeri,Any public facility,1,2,2 to 5 km,192999
+19,Nyeri,Any public facility,1,3,5 to 10 km,21311
+19,Nyeri,Any public facility,1,4,10 to 20 km,758
+19,Nyeri,Any public facility,1,5,20 to 50 km,14
+19,Nyeri,Health centre or hospital,2,0,Under 1 km,98720
+19,Nyeri,Health centre or hospital,2,1,1 to 2 km,174226
+19,Nyeri,Health centre or hospital,2,2,2 to 5 km,410458
+19,Nyeri,Health centre or hospital,2,3,5 to 10 km,103639
+19,Nyeri,Health centre or hospital,2,4,10 to 20 km,23835
+19,Nyeri,Health centre or hospital,2,5,20 to 50 km,26
+19,Nyeri,Hospital,3,0,Under 1 km,52103
+19,Nyeri,Hospital,3,1,1 to 2 km,95231
+19,Nyeri,Hospital,3,2,2 to 5 km,234339
+19,Nyeri,Hospital,3,3,5 to 10 km,250999
+19,Nyeri,Hospital,3,4,10 to 20 km,111699
+19,Nyeri,Hospital,3,5,20 to 50 km,66534
+20,Kirinyaga,Any public facility,1,0,Under 1 km,339524
+20,Kirinyaga,Any public facility,1,1,1 to 2 km,381194
+20,Kirinyaga,Any public facility,1,2,2 to 5 km,224055
+20,Kirinyaga,Any public facility,1,3,5 to 10 km,1528
+20,Kirinyaga,Any public facility,1,4,10 to 20 km,6
+20,Kirinyaga,Any public facility,1,5,20 to 50 km,3
+20,Kirinyaga,Health centre or hospital,2,0,Under 1 km,129865
+20,Kirinyaga,Health centre or hospital,2,1,1 to 2 km,230806
+20,Kirinyaga,Health centre or hospital,2,2,2 to 5 km,476402
+20,Kirinyaga,Health centre or hospital,2,3,5 to 10 km,109223
+20,Kirinyaga,Health centre or hospital,2,4,10 to 20 km,7
+20,Kirinyaga,Health centre or hospital,2,5,20 to 50 km,6
+20,Kirinyaga,Hospital,3,0,Under 1 km,45895
+20,Kirinyaga,Hospital,3,1,1 to 2 km,80834
+20,Kirinyaga,Hospital,3,2,2 to 5 km,268764
+20,Kirinyaga,Hospital,3,3,5 to 10 km,484274
+20,Kirinyaga,Hospital,3,4,10 to 20 km,66533
+20,Kirinyaga,Hospital,3,5,20 to 50 km,9
+21,Murang'a,Any public facility,1,0,Under 1 km,320391
+21,Murang'a,Any public facility,1,1,1 to 2 km,487080
+21,Murang'a,Any public facility,1,2,2 to 5 km,329107
+21,Murang'a,Any public facility,1,3,5 to 10 km,4223
+21,Murang'a,Any public facility,1,4,10 to 20 km,3
+21,Murang'a,Health centre or hospital,2,0,Under 1 km,76475
+21,Murang'a,Health centre or hospital,2,1,1 to 2 km,166393
+21,Murang'a,Health centre or hospital,2,2,2 to 5 km,584270
+21,Murang'a,Health centre or hospital,2,3,5 to 10 km,310632
+21,Murang'a,Health centre or hospital,2,4,10 to 20 km,3034
+21,Murang'a,Hospital,3,0,Under 1 km,41189
+21,Murang'a,Hospital,3,1,1 to 2 km,84142
+21,Murang'a,Hospital,3,2,2 to 5 km,339940
+21,Murang'a,Hospital,3,3,5 to 10 km,465815
+21,Murang'a,Hospital,3,4,10 to 20 km,209661
+21,Murang'a,Hospital,3,5,20 to 50 km,57
+22,Kiambu,Any public facility,1,0,Under 1 km,1284396
+22,Kiambu,Any public facility,1,1,1 to 2 km,1255027
+22,Kiambu,Any public facility,1,2,2 to 5 km,627936
+22,Kiambu,Any public facility,1,3,5 to 10 km,9073
+22,Kiambu,Health centre or hospital,2,0,Under 1 km,591076
+22,Kiambu,Health centre or hospital,2,1,1 to 2 km,998985
+22,Kiambu,Health centre or hospital,2,2,2 to 5 km,1430860
+22,Kiambu,Health centre or hospital,2,3,5 to 10 km,152709
+22,Kiambu,Health centre or hospital,2,4,10 to 20 km,2802
+22,Kiambu,Hospital,3,0,Under 1 km,298639
+22,Kiambu,Hospital,3,1,1 to 2 km,544435
+22,Kiambu,Hospital,3,2,2 to 5 km,1486824
+22,Kiambu,Hospital,3,3,5 to 10 km,728796
+22,Kiambu,Hospital,3,4,10 to 20 km,117307
+22,Kiambu,Hospital,3,5,20 to 50 km,432
+23,Turkana,Any public facility,1,0,Under 1 km,347043
+23,Turkana,Any public facility,1,1,1 to 2 km,179751
+23,Turkana,Any public facility,1,2,2 to 5 km,247044
+23,Turkana,Any public facility,1,3,5 to 10 km,145313
+23,Turkana,Any public facility,1,4,10 to 20 km,115948
+23,Turkana,Any public facility,1,5,20 to 50 km,30821
+23,Turkana,Any public facility,1,6,Over 50 km,5
+23,Turkana,Health centre or hospital,2,0,Under 1 km,195671
+23,Turkana,Health centre or hospital,2,1,1 to 2 km,160636
+23,Turkana,Health centre or hospital,2,2,2 to 5 km,245591
+23,Turkana,Health centre or hospital,2,3,5 to 10 km,82750
+23,Turkana,Health centre or hospital,2,4,10 to 20 km,172460
+23,Turkana,Health centre or hospital,2,5,20 to 50 km,204148
+23,Turkana,Health centre or hospital,2,6,Over 50 km,4669
+23,Turkana,Hospital,3,0,Under 1 km,110865
+23,Turkana,Hospital,3,1,1 to 2 km,117910
+23,Turkana,Hospital,3,2,2 to 5 km,215306
+23,Turkana,Hospital,3,3,5 to 10 km,43323
+23,Turkana,Hospital,3,4,10 to 20 km,133709
+23,Turkana,Hospital,3,5,20 to 50 km,266617
+23,Turkana,Hospital,3,6,Over 50 km,178193
+24,West Pokot,Any public facility,1,0,Under 1 km,127997
+24,West Pokot,Any public facility,1,1,1 to 2 km,145536
+24,West Pokot,Any public facility,1,2,2 to 5 km,355118
+24,West Pokot,Any public facility,1,3,5 to 10 km,97957
+24,West Pokot,Any public facility,1,4,10 to 20 km,4092
+24,West Pokot,Any public facility,1,5,20 to 50 km,131
+24,West Pokot,Health centre or hospital,2,0,Under 1 km,30827
+24,West Pokot,Health centre or hospital,2,1,1 to 2 km,43124
+24,West Pokot,Health centre or hospital,2,2,2 to 5 km,171111
+24,West Pokot,Health centre or hospital,2,3,5 to 10 km,243432
+24,West Pokot,Health centre or hospital,2,4,10 to 20 km,201105
+24,West Pokot,Health centre or hospital,2,5,20 to 50 km,41232
+24,West Pokot,Hospital,3,0,Under 1 km,22121
+24,West Pokot,Hospital,3,1,1 to 2 km,26988
+24,West Pokot,Hospital,3,2,2 to 5 km,111933
+24,West Pokot,Hospital,3,3,5 to 10 km,153812
+24,West Pokot,Hospital,3,4,10 to 20 km,254100
+24,West Pokot,Hospital,3,5,20 to 50 km,148716
+24,West Pokot,Hospital,3,6,Over 50 km,13161
+25,Samburu,Any public facility,1,0,Under 1 km,141922
+25,Samburu,Any public facility,1,1,1 to 2 km,71537
+25,Samburu,Any public facility,1,2,2 to 5 km,100323
+25,Samburu,Any public facility,1,3,5 to 10 km,53834
+25,Samburu,Any public facility,1,4,10 to 20 km,25986
+25,Samburu,Any public facility,1,5,20 to 50 km,2997
+25,Samburu,Health centre or hospital,2,0,Under 1 km,94242
+25,Samburu,Health centre or hospital,2,1,1 to 2 km,44000
+25,Samburu,Health centre or hospital,2,2,2 to 5 km,45088
+25,Samburu,Health centre or hospital,2,3,5 to 10 km,68153
+25,Samburu,Health centre or hospital,2,4,10 to 20 km,96338
+25,Samburu,Health centre or hospital,2,5,20 to 50 km,48763
+25,Samburu,Health centre or hospital,2,6,Over 50 km,15
+25,Samburu,Hospital,3,0,Under 1 km,69796
+25,Samburu,Hospital,3,1,1 to 2 km,36100
+25,Samburu,Hospital,3,2,2 to 5 km,32080
+25,Samburu,Hospital,3,3,5 to 10 km,31320
+25,Samburu,Hospital,3,4,10 to 20 km,80898
+25,Samburu,Hospital,3,5,20 to 50 km,135446
+25,Samburu,Hospital,3,6,Over 50 km,10959
+26,Trans Nzoia,Any public facility,1,0,Under 1 km,233627
+26,Trans Nzoia,Any public facility,1,1,1 to 2 km,287593
+26,Trans Nzoia,Any public facility,1,2,2 to 5 km,543431
+26,Trans Nzoia,Any public facility,1,3,5 to 10 km,73745
+26,Trans Nzoia,Any public facility,1,4,10 to 20 km,53
+26,Trans Nzoia,Health centre or hospital,2,0,Under 1 km,77863
+26,Trans Nzoia,Health centre or hospital,2,1,1 to 2 km,111663
+26,Trans Nzoia,Health centre or hospital,2,2,2 to 5 km,558802
+26,Trans Nzoia,Health centre or hospital,2,3,5 to 10 km,364614
+26,Trans Nzoia,Health centre or hospital,2,4,10 to 20 km,25453
+26,Trans Nzoia,Health centre or hospital,2,5,20 to 50 km,54
+26,Trans Nzoia,Hospital,3,0,Under 1 km,46495
+26,Trans Nzoia,Hospital,3,1,1 to 2 km,58642
+26,Trans Nzoia,Hospital,3,2,2 to 5 km,290426
+26,Trans Nzoia,Hospital,3,3,5 to 10 km,515106
+26,Trans Nzoia,Hospital,3,4,10 to 20 km,222794
+26,Trans Nzoia,Hospital,3,5,20 to 50 km,4985
+27,Uasin Gishu,Any public facility,1,0,Under 1 km,408648
+27,Uasin Gishu,Any public facility,1,1,1 to 2 km,447259
+27,Uasin Gishu,Any public facility,1,2,2 to 5 km,524885
+27,Uasin Gishu,Any public facility,1,3,5 to 10 km,9428
+27,Uasin Gishu,Health centre or hospital,2,0,Under 1 km,196275
+27,Uasin Gishu,Health centre or hospital,2,1,1 to 2 km,178887
+27,Uasin Gishu,Health centre or hospital,2,2,2 to 5 km,535580
+27,Uasin Gishu,Health centre or hospital,2,3,5 to 10 km,461854
+27,Uasin Gishu,Health centre or hospital,2,4,10 to 20 km,17624
+27,Uasin Gishu,Hospital,3,0,Under 1 km,69808
+27,Uasin Gishu,Hospital,3,1,1 to 2 km,95470
+27,Uasin Gishu,Hospital,3,2,2 to 5 km,351920
+27,Uasin Gishu,Hospital,3,3,5 to 10 km,506685
+27,Uasin Gishu,Hospital,3,4,10 to 20 km,344239
+27,Uasin Gishu,Hospital,3,5,20 to 50 km,22099
+28,Elgeyo-Marakwet,Any public facility,1,0,Under 1 km,145086
+28,Elgeyo-Marakwet,Any public facility,1,1,1 to 2 km,201454
+28,Elgeyo-Marakwet,Any public facility,1,2,2 to 5 km,165633
+28,Elgeyo-Marakwet,Any public facility,1,3,5 to 10 km,588
+28,Elgeyo-Marakwet,Health centre or hospital,2,0,Under 1 km,57141
+28,Elgeyo-Marakwet,Health centre or hospital,2,1,1 to 2 km,83941
+28,Elgeyo-Marakwet,Health centre or hospital,2,2,2 to 5 km,231582
+28,Elgeyo-Marakwet,Health centre or hospital,2,3,5 to 10 km,137827
+28,Elgeyo-Marakwet,Health centre or hospital,2,4,10 to 20 km,2270
+28,Elgeyo-Marakwet,Hospital,3,0,Under 1 km,27128
+28,Elgeyo-Marakwet,Hospital,3,1,1 to 2 km,28328
+28,Elgeyo-Marakwet,Hospital,3,2,2 to 5 km,85751
+28,Elgeyo-Marakwet,Hospital,3,3,5 to 10 km,182048
+28,Elgeyo-Marakwet,Hospital,3,4,10 to 20 km,154323
+28,Elgeyo-Marakwet,Hospital,3,5,20 to 50 km,35183
+29,Nandi,Any public facility,1,0,Under 1 km,228490
+29,Nandi,Any public facility,1,1,1 to 2 km,362956
+29,Nandi,Any public facility,1,2,2 to 5 km,400743
+29,Nandi,Any public facility,1,3,5 to 10 km,12860
+29,Nandi,Health centre or hospital,2,0,Under 1 km,75319
+29,Nandi,Health centre or hospital,2,1,1 to 2 km,120512
+29,Nandi,Health centre or hospital,2,2,2 to 5 km,504575
+29,Nandi,Health centre or hospital,2,3,5 to 10 km,292753
+29,Nandi,Health centre or hospital,2,4,10 to 20 km,11891
+29,Nandi,Hospital,3,0,Under 1 km,27446
+29,Nandi,Hospital,3,1,1 to 2 km,31876
+29,Nandi,Hospital,3,2,2 to 5 km,151197
+29,Nandi,Hospital,3,3,5 to 10 km,350339
+29,Nandi,Hospital,3,4,10 to 20 km,434159
+29,Nandi,Hospital,3,5,20 to 50 km,10033
+30,Baringo,Any public facility,1,0,Under 1 km,192636
+30,Baringo,Any public facility,1,1,1 to 2 km,210502
+30,Baringo,Any public facility,1,2,2 to 5 km,283377
+30,Baringo,Any public facility,1,3,5 to 10 km,63624
+30,Baringo,Any public facility,1,4,10 to 20 km,7370
+30,Baringo,Any public facility,1,5,20 to 50 km,27
+30,Baringo,Health centre or hospital,2,0,Under 1 km,75480
+30,Baringo,Health centre or hospital,2,1,1 to 2 km,78830
+30,Baringo,Health centre or hospital,2,2,2 to 5 km,199202
+30,Baringo,Health centre or hospital,2,3,5 to 10 km,224465
+30,Baringo,Health centre or hospital,2,4,10 to 20 km,169660
+30,Baringo,Health centre or hospital,2,5,20 to 50 km,9899
+30,Baringo,Hospital,3,0,Under 1 km,43964
+30,Baringo,Hospital,3,1,1 to 2 km,38521
+30,Baringo,Hospital,3,2,2 to 5 km,71701
+30,Baringo,Hospital,3,3,5 to 10 km,143640
+30,Baringo,Hospital,3,4,10 to 20 km,258958
+30,Baringo,Hospital,3,5,20 to 50 km,194611
+30,Baringo,Hospital,3,6,Over 50 km,6142
+31,Laikipia,Any public facility,1,0,Under 1 km,125718
+31,Laikipia,Any public facility,1,1,1 to 2 km,129179
+31,Laikipia,Any public facility,1,2,2 to 5 km,283581
+31,Laikipia,Any public facility,1,3,5 to 10 km,79887
+31,Laikipia,Any public facility,1,4,10 to 20 km,8792
+31,Laikipia,Any public facility,1,5,20 to 50 km,305
+31,Laikipia,Health centre or hospital,2,0,Under 1 km,57171
+31,Laikipia,Health centre or hospital,2,1,1 to 2 km,52033
+31,Laikipia,Health centre or hospital,2,2,2 to 5 km,121093
+31,Laikipia,Health centre or hospital,2,3,5 to 10 km,177780
+31,Laikipia,Health centre or hospital,2,4,10 to 20 km,176007
+31,Laikipia,Health centre or hospital,2,5,20 to 50 km,43379
+31,Laikipia,Hospital,3,0,Under 1 km,31735
+31,Laikipia,Hospital,3,1,1 to 2 km,34320
+31,Laikipia,Hospital,3,2,2 to 5 km,53516
+31,Laikipia,Hospital,3,3,5 to 10 km,55792
+31,Laikipia,Hospital,3,4,10 to 20 km,99631
+31,Laikipia,Hospital,3,5,20 to 50 km,331400
+31,Laikipia,Hospital,3,6,Over 50 km,21068
+32,Nakuru,Any public facility,1,0,Under 1 km,857161
+32,Nakuru,Any public facility,1,1,1 to 2 km,678874
+32,Nakuru,Any public facility,1,2,2 to 5 km,990309
+32,Nakuru,Any public facility,1,3,5 to 10 km,121650
+32,Nakuru,Any public facility,1,4,10 to 20 km,665
+32,Nakuru,Health centre or hospital,2,0,Under 1 km,382870
+32,Nakuru,Health centre or hospital,2,1,1 to 2 km,413636
+32,Nakuru,Health centre or hospital,2,2,2 to 5 km,887369
+32,Nakuru,Health centre or hospital,2,3,5 to 10 km,739617
+32,Nakuru,Health centre or hospital,2,4,10 to 20 km,224779
+32,Nakuru,Health centre or hospital,2,5,20 to 50 km,388
+32,Nakuru,Hospital,3,0,Under 1 km,112091
+32,Nakuru,Hospital,3,1,1 to 2 km,180794
+32,Nakuru,Hospital,3,2,2 to 5 km,575258
+32,Nakuru,Hospital,3,3,5 to 10 km,701946
+32,Nakuru,Hospital,3,4,10 to 20 km,760860
+32,Nakuru,Hospital,3,5,20 to 50 km,317711
+33,Narok,Any public facility,1,0,Under 1 km,168590
+33,Narok,Any public facility,1,1,1 to 2 km,277293
+33,Narok,Any public facility,1,2,2 to 5 km,617771
+33,Narok,Any public facility,1,3,5 to 10 km,352131
+33,Narok,Any public facility,1,4,10 to 20 km,34651
+33,Narok,Any public facility,1,5,20 to 50 km,276
+33,Narok,Health centre or hospital,2,0,Under 1 km,74273
+33,Narok,Health centre or hospital,2,1,1 to 2 km,109671
+33,Narok,Health centre or hospital,2,2,2 to 5 km,342782
+33,Narok,Health centre or hospital,2,3,5 to 10 km,513016
+33,Narok,Health centre or hospital,2,4,10 to 20 km,360504
+33,Narok,Health centre or hospital,2,5,20 to 50 km,50465
+33,Narok,Hospital,3,0,Under 1 km,35952
+33,Narok,Hospital,3,1,1 to 2 km,56157
+33,Narok,Hospital,3,2,2 to 5 km,93240
+33,Narok,Hospital,3,3,5 to 10 km,183247
+33,Narok,Hospital,3,4,10 to 20 km,502031
+33,Narok,Hospital,3,5,20 to 50 km,451621
+33,Narok,Hospital,3,6,Over 50 km,128464
+34,Kajiado,Any public facility,1,0,Under 1 km,412781
+34,Kajiado,Any public facility,1,1,1 to 2 km,352759
+34,Kajiado,Any public facility,1,2,2 to 5 km,532562
+34,Kajiado,Any public facility,1,3,5 to 10 km,211772
+34,Kajiado,Any public facility,1,4,10 to 20 km,45671
+34,Kajiado,Any public facility,1,5,20 to 50 km,661
+34,Kajiado,Health centre or hospital,2,0,Under 1 km,247534
+34,Kajiado,Health centre or hospital,2,1,1 to 2 km,311380
+34,Kajiado,Health centre or hospital,2,2,2 to 5 km,487969
+34,Kajiado,Health centre or hospital,2,3,5 to 10 km,254596
+34,Kajiado,Health centre or hospital,2,4,10 to 20 km,165742
+34,Kajiado,Health centre or hospital,2,5,20 to 50 km,88821
+34,Kajiado,Health centre or hospital,2,6,Over 50 km,164
+34,Kajiado,Hospital,3,0,Under 1 km,57443
+34,Kajiado,Hospital,3,1,1 to 2 km,78583
+34,Kajiado,Hospital,3,2,2 to 5 km,241241
+34,Kajiado,Hospital,3,3,5 to 10 km,369471
+34,Kajiado,Hospital,3,4,10 to 20 km,374870
+34,Kajiado,Hospital,3,5,20 to 50 km,294866
+34,Kajiado,Hospital,3,6,Over 50 km,139730
+35,Kericho,Any public facility,1,0,Under 1 km,295562
+35,Kericho,Any public facility,1,1,1 to 2 km,446254
+35,Kericho,Any public facility,1,2,2 to 5 km,273602
+35,Kericho,Any public facility,1,3,5 to 10 km,3206
+35,Kericho,Health centre or hospital,2,0,Under 1 km,90581
+35,Kericho,Health centre or hospital,2,1,1 to 2 km,127174
+35,Kericho,Health centre or hospital,2,2,2 to 5 km,456535
+35,Kericho,Health centre or hospital,2,3,5 to 10 km,315689
+35,Kericho,Health centre or hospital,2,4,10 to 20 km,28646
+35,Kericho,Hospital,3,0,Under 1 km,54722
+35,Kericho,Hospital,3,1,1 to 2 km,69758
+35,Kericho,Hospital,3,2,2 to 5 km,272907
+35,Kericho,Hospital,3,3,5 to 10 km,469441
+35,Kericho,Hospital,3,4,10 to 20 km,148121
+35,Kericho,Hospital,3,5,20 to 50 km,3675
+36,Bomet,Any public facility,1,0,Under 1 km,257449
+36,Bomet,Any public facility,1,1,1 to 2 km,442423
+36,Bomet,Any public facility,1,2,2 to 5 km,309328
+36,Bomet,Any public facility,1,3,5 to 10 km,1221
+36,Bomet,Health centre or hospital,2,0,Under 1 km,61214
+36,Bomet,Health centre or hospital,2,1,1 to 2 km,122171
+36,Bomet,Health centre or hospital,2,2,2 to 5 km,507431
+36,Bomet,Health centre or hospital,2,3,5 to 10 km,312587
+36,Bomet,Health centre or hospital,2,4,10 to 20 km,7018
+36,Bomet,Hospital,3,0,Under 1 km,17373
+36,Bomet,Hospital,3,1,1 to 2 km,38384
+36,Bomet,Hospital,3,2,2 to 5 km,261569
+36,Bomet,Hospital,3,3,5 to 10 km,435856
+36,Bomet,Hospital,3,4,10 to 20 km,255831
+36,Bomet,Hospital,3,5,20 to 50 km,1408
+37,Kakamega,Any public facility,1,0,Under 1 km,514750
+37,Kakamega,Any public facility,1,1,1 to 2 km,797362
+37,Kakamega,Any public facility,1,2,2 to 5 km,730813
+37,Kakamega,Any public facility,1,3,5 to 10 km,5343
+37,Kakamega,Health centre or hospital,2,0,Under 1 km,229807
+37,Kakamega,Health centre or hospital,2,1,1 to 2 km,431629
+37,Kakamega,Health centre or hospital,2,2,2 to 5 km,1099151
+37,Kakamega,Health centre or hospital,2,3,5 to 10 km,287681
+37,Kakamega,Hospital,3,0,Under 1 km,93519
+37,Kakamega,Hospital,3,1,1 to 2 km,166759
+37,Kakamega,Hospital,3,2,2 to 5 km,699508
+37,Kakamega,Hospital,3,3,5 to 10 km,915793
+37,Kakamega,Hospital,3,4,10 to 20 km,172670
+37,Kakamega,Hospital,3,5,20 to 50 km,20
+38,Vihiga,Any public facility,1,0,Under 1 km,193301
+38,Vihiga,Any public facility,1,1,1 to 2 km,303934
+38,Vihiga,Any public facility,1,2,2 to 5 km,119459
+38,Vihiga,Health centre or hospital,2,0,Under 1 km,102502
+38,Vihiga,Health centre or hospital,2,1,1 to 2 km,233340
+38,Vihiga,Health centre or hospital,2,2,2 to 5 km,280472
+38,Vihiga,Health centre or hospital,2,3,5 to 10 km,380
+38,Vihiga,Hospital,3,0,Under 1 km,31034
+38,Vihiga,Hospital,3,1,1 to 2 km,66472
+38,Vihiga,Hospital,3,2,2 to 5 km,380997
+38,Vihiga,Hospital,3,3,5 to 10 km,137737
+38,Vihiga,Hospital,3,4,10 to 20 km,454
+39,Bungoma,Any public facility,1,0,Under 1 km,477680
+39,Bungoma,Any public facility,1,1,1 to 2 km,689837
+39,Bungoma,Any public facility,1,2,2 to 5 km,748866
+39,Bungoma,Any public facility,1,3,5 to 10 km,8770
+39,Bungoma,Any public facility,1,4,10 to 20 km,540
+39,Bungoma,Any public facility,1,5,20 to 50 km,4
+39,Bungoma,Health centre or hospital,2,0,Under 1 km,183193
+39,Bungoma,Health centre or hospital,2,1,1 to 2 km,266768
+39,Bungoma,Health centre or hospital,2,2,2 to 5 km,911256
+39,Bungoma,Health centre or hospital,2,3,5 to 10 km,557348
+39,Bungoma,Health centre or hospital,2,4,10 to 20 km,6997
+39,Bungoma,Health centre or hospital,2,5,20 to 50 km,135
+39,Bungoma,Hospital,3,0,Under 1 km,118825
+39,Bungoma,Hospital,3,1,1 to 2 km,154481
+39,Bungoma,Hospital,3,2,2 to 5 km,509456
+39,Bungoma,Hospital,3,3,5 to 10 km,888441
+39,Bungoma,Hospital,3,4,10 to 20 km,253661
+39,Bungoma,Hospital,3,5,20 to 50 km,832
+40,Busia,Any public facility,1,0,Under 1 km,210138
+40,Busia,Any public facility,1,1,1 to 2 km,355686
+40,Busia,Any public facility,1,2,2 to 5 km,402596
+40,Busia,Any public facility,1,3,5 to 10 km,2484
+40,Busia,Health centre or hospital,2,0,Under 1 km,65170
+40,Busia,Health centre or hospital,2,1,1 to 2 km,134664
+40,Busia,Health centre or hospital,2,2,2 to 5 km,525076
+40,Busia,Health centre or hospital,2,3,5 to 10 km,245994
+40,Busia,Hospital,3,0,Under 1 km,21244
+40,Busia,Hospital,3,1,1 to 2 km,32536
+40,Busia,Hospital,3,2,2 to 5 km,204271
+40,Busia,Hospital,3,3,5 to 10 km,414863
+40,Busia,Hospital,3,4,10 to 20 km,297990
+41,Siaya,Any public facility,1,0,Under 1 km,258689
+41,Siaya,Any public facility,1,1,1 to 2 km,437981
+41,Siaya,Any public facility,1,2,2 to 5 km,434442
+41,Siaya,Any public facility,1,3,5 to 10 km,6050
+41,Siaya,Health centre or hospital,2,0,Under 1 km,102134
+41,Siaya,Health centre or hospital,2,1,1 to 2 km,195810
+41,Siaya,Health centre or hospital,2,2,2 to 5 km,605344
+41,Siaya,Health centre or hospital,2,3,5 to 10 km,229463
+41,Siaya,Health centre or hospital,2,4,10 to 20 km,4410
+41,Siaya,Hospital,3,0,Under 1 km,39098
+41,Siaya,Hospital,3,1,1 to 2 km,67796
+41,Siaya,Hospital,3,2,2 to 5 km,262580
+41,Siaya,Hospital,3,3,5 to 10 km,451664
+41,Siaya,Hospital,3,4,10 to 20 km,315840
+41,Siaya,Hospital,3,5,20 to 50 km,183
+42,Kisumu,Any public facility,1,0,Under 1 km,504028
+42,Kisumu,Any public facility,1,1,1 to 2 km,517327
+42,Kisumu,Any public facility,1,2,2 to 5 km,322857
+42,Kisumu,Any public facility,1,3,5 to 10 km,992
+42,Kisumu,Health centre or hospital,2,0,Under 1 km,247158
+42,Kisumu,Health centre or hospital,2,1,1 to 2 km,309852
+42,Kisumu,Health centre or hospital,2,2,2 to 5 km,652030
+42,Kisumu,Health centre or hospital,2,3,5 to 10 km,136165
+42,Kisumu,Health centre or hospital,2,4,10 to 20 km,0
+42,Kisumu,Hospital,3,0,Under 1 km,147604
+42,Kisumu,Hospital,3,1,1 to 2 km,212616
+42,Kisumu,Hospital,3,2,2 to 5 km,517398
+42,Kisumu,Hospital,3,3,5 to 10 km,373411
+42,Kisumu,Hospital,3,4,10 to 20 km,94176
+43,Homa Bay,Any public facility,1,0,Under 1 km,317219
+43,Homa Bay,Any public facility,1,1,1 to 2 km,476819
+43,Homa Bay,Any public facility,1,2,2 to 5 km,459537
+43,Homa Bay,Any public facility,1,3,5 to 10 km,1730
+43,Homa Bay,Health centre or hospital,2,0,Under 1 km,134487
+43,Homa Bay,Health centre or hospital,2,1,1 to 2 km,228508
+43,Homa Bay,Health centre or hospital,2,2,2 to 5 km,634259
+43,Homa Bay,Health centre or hospital,2,3,5 to 10 km,244194
+43,Homa Bay,Health centre or hospital,2,4,10 to 20 km,13857
+43,Homa Bay,Hospital,3,0,Under 1 km,58317
+43,Homa Bay,Hospital,3,1,1 to 2 km,91242
+43,Homa Bay,Hospital,3,2,2 to 5 km,342399
+43,Homa Bay,Hospital,3,3,5 to 10 km,628196
+43,Homa Bay,Hospital,3,4,10 to 20 km,131449
+43,Homa Bay,Hospital,3,5,20 to 50 km,3701
+44,Migori,Any public facility,1,0,Under 1 km,350874
+44,Migori,Any public facility,1,1,1 to 2 km,489976
+44,Migori,Any public facility,1,2,2 to 5 km,477256
+44,Migori,Any public facility,1,3,5 to 10 km,6251
+44,Migori,Health centre or hospital,2,0,Under 1 km,142605
+44,Migori,Health centre or hospital,2,1,1 to 2 km,206966
+44,Migori,Health centre or hospital,2,2,2 to 5 km,591190
+44,Migori,Health centre or hospital,2,3,5 to 10 km,353164
+44,Migori,Health centre or hospital,2,4,10 to 20 km,30431
+44,Migori,Hospital,3,0,Under 1 km,81055
+44,Migori,Hospital,3,1,1 to 2 km,96084
+44,Migori,Hospital,3,2,2 to 5 km,319239
+44,Migori,Hospital,3,3,5 to 10 km,592761
+44,Migori,Hospital,3,4,10 to 20 km,231225
+44,Migori,Hospital,3,5,20 to 50 km,3992
+45,Kisii,Any public facility,1,0,Under 1 km,447343
+45,Kisii,Any public facility,1,1,1 to 2 km,643804
+45,Kisii,Any public facility,1,2,2 to 5 km,290811
+45,Kisii,Health centre or hospital,2,0,Under 1 km,214197
+45,Kisii,Health centre or hospital,2,1,1 to 2 km,416349
+45,Kisii,Health centre or hospital,2,2,2 to 5 km,720831
+45,Kisii,Health centre or hospital,2,3,5 to 10 km,30581
+45,Kisii,Hospital,3,0,Under 1 km,111700
+45,Kisii,Hospital,3,1,1 to 2 km,204852
+45,Kisii,Hospital,3,2,2 to 5 km,717847
+45,Kisii,Hospital,3,3,5 to 10 km,345987
+45,Kisii,Hospital,3,4,10 to 20 km,1573
+46,Nyamira,Any public facility,1,0,Under 1 km,231114
+46,Nyamira,Any public facility,1,1,1 to 2 km,299679
+46,Nyamira,Any public facility,1,2,2 to 5 km,87076
+46,Nyamira,Health centre or hospital,2,0,Under 1 km,135899
+46,Nyamira,Health centre or hospital,2,1,1 to 2 km,225056
+46,Nyamira,Health centre or hospital,2,2,2 to 5 km,244210
+46,Nyamira,Health centre or hospital,2,3,5 to 10 km,12704
+46,Nyamira,Hospital,3,0,Under 1 km,31638
+46,Nyamira,Hospital,3,1,1 to 2 km,52701
+46,Nyamira,Hospital,3,2,2 to 5 km,271603
+46,Nyamira,Hospital,3,3,5 to 10 km,254089
+46,Nyamira,Hospital,3,4,10 to 20 km,7838
+47,Nairobi,Any public facility,1,0,Under 1 km,4066828
+47,Nairobi,Any public facility,1,1,1 to 2 km,1204195
+47,Nairobi,Any public facility,1,2,2 to 5 km,387051
+47,Nairobi,Any public facility,1,3,5 to 10 km,74
+47,Nairobi,Health centre or hospital,2,0,Under 1 km,2499411
+47,Nairobi,Health centre or hospital,2,1,1 to 2 km,1873484
+47,Nairobi,Health centre or hospital,2,2,2 to 5 km,1275610
+47,Nairobi,Health centre or hospital,2,3,5 to 10 km,9643
+47,Nairobi,Hospital,3,0,Under 1 km,673065
+47,Nairobi,Hospital,3,1,1 to 2 km,1261449
+47,Nairobi,Hospital,3,2,2 to 5 km,2860211
+47,Nairobi,Hospital,3,3,5 to 10 km,557858
+47,Nairobi,Hospital,3,4,10 to 20 km,304595
+47,Nairobi,Hospital,3,5,20 to 50 km,970

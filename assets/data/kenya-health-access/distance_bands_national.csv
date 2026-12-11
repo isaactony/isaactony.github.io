@@ -1,0 +1,22 @@
+facility_kind,distance_band,people
+Any public facility,Under 1 km,19572202
+Any public facility,1 to 2 km,17470337
+Any public facility,2 to 5 km,16461007
+Any public facility,5 to 10 km,2442395
+Any public facility,10 to 20 km,711463
+Any public facility,20 to 50 km,201507
+Any public facility,Over 50 km,3835
+Health centre or hospital,Under 1 km,9749681
+Health centre or hospital,1 to 2 km,10978970
+Health centre or hospital,2 to 5 km,20766968
+Health centre or hospital,5 to 10 km,10503894
+Health centre or hospital,10 to 20 km,3506018
+Health centre or hospital,20 to 50 km,1284041
+Health centre or hospital,Over 50 km,73175
+Hospital,Under 1 km,4140941
+Hospital,1 to 2 km,5926736
+Hospital,2 to 5 km,15354449
+Hospital,5 to 10 km,15227598
+Hospital,10 to 20 km,10235377
+Hospital,20 to 50 km,5010189
+Hospital,Over 50 km,967449
