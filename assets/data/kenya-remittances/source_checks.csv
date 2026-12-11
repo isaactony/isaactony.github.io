@@ -1,0 +1,5 @@
+check_name,unit,cases_checked,cases_failed,largest_gap
+Countries add up to CBK's regional subtotals,region-months,552,0,0.00
+Regions add up to CBK's grand total,months,92,0,0.00
+Every month appears exactly once,months,92,0,
+The two exchange rate sources agree within 0.100%,currency-days,9935,4,2.30

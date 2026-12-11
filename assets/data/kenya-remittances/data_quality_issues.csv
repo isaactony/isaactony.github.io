@@ -1,0 +1,14 @@
+issue_id,source_file,issue,detail
+1,Both rate sources,Sources disagree by more than 0.100%,"AUD on 2022-04-01: CBK file 86.4434, Frankfurter 86.0968"
+2,Both rate sources,Sources disagree by more than 0.100%,"CAD on 2022-04-01: CBK file 92.3823, Frankfurter 91.8234"
+3,Both rate sources,Sources disagree by more than 0.100%,"GBP on 2019-07-31: CBK file 124.0189, Frankfurter 126.8772"
+4,Both rate sources,Sources disagree by more than 0.100%,"GBP on 2022-04-01: CBK file 151.1268, Frankfurter 150.9494"
+5,CBK rates file,Currency spelt two ways,"KES / USHS, KES/USHS, SINGAPORE $, SINGAPORE DOLLAR"
+6,CBK rates file,Date written in a second format (dd/mm/yyyy),"12 rows, all also present as yyyy-mm-dd"
+7,CBK rates file,Duplicate rate rows,591 extra rows
+8,CBK rates file,Impossible date,line 6755: 2038-01-22 AUSTRALIAN $
+9,CBK rates file,Row that is not a rate (embedded header or blank),line 243: Date US DOLLAR
+10,Frankfurter rates,Currency missing on a day the others have,AUD on 2019-09-10
+11,Remittances workbook,Country name misspelt in the source,"Saudi Arabia is printed as ""Saudia Arabia"""
+12,Remittances workbook,Month names written two ways,"June, July, August, September, October, November, December, January, February, March, April, June, July, August, September, October, November, December, January, February, March, April, June, July, August, September, October, November, December, January, February, March, April, June, July, August, September, October, November, December, January, February, March, April, June, July, August, September, October, November, December, January, February, March, April"
+13,Remittances workbook,Values below the source note,1 cells ignored

@@ -1,0 +1,40 @@
+country_name,iso2,region_name,corridor,is_residual,usd_oct2025_sep2026,usd_oct2024_sep2025,usd_first_12_months,growth_last_year,growth_since_2019,share_last_12m,share_first_12m
+United States,US,Americas,United States,false,2472586089,2739609489,1296550543,-0.0975,0.9070,0.4914,0.4612
+United Kingdom,GB,Europe,United Kingdom,false,409343655,349579618,284083894,0.1710,0.4409,0.0814,0.1011
+Australia,AU,Australia and Oceania,Australia and New Zealand,false,277979482,226918229,60659004,0.2250,3.5827,0.0552,0.0216
+Germany,DE,Europe,Rest of Europe,false,207286736,189045715,89717168,0.0965,1.3104,0.0412,0.0319
+Canada,CA,Americas,Canada,false,183684951,161946189,49597151,0.1342,2.7035,0.0365,0.0176
+United Arab Emirates,AE,Asia and the Gulf,Gulf,false,178810946,133074559,83310478,0.3437,1.1463,0.0355,0.0296
+Saudi Arabia,SA,Asia and the Gulf,Gulf,false,172200560,352104666,65128188,-0.5109,1.6440,0.0342,0.0232
+Other Africa,,Africa,Rest of Africa,true,164931563,144901586,49692325,0.1382,2.3191,0.0328,0.0177
+Other Europe,,Europe,Rest of Europe,true,128627927,103860485,56767520,0.2385,1.2659,0.0256,0.0202
+Tanzania,TZ,Africa,East Africa,false,99430158,71939872,30381300,0.3821,2.2727,0.0198,0.0108
+Other Asia,,Asia and the Gulf,Rest of Asia,true,96337423,63417217,45030857,0.5191,1.1394,0.0191,0.0160
+Uganda,UG,Africa,East Africa,false,78178734,63584678,26164666,0.2295,1.9880,0.0155,0.0093
+Qatar,QA,Asia and the Gulf,Gulf,false,71332460,72502828,48701202,-0.0161,0.4647,0.0142,0.0173
+Switzerland,CH,Europe,Rest of Europe,false,58908819,57999601,78164255,0.0157,-0.2463,0.0117,0.0278
+Italy,IT,Europe,Rest of Europe,false,48946181,43694156,32381994,0.1202,0.5115,0.0097,0.0115
+Netherlands,NL,Europe,Rest of Europe,false,47440022,38508896,17105938,0.2319,1.7733,0.0094,0.0061
+France,FR,Europe,Rest of Europe,false,37620460,28424244,21053955,0.3235,0.7869,0.0075,0.0075
+Norway,NO,Europe,Rest of Europe,false,35390524,23073685,15132458,0.5338,1.3387,0.0070,0.0054
+Not elsewhere specified,,Not elsewhere specified,Not specified,true,26115821,20375087,11992065,0.2818,1.1778,0.0052,0.0043
+Belgium,BE,Europe,Rest of Europe,false,22220408,27611196,13027854,-0.1952,0.7056,0.0044,0.0046
+India,IN,Asia and the Gulf,Rest of Asia,false,21666480,19087477,65820034,0.1351,-0.6708,0.0043,0.0234
+Zambia,ZM,Africa,Rest of Africa,false,21249016,9336304,4113467,1.2760,4.1657,0.0042,0.0015
+Other Americas,,Americas,Rest of the Americas,true,20698498,29089945,48628820,-0.2885,-0.5744,0.0041,0.0173
+South Sudan,SS,Africa,East Africa,false,19918652,3740826,2896200,4.3247,5.8775,0.0040,0.0010
+Austria,AT,Europe,Rest of Europe,false,17723731,15680463,9829413,0.1303,0.8031,0.0035,0.0035
+China,CN,Asia and the Gulf,Rest of Asia,false,17526360,10275755,10407834,0.7056,0.6840,0.0035,0.0037
+South Africa,ZA,Africa,Rest of Africa,false,14504715,18368365,218200524,-0.2103,-0.9335,0.0029,0.0776
+Oman,OM,Asia and the Gulf,Gulf,false,13935275,12365196,8132381,0.1270,0.7136,0.0028,0.0029
+Sweden,SE,Europe,Rest of Europe,false,11863718,10407395,22240168,0.1399,-0.4666,0.0024,0.0079
+Iraq,IQ,Asia and the Gulf,Rest of Asia,false,8827886,5167594,4388044,0.7083,1.0118,0.0018,0.0016
+Bahrain,BH,Asia and the Gulf,Gulf,false,8261697,4527477,14283938,0.8248,-0.4216,0.0016,0.0051
+Malawi,MW,Africa,Rest of Africa,false,8068315,4380614,985854,0.8418,7.1841,0.0016,0.0004
+Nigeria,NG,Africa,Rest of Africa,false,7810585,7405904,5588114,0.0546,0.3977,0.0016,0.0020
+Japan,JP,Asia and the Gulf,Rest of Asia,false,6223841,5577638,5787296,0.1159,0.0754,0.0012,0.0021
+New Zealand,NZ,Australia and Oceania,Australia and New Zealand,false,4594669,4018404,3250327,0.1434,0.4136,0.0009,0.0012
+Côte d'Ivoire,CI,Africa,Rest of Africa,false,3398977,3717177,2235212,-0.0856,0.5207,0.0007,0.0008
+Egypt,EG,Africa,Rest of Africa,false,2930384,2314187,3102104,0.2663,-0.0554,0.0006,0.0011
+Other Oceania,,Australia and Oceania,Australia and New Zealand,true,2493142,733809,754238,2.3975,2.3055,0.0005,0.0003
+Bahamas,BS,Americas,Rest of the Americas,false,2445545,1618507,5880029,0.5110,-0.5841,0.0005,0.0021

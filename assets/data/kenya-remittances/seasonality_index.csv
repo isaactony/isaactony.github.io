@@ -1,0 +1,73 @@
+region_name,month_number,month_name,month_index,lowest_index,highest_index
+Americas,1,Jan,0.9750,0.8560,1.0670
+Americas,2,Feb,0.8810,0.7680,0.9520
+Americas,3,Mar,0.9750,0.8570,1.1010
+Americas,4,Apr,0.9590,0.8530,1.0850
+Americas,5,May,0.9960,0.9620,1.0350
+Americas,6,Jun,0.9690,0.8960,1.0280
+Americas,7,Jul,1.0090,0.9530,1.0720
+Americas,8,Aug,1.0260,0.9270,1.1010
+Americas,9,Sep,1.0230,0.9560,1.1360
+Americas,10,Oct,1.0670,0.9840,1.1590
+Americas,11,Nov,1.0330,0.9670,1.1030
+Americas,12,Dec,1.0860,0.9560,1.2060
+Europe,1,Jan,1.0010,0.9250,1.1960
+Europe,2,Feb,0.9210,0.8750,0.9690
+Europe,3,Mar,1.0240,0.9520,1.1000
+Europe,4,Apr,0.9760,0.8370,1.1260
+Europe,5,May,1.0120,0.9200,1.1660
+Europe,6,Jun,0.9980,0.8620,1.0860
+Europe,7,Jul,1.0550,0.9290,1.2470
+Europe,8,Aug,0.9870,0.8950,1.0410
+Europe,9,Sep,0.9700,0.8680,1.0660
+Europe,10,Oct,1.0070,0.8180,1.0960
+Europe,11,Nov,0.9550,0.7150,1.1090
+Europe,12,Dec,1.0920,0.9240,1.2850
+Asia and the Gulf,1,Jan,0.9660,0.8230,1.2520
+Asia and the Gulf,2,Feb,0.8840,0.7670,1.0870
+Asia and the Gulf,3,Mar,1.0220,0.8110,1.2480
+Asia and the Gulf,4,Apr,0.9650,0.8260,1.0640
+Asia and the Gulf,5,May,1.0730,0.9630,1.1670
+Asia and the Gulf,6,Jun,1.0180,0.8960,1.1130
+Asia and the Gulf,7,Jul,1.0500,0.9250,1.2790
+Asia and the Gulf,8,Aug,1.0060,0.7950,1.1950
+Asia and the Gulf,9,Sep,0.9510,0.8340,1.1290
+Asia and the Gulf,10,Oct,0.9840,0.7940,1.1460
+Asia and the Gulf,11,Nov,0.9860,0.7360,1.2090
+Asia and the Gulf,12,Dec,1.0970,0.9730,1.3660
+Africa,1,Jan,1.0480,0.7830,1.8230
+Africa,2,Feb,0.9720,0.6590,1.2690
+Africa,3,Mar,0.9680,0.6750,1.1710
+Africa,4,Apr,0.8270,0.4700,0.9740
+Africa,5,May,1.0020,0.8850,1.2280
+Africa,6,Jun,1.0840,0.8630,1.9210
+Africa,7,Jul,1.0560,0.9340,1.3210
+Africa,8,Aug,0.9530,0.8520,1.1700
+Africa,9,Sep,0.9320,0.5420,1.0440
+Africa,10,Oct,1.0150,0.5610,1.2800
+Africa,11,Nov,1.0030,0.3970,1.2300
+Africa,12,Dec,1.1400,0.7370,1.3230
+Australia and Oceania,1,Jan,0.9560,0.7250,1.1350
+Australia and Oceania,2,Feb,0.8800,0.6960,1.1130
+Australia and Oceania,3,Mar,0.9030,0.7120,1.2200
+Australia and Oceania,4,Apr,0.9850,0.5320,1.2730
+Australia and Oceania,5,May,1.0150,0.6840,1.2000
+Australia and Oceania,6,Jun,1.0220,0.7960,1.1870
+Australia and Oceania,7,Jul,1.0920,0.9070,1.3140
+Australia and Oceania,8,Aug,1.0470,0.7120,1.2400
+Australia and Oceania,9,Sep,0.9580,0.6740,1.2600
+Australia and Oceania,10,Oct,1.0010,0.6170,1.2980
+Australia and Oceania,11,Nov,0.9910,0.4850,1.4290
+Australia and Oceania,12,Dec,1.1500,0.6290,1.7040
+Not elsewhere specified,1,Jan,0.9190,0.6500,1.4760
+Not elsewhere specified,2,Feb,0.9330,0.6060,1.5200
+Not elsewhere specified,3,Mar,0.9580,0.5830,1.4130
+Not elsewhere specified,4,Apr,1.0060,0.6330,1.4970
+Not elsewhere specified,5,May,1.0800,0.7840,1.7730
+Not elsewhere specified,6,Jun,0.8570,0.5520,1.7000
+Not elsewhere specified,7,Jul,0.7820,0.5710,0.9360
+Not elsewhere specified,8,Aug,1.1590,0.6560,2.1500
+Not elsewhere specified,9,Sep,0.7760,0.5770,1.0920
+Not elsewhere specified,10,Oct,1.2430,0.7010,1.7760
+Not elsewhere specified,11,Nov,1.2330,0.8140,1.8560
+Not elsewhere specified,12,Dec,1.0560,0.5990,1.3990
