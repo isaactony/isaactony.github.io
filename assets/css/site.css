@@ -104,3 +104,12 @@ pre code { background: none; padding: 0; }
   html { font-size: 16px; }
   h1 { font-size: 1.6rem; }
 }
+
+/* Articles read in a serif, like a printed piece. */
+.project { font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif; font-size: 1.06rem; line-height: 1.7; }
+.project h1, .project h2, .project h3, .project figcaption, .project table, .project .byline {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.project h1 { margin-bottom: 0.4rem; }
+.project .byline { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
+.project h2 { font-size: 1.3rem; margin-top: 2.5rem; }

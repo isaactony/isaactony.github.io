@@ -1,74 +1,62 @@
 ---
-title: Kenya's county budgets, read from 2,179 pages of PDFs
-summary: Three years of Controller of Budget reports, extracted from PDF, rebuilt and checked in dbt, and served in Metabase. Counties left KES 107 billion of development money unspent in FY 2025/26.
+title: Kenya's counties are spending less of their development budgets
+summary: I pulled the county tables out of three Controller of Budget reports and rebuilt them in a database. Counties left KES 107 billion of development money unspent last year, up from 80.7 billion two years earlier.
 date: 2026-12-11
 tools: Python, Postgres, dbt, Metabase
 image: /assets/img/kenya-county-budgets/development-unspent.png
 ---
 
-Kenya's 47 counties spent 54.2% of their development budgets in FY 2025/26, down from 57.5% two years earlier. Over the same period the development money left unspent at year end grew from KES 80.7 billion to KES 107.0 billion, while recurrent spending on salaries and running costs held close to 90% every year.
+Every year the Controller of Budget publishes a long report on how Kenya's 47 county governments used their money. The latest one, covering the year to June 2026, runs to 935 pages. I had been meaning to look at the county tables properly for a while, so I took the last three reports, pulled the tables out of the PDFs and loaded them into a database where I could compare the years and check the arithmetic.
 
-Those numbers come from the Controller of Budget's annual County Governments Budget Implementation Review Reports for FY 2023/24, 2024/25 and 2025/26. Together the three reports run to 2,179 pages and publish their county tables only as PDF. I extracted nine of those tables, rebuilt them in a Postgres warehouse with dbt, checked every printed total and rate against its own inputs, and put the result in five Metabase dashboards.
-
-Out of 1,833 checks, two failed, and both are mistakes in the FY 2024/25 report itself. This article covers what the numbers show first, then how the pipeline works.
-
-## Development budgets
+The clearest thing in the numbers is that counties are spending a smaller share of their development budgets each year. In FY 2023/24 they spent 57.5% of the money set aside for roads, water, health facilities and other projects. Last year, FY 2025/26, they spent 54.2%. Because the budgets grew at the same time, the amount left unspent at the end of the year went from KES 80.7 billion to KES 107.0 billion.
 
 <figure>
   <img src="/assets/img/kenya-county-budgets/development-unspent.png" alt="Stacked bars of county development budgets by year, split into spent and unspent. Unspent rises from KES 80.7 billion in FY 2023/24 to KES 107.0 billion in FY 2025/26 as the share spent falls from 57.5% to 54.2%.">
-  <figcaption>Controller of Budget county budget implementation reports, FY 2023/24 to 2025/26. Absorption tables, all 47 counties.</figcaption>
+  <figcaption>Development budgets of all 47 counties. Source: Controller of Budget.</figcaption>
 </figure>
 
-Development budgets pay for roads, clinics, water and other capital projects. They grew 23% over the three years, from KES 189.9 billion to KES 233.7 billion. Development spending grew only 16%, so each year a larger amount was left unspent.
+Salaries and running costs, which make up the recurrent budget, don't show the same slide. Counties spent between 89% and 91% of their recurrent budgets in all three years, so when money arrives late or spending is slow to get going, it is the projects that end up waiting.
 
-Recurrent budgets tell a different story. Counties spent 90.5%, 90.7% and 89.2% of them, year after year. Salaries and running costs get paid, and the shortfall falls almost entirely on projects.
+## County by county
 
-## Which counties fall behind
+The national figure hides a lot of variation. Kisumu and Nairobi have been near the bottom for all three years, with Kisumu at 37%, 29% and 26% and Nairobi at 39%, 29% and 28%. Siaya dropped from 65% to 27% in two years. Narok is the strangest case, since it had the highest rate of any county in FY 2023/24 at 90% and was down to 34% by last year. At the other end, Kilifi, Wajir and Mandera all spent 80% or more of their development budgets in FY 2025/26.
 
 <figure>
   <img src="/assets/img/kenya-county-budgets/development-by-county.png" alt="Dot plot of the share of development budget spent by each of the 47 counties in FY 2023/24 and FY 2025/26, sorted by the latest year. Kisumu, Siaya and Nairobi are below 30%. Narok fell from 90% to 34%.">
-  <figcaption>Controller of Budget absorption tables, FY 2023/24 and 2025/26. Rates recomputed from spending and budget.</figcaption>
+  <figcaption>Share of development budget spent, FY 2023/24 against FY 2025/26.</figcaption>
 </figure>
 
-The decline is not spread evenly. Kisumu and Nairobi have been near the bottom in all three years, at 37%, 29% and 26% for Kisumu and 39%, 29% and 28% for Nairobi. Kisii is the one low performer that improved, rising from 29% to 41%.
-
-The sharpest falls came from counties that used to lead. Narok spent 90% of its development budget in FY 2023/24, the highest of any county, and 34% two years later. Siaya fell from 65% to 27% and Homa Bay from 86% to 56%. At the top in FY 2025/26 are Kilifi at 85%, Wajir at 83% and Mandera at 80%.
-
-In shillings, the largest gap is Nairobi's. It left KES 9.6 billion of development budget unspent in FY 2025/26, followed by Kiambu at KES 5.7 billion and Kisumu at KES 5.0 billion.
+In shillings, Nairobi left the most unspent last year at KES 9.6 billion, followed by Kiambu at 5.7 billion and Kisumu at 5.0 billion. The summary tables don't say why any particular county fell behind, and I would rather not guess. The county chapters later in each report go into that, and they are what I would read next.
 
 ## Pending bills
 
+Pending bills are invoices a county has received but not paid by the end of the financial year, and most of them are owed to suppliers and contractors. The national total has hardly moved in three years. It was KES 182.0 billion in June 2024, 183.0 billion in June 2025 and 172.5 billion in June 2026.
+
 <figure>
   <img src="/assets/img/kenya-county-budgets/pending-bills.png" alt="Stacked bars of pending bills at 30 June for Nairobi and the other 46 counties. Totals are KES 182.0, 183.0 and 172.5 billion. Nairobi's share is 118.4, 86.8 and 86.9 billion, between 195% and 280% of its budget.">
-  <figcaption>Controller of Budget pending bills tables (trade payables in FY 2025/26), executive and county assembly combined.</figcaption>
+  <figcaption>Pending bills at 30 June, executive and county assembly combined. The FY 2025/26 report calls them trade payables.</figcaption>
 </figure>
 
-Pending bills are invoices a county has received but not paid by 30 June. Across all counties they barely moved over the three years, from KES 182.0 billion to KES 183.0 billion and then KES 172.5 billion. Behind them are suppliers and contractors waiting to be paid.
+Half of that belongs to Nairobi, which owed KES 86.9 billion at the end of June 2026, nearly twice its annual budget. Two years earlier the city owed even more, KES 118.4 billion, and the figure fell sharply in FY 2024/25. The national total stayed flat anyway because the other 46 counties added almost KES 33 billion in the same year. The tables don't say whether Nairobi's bills were paid, written down after verification or moved somewhere else, and I would want to know that before reading much into the drop.
 
-Nairobi dominates the total. In FY 2023/24 it owed KES 118.4 billion, 65% of the national figure and 280% of its own budget. That fell to KES 86.8 billion the next year, but the other 46 counties added almost KES 33 billion at the same time, so the total stayed flat. The report tables do not explain Nairobi's drop.
-
-Outside Nairobi, Kilifi owed the most in FY 2025/26 at KES 8.1 billion, which is 40% of its budget. Machakos and Taita-Taveta owed 30% and 28% of theirs.
+Outside Nairobi the largest debtor is Kilifi, at KES 8.1 billion or 40% of its budget. Kilifi also had the best development spending rate last year, which is a reminder that spending a lot and owing a lot can go together.
 
 ## Own-source revenue
 
+Revenue is where the news is better. Counties collected KES 96.1 billion of their own revenue in FY 2025/26, compared with 58.9 billion two years earlier, and reached 90% of what they had targeted.
+
 <figure>
   <img src="/assets/img/kenya-county-budgets/own-source-revenue.png" alt="Stacked bars of own-source revenue by year, split into ordinary revenue and FIF and AiA, with each year's target marked. Collection reaches 90.3% of a KES 106.5 billion target in FY 2025/26.">
-  <figcaption>Controller of Budget own-source revenue tables, FY 2023/24 to 2025/26. FIF is the Facility Improvement Fund, AiA is appropriations in aid.</figcaption>
+  <figcaption>Own-source revenue against target. FIF is the Facility Improvement Fund and AiA is appropriations in aid.</figcaption>
 </figure>
 
-Revenue is the one clear improvement. Counties raised KES 96.1 billion of their own money in FY 2025/26, up from KES 58.9 billion two years earlier, and reached 90.3% of their combined target.
+Most of the increase came from FIF and AiA, which is mainly money that county hospitals collect and keep under the Facility Improvement Fund. That stream went from KES 16.7 billion to 40.4 billion. Ordinary revenue, meaning the rates, permits and fees counties have always collected, stayed at about KES 42 billion for two years and only rose last year, to 55.7 billion. Fifteen counties met their targets in FY 2025/26, up from ten in FY 2023/24. I would treat a few of the individual results with care, though. Mombasa reported 252% of its target and Garissa 166%, which probably tells you more about how those targets were set than about how well the money was collected.
 
-Most of that growth came from one stream. FIF and AiA, which is largely fees kept by county hospitals, rose from KES 16.7 billion to KES 40.4 billion. Ordinary revenue from rates, permits and fees was flat at about KES 42 billion for two years before rising to KES 55.7 billion.
+## Getting the tables out of the PDFs
 
-County results vary widely. Fifteen of the 47 counties met their target in FY 2025/26, up from ten. Siaya collected 27% of its target, Kajiado 49% and Kisumu 50%, while Mombasa reported 252% and Garissa 166%. Rates that high usually say more about how the target was set than about collection.
+None of this is published as a spreadsheet. The county tables sit in chapter 2 of each report, and the reports are 637, 607 and 935 pages long. Thankfully they were laid out in InDesign and have a proper text layer, so I didn't need any OCR. Almost everything else about the tables changes from one year to the next, though.
 
-## Getting tables out of 600-page PDFs
-
-The three reports are 637, 607 and 935 pages long. They were typeset in InDesign, so each page has a real text layer and no OCR is needed. The work is in finding the right tables and putting every number back in the right column.
-
-### Finding the tables by title
-
-Table numbers move from year to year. The absorption table is Table 2.3 in the FY 2023/24 report and Table 2.5 in the two later ones. So the extractor ignores numbers and matches each table by its title, with a regular expression per table.
+I used `pdftotext -layout`, which keeps the columns lined up with spaces, and wrote a Python script that finds each table and reads it line by line. My first version looked the tables up by number, and that broke straight away because the absorption table is Table 2.3 in the FY 2023/24 report and Table 2.5 in the two after it. Matching on the title worked better once I had stopped it from matching the table of contents, which repeats every title with a row of dots after it, and allowed for the FY 2025/26 report renaming pending bills to "trade payables".
 
 | Table | FY 2023/24 | FY 2024/25 | FY 2025/26 |
 | --- | --- | --- | --- |
@@ -76,25 +64,7 @@ Table numbers move from year to year. The absorption table is Table 2.3 in the F
 | Own-source revenue | 2.1, page 24 | 2.1, page 46 | 2.1, page 36 |
 | Pending bills | 2.5, page 31 | 2.9, page 58 | 2.10, page 51 |
 
-Two things nearly broke this. The table of contents repeats every title, so lines with dot or dash leaders are skipped. And FY 2025/26 renamed pending bills to "trade payables", so that pattern accepts either phrase. Only chapter 2 headings count, since that chapter holds the tables that compare all 47 counties.
-
-```python
-TABLES = {
-    "absorption": re.compile(r"County Budget Allocation, Expenditure,? and Absorption Rate", re.I),
-    "own_source_revenue": re.compile(r"Own Source Revenue Collection", re.I),
-    "pending_bills": re.compile(r"(Pending Bills|Trade Payables) for the Counties", re.I),
-}
-```
-
-### Reading the rows
-
-`pdftotext -layout` keeps the printed column layout as spaces. The script splits each page on form feeds, starts at the table heading and reads down until it reaches the Total row, following the table across page breaks for up to six pages. Running headers and page numbers are dropped on the way.
-
-Each line is cut into cells wherever there are two or more spaces in a row. Text before the first number is the county label, and everything after it is a value. Values are kept exactly as printed, such as "1,234.56", "-" or "(12.40)", so that typing and units happen later where they can be tested.
-
-### Blank cells and wrapped names
-
-Splitting on spaces fails when a cell is empty. A row with eight values in a nine-column table gives no hint of which column is missing. The fix uses the fact that numbers are right-aligned. For each page, the script takes the rows that have every column and records where each column ends on the line. Every value is then placed in the column whose end position is nearest, and the script stops if two values land in the same column.
+Reading the rows was the fiddly part. Splitting each line wherever there are two or more spaces works until a cell is empty, and then a row with eight numbers in a nine-column table gives you no way of knowing which column is missing. The numbers are right-aligned, so I used the rows on the same page that have every column filled in to work out where each column ends, and then put each value in the column whose right edge is closest. If two values land in the same column, the script stops instead of guessing.
 
 ```python
 for text, end in values:
@@ -104,32 +74,11 @@ for text, end in values:
     cells[j] = text
 ```
 
-Long county names also wrap. "Elgeyo/" can sit on the line above its numbers and "Marakwet" on the line below. When a row of numbers has no label, the script joins the short text fragments directly above and below it. A row with no label and no fragments is a formula line under the header, such as "100 100 100", and is skipped.
+Long county names caused a smaller problem. Elgeyo/Marakwet is printed with "Elgeyo/" on the line above its numbers and "Marakwet" on the line below, which leaves the row itself without a label, so the script joins those two fragments back together. I also kept the page number, the line number and the raw text of every row. That ended up being the most useful thing I did in the whole project, because any odd-looking number could be checked against the PDF in a few seconds. The final extract has 432 rows, which is 47 counties plus a total row for each of the nine tables.
 
-The output is one CSV row per table line with the report year, table, page, line number, label, the cells as JSON and the raw line. That gives 432 rows: 47 counties and a Total row for each of nine tables. Every number in the warehouse can be traced back to its page and line in the PDF.
+## Modelling and checking
 
-## Modelling in dbt
-
-The CSV is loaded as text into a `raw` schema in Postgres 16, next to a `raw.cob_reports` table holding each PDF's SHA-256, size and page count. Everything after that is dbt 1.12, in three layers: staging views, intermediate tables and marts.
-
-### Units live in a seed, not in code
-
-The reports change their units without warning. The FY 2023/24 revenue and pending bills tables are in shillings, while FY 2024/25 prints the same tables in KES millions. FY 2024/25 and 2025/26 also add columns, such as each county's budget and the share of it owed in pending bills.
-
-So a seed, `table_columns.csv`, says what each column means. It has 75 rows, one per report year, table and position, each naming a measure and a unit of `kes`, `kes_million` or `percent`. A new report year means adding rows to the seed, not changing SQL.
-
-```csv
-report_fy,table_key,position,measure,unit
-2023/24,absorption,1,recurrent_budget,kes_million
-2023/24,absorption,2,development_budget,kes_million
-2023/24,absorption,7,recurrent_absorption_printed,percent
-```
-
-### Staging
-
-`stg_cob__table_rows` matches each label to a county. Labels are cut down to lower-case letters, which removes footnote asterisks, apostrophes, hyphens and the slash in "Elgeyo/Marakwet". They are then joined to a seed of the 47 official county codes. Only one label needed an alias, "Nairobi City".
-
-`stg_cob__table_values` unnests the JSON cells with their position, joins each to the seed and converts the printed text into a number. A dash becomes zero, brackets mean a negative and `kes_million` values are multiplied by a million, so every amount in the warehouse is in shillings.
+The rows go into Postgres as plain text, and dbt does everything after that. The units turned out to be unstable too. The FY 2023/24 revenue and pending bills tables are in shillings, while the FY 2024/25 versions of the same tables are in millions, and the two later reports add columns the first one doesn't have. Instead of handling that in SQL, I wrote a seed file that lists every column of every table for each year with what it measures and its unit, 75 rows in all. A staging model then unpacks the cells, turns a dash into zero and a number in brackets into a negative, and scales everything to shillings using the seed.
 
 ```sql
 case
@@ -140,114 +89,42 @@ case
 end as printed_value
 ```
 
-### Marts
+Because each table carries its own arithmetic, the data can be checked against itself. A county's total budget should equal recurrent plus development, a printed absorption rate should match spending divided by budget, and the total row should equal the sum of the 47 counties. In the two later reports the pending bills table also prints each county's budget, which should match the budget in the absorption table six to eight pages earlier. I wrote all of these into one dbt model that records every check along with its page and line. It runs 1,833 checks, allowing KES 150,000 of rounding on sums and one percentage point on rates.
 
-The intermediate model pivots values into one row per county, year and table. The marts are `fct_county_budget`, `fct_county_revenue` and `fct_county_pending_bills`, with `dim_county`, a scorecard that ranks counties within each year, and two audit marts covered below.
-
-Absorption rates are recomputed from spending and budget rather than taken from the page. The printed rates are kept in separate `_printed` columns so the two can be compared.
-
-### Tests that fail the build
-
-Four singular tests guard the extraction itself:
-
-- every table has exactly 47 counties and one Total row
-- every row label matches a county
-- every cell position has a definition in the seed
-- the report arithmetic check, set to warn rather than fail, because the reports do contain errors
-
-The full build passes with one warning, which is the two report errors described next.
-
-## Checking the reports against themselves
-
-Every table in these reports contains its own arithmetic. A total budget is recurrent plus development, a grand total is executive plus assembly, and a printed rate is one column divided by another. If the extraction put a number in the wrong column, these identities break. So `mart_report_checks` tests all of them, row by row, and keeps the page and line of every result.
-
-| Check | What it tests | Checks | Failed |
-| --- | --- | ---: | ---: |
-| Sum | Parts add up to the printed total in each row | 1,008 | 1 |
-| Rate | Printed rates match the rate computed from the amounts | 672 | 1 |
-| Cross-table | Each county's budget in the pending bills table matches the absorption table | 94 | 0 |
-| Total row | The printed Total equals the sum of the 47 counties | 59 | 0 |
-
-The tolerances allow for rounding in the source. Sums can be out by KES 150,000, which covers values rounded to two decimals of a million. Rates can be out by one percentage point. Total rows can be out by KES 1 million.
-
-The cross-table check matters most for trust. It compares two tables that sit six to eight pages apart, extracted separately, and all 47 counties match in both FY 2024/25 and 2025/26. That rules out a whole class of column and row slips.
-
-### The two failures
-
-Both are in the FY 2024/25 report and both are in the source, not the extraction. The raw lines kept from the PDF show both values printed exactly as below.
-
-| Table | Row | Page, line | Printed | Should be |
-| --- | --- | --- | ---: | ---: |
-| Own-source revenue | Total, revenue performance (%) | 47, 40 | 4,145 | 76.76 |
-| Pending bills | Total, grand total (KES million) | 59, 53 | 183,028.75 | 183,028.25 |
-
-The first is a value in the wrong cell, since a rate of 4,145% is not possible here. The second is a KES 0.5 million gap between the grand total and the executive and assembly totals it is meant to sum.
-
-The same report is also inconsistent in its text. It gives FY 2024/25 pending bills as KES 183.06 billion in one passage and KES 176.80 billion in another, while chapter 2 gives KES 183.03 billion. Anyone quoting the report could pick any of the three. The table extracted here sums to KES 183,028.75 million, which agrees with chapter 2.
+Two of them fail, and in both cases the mistake is in the report rather than in my extraction. In the FY 2024/25 revenue table the total row prints a performance of 4,145% where the figures in that row work out to 76.76%. In the same report's pending bills table, the grand total of KES 183,028.75 million is half a million more than the executive and assembly totals it should add up to. The text of that report also quotes the pending bills total three different ways, as KES 183.06 billion, 176.80 billion and 183.03 billion.
 
 <figure class="wide bordered">
   <img src="/assets/img/kenya-county-budgets/dashboard-report-checks.png" alt="The Report checks dashboard in Metabase, listing checks by report and table, the two failures with page and line, and the three source PDFs with their page counts, sizes and SHA-256 hashes.">
-  <figcaption>The Report checks dashboard. Every failure carries its page and line in the source PDF.</figcaption>
+  <figcaption>The report checks dashboard in Metabase, with the two failures and the page and line each one comes from.</figcaption>
 </figure>
 
-## Dashboards as code
+There are also dbt tests that stop the build if a table doesn't have exactly 47 counties and a total, if a row label doesn't match a county, or if a cell has no definition in the seed. The arithmetic checks only warn, since I already know the reports contain two errors and I don't want those to block everything else.
 
-The marts are served through Metabase 0.63, running in Docker beside the warehouse. Metabase connects as `metabase_reader`, a Postgres role that can read the `marts` schema and nothing else.
+## The dashboards
 
-None of the dashboards were built by clicking. A single `metabase.yml` file defines everything: four models, three metrics, 25 questions and five dashboards, with each card's position on the grid. A Python script deploys it through the Metabase API with an API key. It matches cards by name, updates them in place and archives any card that is no longer in the file, so running it twice changes nothing.
-
-```yaml
-metrics:
-  - name: Development budget spent
-    model: County budget
-    description: Development spending as a share of the development budget.
-    aggregation: [/, [sum, "@development_spend"], [sum, "@development_budget"]]
-```
+The results are in five Metabase dashboards, covering an overview, development spending, pending bills, own-source revenue and the report checks. I didn't build them by clicking around the Metabase editor. They are defined in a YAML file with the models, metrics, questions and card positions, and a Python script deploys that file through the Metabase API, updating cards that already exist and archiving any that have been taken out. Metabase connects to the warehouse through a Postgres role that can only read the marts schema.
 
 <figure class="wide bordered">
   <img src="/assets/img/kenya-county-budgets/dashboard-overview.png" alt="The County budgets overview dashboard in Metabase, with headline numbers for FY 2025/26, three-year trend charts and a table of all 47 counties.">
-  <figcaption>The County budgets overview dashboard, as the read-only viewer sees it.</figcaption>
+  <figcaption>The overview dashboard.</figcaption>
 </figure>
 
-### What is in the file
+One detail I was careful about is that every rate on the dashboards is a ratio of sums, total development spending over total development budget, rather than an average of the county rates. An average would give Lamu the same weight as Nairobi.
 
-- **Models** give the marts readable column names and formats, such as KES amounts and whole-number percentages.
-- **Metrics** define development spent, recurrent spent and revenue against target once, as a ratio of sums rather than an average of county rates. A county with a large budget then weighs as much as its money does.
-- **Dashboard filters** for financial year default to FY 2025/26, so the latest year is what a visitor sees first.
-- **Three-year trend cards** are written in SQL on purpose, so the year filter cannot cut them down to one bar.
+A low spending rate doesn't automatically mean a county did a bad job. Sometimes the budget was never realistic in the first place, and none of these numbers say whether the projects that were paid for actually got finished. Pending bills are also reported by the counties themselves, and the switch to "trade payables" in the latest report may turn out to be more than a change of name.
 
-### The five dashboards
+Three years is a short run, and the Controller of Budget has been publishing these reports for more than a decade. Since the script finds tables by title and the column definitions live in a seed, adding the earlier reports should mostly mean adding rows to that seed, and that is what I plan to do next.
 
-| Dashboard | What it holds |
-| --- | --- |
-| County budgets overview | Headline numbers, three-year trends and a table of all 47 counties |
-| Development spending | Share spent by county, the three-year change and the money left unspent |
-| Pending bills | Bills by county, bills against budget and Nairobi against the other 46 |
-| Own-source revenue | Collection against target by county and by revenue stream |
-| Report checks | Every check by report and table, the two failures and the source PDFs with their hashes |
+## Download the data
 
-A second script signs in as a read-only viewer account, opens each dashboard in headless Chrome and saves a screenshot of the whole page and of each card. Those images were reviewed after each deploy. That review caught a chart that had put recurrent and development rates on two different axes, and county charts that had folded nine counties into an "Other" bar.
-
-## Limits and next steps
-
-The numbers measure money released and spent against the approved budget. They do not say whether a project was finished or worth its cost, and a low rate can mean a budget was inflated rather than that work stalled.
-
-Pending bills are reported by the counties themselves. The FY 2025/26 report calls them trade payables, and the warehouse keeps that term in a `term_used` column because the definition may have shifted with the name. Part of the revenue growth also comes from Facility Improvement Fund collections at county hospitals, which are reported differently from ordinary revenue such as rates and fees.
-
-Three years is a short series. The Controller of Budget has published these reports since FY 2013/14, and adding a year mostly means adding rows to the `table_columns` seed, as long as the tables keep their titles. The next steps are to load the earlier reports and add a scheduled job that rebuilds and re-checks everything when a new report comes out. Another is to extract the county chapters, which break spending down by department.
-
-## Data
-
-All the data behind this article can be downloaded as CSV. Amounts are in Kenyan shillings, and rates are fractions, so 0.542 means 54.2%.
+Everything behind this article is available as CSV. Amounts are in Kenyan shillings, and rates are fractions, so 0.542 means 54.2%.
 
 | File | Rows | What it holds |
 | --- | ---: | --- |
-| [county_budgets_by_county_year.csv](/assets/data/kenya-county-budgets/county_budgets_by_county_year.csv) | 141 | One row per county and financial year: budget, spending, share spent, unspent development budget, own-source revenue against target and pending bills |
-| [report_checks.csv](/assets/data/kenya-county-budgets/report_checks.csv) | 1,833 | Every arithmetic check run against the reports, with the page and line it came from, the printed and expected values and whether it passed |
-| [cob_extracted_table_rows.csv](/assets/data/kenya-county-budgets/cob_extracted_table_rows.csv) | 432 | The rows exactly as extracted from the PDFs, before any typing, with page, line, cells as printed and the raw text line |
+| [county_budgets_by_county_year.csv](/assets/data/kenya-county-budgets/county_budgets_by_county_year.csv) | 141 | One row per county and financial year with budget, spending, share spent, unspent development budget, own-source revenue against target and pending bills |
+| [report_checks.csv](/assets/data/kenya-county-budgets/report_checks.csv) | 1,833 | Every arithmetic check run against the reports, with its page and line, the printed and expected values and whether it passed |
+| [cob_extracted_table_rows.csv](/assets/data/kenya-county-budgets/cob_extracted_table_rows.csv) | 432 | The rows exactly as they came out of the PDFs, with page, line, the cells as printed and the raw text |
 
-In the first file, `osr_` columns are own-source revenue, `fif_aia` is the Facility Improvement Fund and appropriations in aid, and `pending_bills_term` records whether the report called them pending bills or trade payables. The numbers are the Controller of Budget's, and any reuse should credit that office.
+In the first file, columns starting with `osr_` are own-source revenue, `fif_aia` is the Facility Improvement Fund and appropriations in aid, and `pending_bills_term` records whether the report called them pending bills or trade payables. The figures are the Controller of Budget's, so please credit that office if you reuse them.
 
-## Sources
-
-- Controller of Budget, County Governments Budget Implementation Review Report, FY 2023/24, FY 2024/25 and FY 2025/26 (annual reports), downloaded from [cob.go.ke](https://cob.go.ke). File hashes are listed on the Report checks dashboard.
+The reports are the Controller of Budget's County Governments Budget Implementation Review Reports for FY 2023/24, 2024/25 and 2025/26, available from [cob.go.ke](https://cob.go.ke).
