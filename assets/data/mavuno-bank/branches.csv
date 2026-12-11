@@ -1,0 +1,44 @@
+branch_code,branch_name,town,county,region_name,opened_on,closed_on,merged_into,is_new_branch,branch_status
+301,Digo Road,Mombasa,Mombasa,Coast,1996-09-02,,,false,Established
+305,Kilifi,Kilifi,Kilifi,Coast,2013-01-07,,,false,Established
+304,Malindi,Malindi,Kilifi,Coast,2002-10-01,,,false,Established
+303,Mtwapa,Mtwapa,Kilifi,Coast,2015-06-01,,,false,Established
+302,Nyali,Mombasa,Mombasa,Coast,2009-03-02,,,false,Established
+306,Ukunda,Ukunda,Kwale,Coast,2018-08-01,,,false,Established
+307,Voi,Voi,Taita Taveta,Coast,2010-05-03,,,false,Established
+207,Embu,Embu,Embu,Mount Kenya,2004-06-01,,,false,Established
+206,Kerugoya,Kerugoya,Kirinyaga,Mount Kenya,2009-11-02,,,false,Established
+202,Kiambu,Kiambu,Kiambu,Mount Kenya,2006-07-03,,,false,Established
+208,Meru,Meru,Meru,Mount Kenya,2000-02-01,,,false,Established
+205,Murang'a,Murang'a,Murang'a,Mount Kenya,2003-08-01,,,false,Established
+209,Nanyuki,Nanyuki,Laikipia,Mount Kenya,2011-04-01,,,false,Established
+204,Nyeri,Nyeri,Nyeri,Mount Kenya,1997-05-05,,,false,Established
+203,Ruiru,Ruiru,Kiambu,Mount Kenya,2024-02-01,,,true,New (opened Feb 2024)
+201,Thika,Thika,Kiambu,Mount Kenya,1999-01-04,,,false,Established
+106,Eastleigh,Nairobi,Nairobi,Nairobi Metro,2008-06-02,,,false,Established
+105,Industrial Area,Nairobi,Nairobi,Nairobi Metro,2001-04-02,,,false,Established
+107,Karen,Nairobi,Nairobi,Nairobi Metro,2012-05-02,,,false,Established
+108,Kasarani,Nairobi,Nairobi,Nairobi Metro,2014-08-01,,,false,Established
+102,Kenyatta Avenue,Nairobi,Nairobi,Nairobi Metro,1995-07-03,,,false,Established
+109,Kitengela,Kitengela,Kajiado,Nairobi Metro,2016-03-01,,,false,Established
+101,Moi Avenue,Nairobi,Nairobi,Nairobi Metro,1998-03-02,2025-06-30,102,false,Closed
+110,Ongata Rongai,Ongata Rongai,Kajiado,Nairobi Metro,2017-10-02,,,false,Established
+111,Syokimau,Syokimau,Machakos,Nairobi Metro,2024-03-01,,,true,New (opened Mar 2024)
+104,Upper Hill,Nairobi,Nairobi,Nairobi Metro,2010-09-01,,,false,Established
+103,Westlands,Nairobi,Nairobi,Nairobi Metro,2005-02-01,,,false,Established
+403,Eldoret,Eldoret,Uasin Gishu,Rift Valley,1999-06-01,,,false,Established
+408,Kapsabet,Kapsabet,Nandi,Rift Valley,2014-02-03,,,false,Established
+404,Kericho,Kericho,Kericho,Rift Valley,2005-03-01,,,false,Established
+407,Kitale,Kitale,Trans Nzoia,Rift Valley,2004-04-01,,,false,Established
+402,Naivasha,Naivasha,Nakuru,Rift Valley,2024-05-02,,,true,New (opened May 2024)
+401,Nakuru,Nakuru,Nakuru,Rift Valley,1997-02-03,,,false,Established
+406,Narok,Narok,Narok,Rift Valley,2012-07-02,,,false,Established
+405,Nyahururu,Nyahururu,Laikipia,Rift Valley,2008-09-01,,,false,Established
+503,Bungoma,Bungoma,Bungoma,Western & Nyanza,2006-01-09,,,false,Established
+507,Busia,Busia,Busia,Western & Nyanza,2010-10-01,,,false,Established
+505,Homa Bay,Homa Bay,Homa Bay,Western & Nyanza,2011-02-01,,,false,Established
+502,Kakamega,Kakamega,Kakamega,Western & Nyanza,2003-05-02,,,false,Established
+504,Kisii,Kisii,Kisii,Western & Nyanza,2001-11-01,,,false,Established
+501,Kisumu,Kisumu,Kisumu,Western & Nyanza,1998-08-03,,,false,Established
+506,Migori,Migori,Migori,Western & Nyanza,2013-06-03,,,false,Established
+508,Siaya,Siaya,Siaya,Western & Nyanza,2016-04-04,,,false,Established

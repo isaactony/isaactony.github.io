@@ -1,0 +1,298 @@
+issue_name,category,severity,fix_owner,branch_name,region_name,issues
+Individual customer without a national ID,KYC,High,Branch operations,Digo Road,Coast,13
+Individual customer without a national ID,KYC,High,Branch operations,Kilifi,Coast,5
+Individual customer without a national ID,KYC,High,Branch operations,Malindi,Coast,2
+Individual customer without a national ID,KYC,High,Branch operations,Mtwapa,Coast,19
+Individual customer without a national ID,KYC,High,Branch operations,Nyali,Coast,10
+Individual customer without a national ID,KYC,High,Branch operations,Ukunda,Coast,2
+Individual customer without a national ID,KYC,High,Branch operations,Voi,Coast,4
+Individual customer without a national ID,KYC,High,Branch operations,Embu,Mount Kenya,8
+Individual customer without a national ID,KYC,High,Branch operations,Kerugoya,Mount Kenya,3
+Individual customer without a national ID,KYC,High,Branch operations,Kiambu,Mount Kenya,4
+Individual customer without a national ID,KYC,High,Branch operations,Meru,Mount Kenya,7
+Individual customer without a national ID,KYC,High,Branch operations,Murang'a,Mount Kenya,7
+Individual customer without a national ID,KYC,High,Branch operations,Nanyuki,Mount Kenya,5
+Individual customer without a national ID,KYC,High,Branch operations,Nyeri,Mount Kenya,7
+Individual customer without a national ID,KYC,High,Branch operations,Ruiru,Mount Kenya,1
+Individual customer without a national ID,KYC,High,Branch operations,Thika,Mount Kenya,12
+Individual customer without a national ID,KYC,High,Branch operations,Eastleigh,Nairobi Metro,6
+Individual customer without a national ID,KYC,High,Branch operations,Industrial Area,Nairobi Metro,10
+Individual customer without a national ID,KYC,High,Branch operations,Karen,Nairobi Metro,5
+Individual customer without a national ID,KYC,High,Branch operations,Kasarani,Nairobi Metro,4
+Individual customer without a national ID,KYC,High,Branch operations,Kenyatta Avenue,Nairobi Metro,22
+Individual customer without a national ID,KYC,High,Branch operations,Ongata Rongai,Nairobi Metro,18
+Individual customer without a national ID,KYC,High,Branch operations,Syokimau,Nairobi Metro,2
+Individual customer without a national ID,KYC,High,Branch operations,Upper Hill,Nairobi Metro,5
+Individual customer without a national ID,KYC,High,Branch operations,Westlands,Nairobi Metro,10
+Individual customer without a national ID,KYC,High,Branch operations,Eldoret,Rift Valley,8
+Individual customer without a national ID,KYC,High,Branch operations,Kapsabet,Rift Valley,16
+Individual customer without a national ID,KYC,High,Branch operations,Kericho,Rift Valley,7
+Individual customer without a national ID,KYC,High,Branch operations,Kitale,Rift Valley,5
+Individual customer without a national ID,KYC,High,Branch operations,Naivasha,Rift Valley,2
+Individual customer without a national ID,KYC,High,Branch operations,Nakuru,Rift Valley,12
+Individual customer without a national ID,KYC,High,Branch operations,Narok,Rift Valley,5
+Individual customer without a national ID,KYC,High,Branch operations,Nyahururu,Rift Valley,1
+Individual customer without a national ID,KYC,High,Branch operations,Bungoma,Western & Nyanza,4
+Individual customer without a national ID,KYC,High,Branch operations,Busia,Western & Nyanza,3
+Individual customer without a national ID,KYC,High,Branch operations,Homa Bay,Western & Nyanza,5
+Individual customer without a national ID,KYC,High,Branch operations,Kakamega,Western & Nyanza,6
+Individual customer without a national ID,KYC,High,Branch operations,Kisii,Western & Nyanza,5
+Individual customer without a national ID,KYC,High,Branch operations,Kisumu,Western & Nyanza,9
+Individual customer without a national ID,KYC,High,Branch operations,Migori,Western & Nyanza,4
+Individual customer without a national ID,KYC,High,Branch operations,Siaya,Western & Nyanza,3
+Loan booked to a branch after it closed,Loans,High,Credit administration,Kenyatta Avenue,Nairobi Metro,60
+Loan principal does not match its repayment schedule,Loans,High,Credit administration,Meru,Mount Kenya,1
+Loan principal does not match its repayment schedule,Loans,High,Credit administration,Ruiru,Mount Kenya,2
+Loan principal does not match its repayment schedule,Loans,High,Credit administration,Kasarani,Nairobi Metro,2
+Loan principal does not match its repayment schedule,Loans,High,Credit administration,Kenyatta Avenue,Nairobi Metro,2
+Loan principal does not match its repayment schedule,Loans,High,Credit administration,Kericho,Rift Valley,1
+Loan principal does not match its repayment schedule,Loans,High,Credit administration,Naivasha,Rift Valley,1
+Second customer record with the same national ID,Customer master,High,Branch operations,Digo Road,Coast,5
+Second customer record with the same national ID,Customer master,High,Branch operations,Malindi,Coast,5
+Second customer record with the same national ID,Customer master,High,Branch operations,Mtwapa,Coast,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Nyali,Coast,4
+Second customer record with the same national ID,Customer master,High,Branch operations,Voi,Coast,4
+Second customer record with the same national ID,Customer master,High,Branch operations,Embu,Mount Kenya,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Kerugoya,Mount Kenya,1
+Second customer record with the same national ID,Customer master,High,Branch operations,Kiambu,Mount Kenya,6
+Second customer record with the same national ID,Customer master,High,Branch operations,Meru,Mount Kenya,4
+Second customer record with the same national ID,Customer master,High,Branch operations,Murang'a,Mount Kenya,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Nanyuki,Mount Kenya,2
+Second customer record with the same national ID,Customer master,High,Branch operations,Nyeri,Mount Kenya,4
+Second customer record with the same national ID,Customer master,High,Branch operations,Ruiru,Mount Kenya,1
+Second customer record with the same national ID,Customer master,High,Branch operations,Thika,Mount Kenya,6
+Second customer record with the same national ID,Customer master,High,Branch operations,Eastleigh,Nairobi Metro,7
+Second customer record with the same national ID,Customer master,High,Branch operations,Industrial Area,Nairobi Metro,2
+Second customer record with the same national ID,Customer master,High,Branch operations,Karen,Nairobi Metro,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Kasarani,Nairobi Metro,7
+Second customer record with the same national ID,Customer master,High,Branch operations,Kenyatta Avenue,Nairobi Metro,10
+Second customer record with the same national ID,Customer master,High,Branch operations,Kitengela,Nairobi Metro,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Ongata Rongai,Nairobi Metro,5
+Second customer record with the same national ID,Customer master,High,Branch operations,Syokimau,Nairobi Metro,1
+Second customer record with the same national ID,Customer master,High,Branch operations,Upper Hill,Nairobi Metro,6
+Second customer record with the same national ID,Customer master,High,Branch operations,Westlands,Nairobi Metro,6
+Second customer record with the same national ID,Customer master,High,Branch operations,Eldoret,Rift Valley,2
+Second customer record with the same national ID,Customer master,High,Branch operations,Kapsabet,Rift Valley,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Kericho,Rift Valley,7
+Second customer record with the same national ID,Customer master,High,Branch operations,Kitale,Rift Valley,7
+Second customer record with the same national ID,Customer master,High,Branch operations,Naivasha,Rift Valley,1
+Second customer record with the same national ID,Customer master,High,Branch operations,Nakuru,Rift Valley,2
+Second customer record with the same national ID,Customer master,High,Branch operations,Narok,Rift Valley,4
+Second customer record with the same national ID,Customer master,High,Branch operations,Nyahururu,Rift Valley,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Bungoma,Western & Nyanza,4
+Second customer record with the same national ID,Customer master,High,Branch operations,Busia,Western & Nyanza,2
+Second customer record with the same national ID,Customer master,High,Branch operations,Homa Bay,Western & Nyanza,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Kakamega,Western & Nyanza,4
+Second customer record with the same national ID,Customer master,High,Branch operations,Kisii,Western & Nyanza,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Kisumu,Western & Nyanza,8
+Second customer record with the same national ID,Customer master,High,Branch operations,Migori,Western & Nyanza,3
+Second customer record with the same national ID,Customer master,High,Branch operations,Siaya,Western & Nyanza,1
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Digo Road,Coast,8
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Malindi,Coast,3
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Mtwapa,Coast,2
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Nyali,Coast,6
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Ukunda,Coast,1
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Voi,Coast,4
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Embu,Mount Kenya,2
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kerugoya,Mount Kenya,1
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kiambu,Mount Kenya,1
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Meru,Mount Kenya,2
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Murang'a,Mount Kenya,8
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Nanyuki,Mount Kenya,2
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Nyeri,Mount Kenya,2
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Ruiru,Mount Kenya,1
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Thika,Mount Kenya,5
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Eastleigh,Nairobi Metro,4
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Industrial Area,Nairobi Metro,3
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Karen,Nairobi Metro,2
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kasarani,Nairobi Metro,2
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kenyatta Avenue,Nairobi Metro,10
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kitengela,Nairobi Metro,2
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Upper Hill,Nairobi Metro,4
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Westlands,Nairobi Metro,3
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Eldoret,Rift Valley,4
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kapsabet,Rift Valley,3
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kericho,Rift Valley,4
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kitale,Rift Valley,1
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Naivasha,Rift Valley,4
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Nakuru,Rift Valley,5
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Narok,Rift Valley,7
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Nyahururu,Rift Valley,3
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Bungoma,Western & Nyanza,3
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Busia,Western & Nyanza,6
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Homa Bay,Western & Nyanza,3
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kakamega,Western & Nyanza,4
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kisii,Western & Nyanza,7
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Kisumu,Western & Nyanza,7
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Migori,Western & Nyanza,5
+Account with transactions dated before its opening date,Accounts,Low,Branch operations,Siaya,Western & Nyanza,6
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Digo Road,Coast,5
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Nyali,Coast,2
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Embu,Mount Kenya,2
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Kerugoya,Mount Kenya,3
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Kiambu,Mount Kenya,2
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Meru,Mount Kenya,3
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Murang'a,Mount Kenya,6
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Nanyuki,Mount Kenya,3
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Thika,Mount Kenya,3
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Eastleigh,Nairobi Metro,5
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Industrial Area,Nairobi Metro,4
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Karen,Nairobi Metro,2
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Kasarani,Nairobi Metro,3
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Kenyatta Avenue,Nairobi Metro,3
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Ongata Rongai,Nairobi Metro,1
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Upper Hill,Nairobi Metro,2
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Westlands,Nairobi Metro,2
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Eldoret,Rift Valley,2
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Kapsabet,Rift Valley,1
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Kericho,Rift Valley,3
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Naivasha,Rift Valley,1
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Nakuru,Rift Valley,3
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Narok,Rift Valley,1
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Nyahururu,Rift Valley,2
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Bungoma,Western & Nyanza,1
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Busia,Western & Nyanza,1
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Homa Bay,Western & Nyanza,1
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Kakamega,Western & Nyanza,2
+Phone number that is not a valid Kenyan mobile number,Customer master,Low,Branch operations,Kisii,Western & Nyanza,4
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Kilifi,Coast,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Mtwapa,Coast,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Nyali,Coast,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Voi,Coast,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Kiambu,Mount Kenya,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Meru,Mount Kenya,3
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Nyeri,Mount Kenya,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Ruiru,Mount Kenya,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Industrial Area,Nairobi Metro,2
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Karen,Nairobi Metro,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Kenyatta Avenue,Nairobi Metro,7
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Westlands,Nairobi Metro,3
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Eldoret,Rift Valley,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Kericho,Rift Valley,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Nakuru,Rift Valley,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Bungoma,Western & Nyanza,1
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Homa Bay,Western & Nyanza,3
+Birth date that makes the customer under 18 or not yet born,Customer master,Medium,Branch operations,Kisumu,Western & Nyanza,3
+Customer without a KRA PIN,KYC,Medium,Branch operations,Digo Road,Coast,27
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kilifi,Coast,15
+Customer without a KRA PIN,KYC,Medium,Branch operations,Malindi,Coast,17
+Customer without a KRA PIN,KYC,Medium,Branch operations,Mtwapa,Coast,33
+Customer without a KRA PIN,KYC,Medium,Branch operations,Nyali,Coast,16
+Customer without a KRA PIN,KYC,Medium,Branch operations,Ukunda,Coast,3
+Customer without a KRA PIN,KYC,Medium,Branch operations,Voi,Coast,10
+Customer without a KRA PIN,KYC,Medium,Branch operations,Embu,Mount Kenya,23
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kerugoya,Mount Kenya,17
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kiambu,Mount Kenya,11
+Customer without a KRA PIN,KYC,Medium,Branch operations,Meru,Mount Kenya,29
+Customer without a KRA PIN,KYC,Medium,Branch operations,Murang'a,Mount Kenya,14
+Customer without a KRA PIN,KYC,Medium,Branch operations,Nanyuki,Mount Kenya,15
+Customer without a KRA PIN,KYC,Medium,Branch operations,Nyeri,Mount Kenya,30
+Customer without a KRA PIN,KYC,Medium,Branch operations,Ruiru,Mount Kenya,5
+Customer without a KRA PIN,KYC,Medium,Branch operations,Thika,Mount Kenya,36
+Customer without a KRA PIN,KYC,Medium,Branch operations,Eastleigh,Nairobi Metro,23
+Customer without a KRA PIN,KYC,Medium,Branch operations,Industrial Area,Nairobi Metro,28
+Customer without a KRA PIN,KYC,Medium,Branch operations,Karen,Nairobi Metro,13
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kasarani,Nairobi Metro,19
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kenyatta Avenue,Nairobi Metro,73
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kitengela,Nairobi Metro,5
+Customer without a KRA PIN,KYC,Medium,Branch operations,Ongata Rongai,Nairobi Metro,29
+Customer without a KRA PIN,KYC,Medium,Branch operations,Syokimau,Nairobi Metro,3
+Customer without a KRA PIN,KYC,Medium,Branch operations,Upper Hill,Nairobi Metro,30
+Customer without a KRA PIN,KYC,Medium,Branch operations,Westlands,Nairobi Metro,30
+Customer without a KRA PIN,KYC,Medium,Branch operations,Eldoret,Rift Valley,30
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kapsabet,Rift Valley,26
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kericho,Rift Valley,21
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kitale,Rift Valley,16
+Customer without a KRA PIN,KYC,Medium,Branch operations,Naivasha,Rift Valley,6
+Customer without a KRA PIN,KYC,Medium,Branch operations,Nakuru,Rift Valley,33
+Customer without a KRA PIN,KYC,Medium,Branch operations,Narok,Rift Valley,12
+Customer without a KRA PIN,KYC,Medium,Branch operations,Nyahururu,Rift Valley,18
+Customer without a KRA PIN,KYC,Medium,Branch operations,Bungoma,Western & Nyanza,23
+Customer without a KRA PIN,KYC,Medium,Branch operations,Busia,Western & Nyanza,11
+Customer without a KRA PIN,KYC,Medium,Branch operations,Homa Bay,Western & Nyanza,15
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kakamega,Western & Nyanza,34
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kisii,Western & Nyanza,31
+Customer without a KRA PIN,KYC,Medium,Branch operations,Kisumu,Western & Nyanza,36
+Customer without a KRA PIN,KYC,Medium,Branch operations,Migori,Western & Nyanza,9
+Customer without a KRA PIN,KYC,Medium,Branch operations,Siaya,Western & Nyanza,6
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Digo Road,Coast,5
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kilifi,Coast,1
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Malindi,Coast,5
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Mtwapa,Coast,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Ukunda,Coast,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Voi,Coast,1
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Embu,Mount Kenya,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kerugoya,Mount Kenya,1
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kiambu,Mount Kenya,4
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Meru,Mount Kenya,8
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Murang'a,Mount Kenya,1
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Nyeri,Mount Kenya,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Ruiru,Mount Kenya,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Thika,Mount Kenya,3
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Eastleigh,Nairobi Metro,6
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Industrial Area,Nairobi Metro,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kasarani,Nairobi Metro,3
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kenyatta Avenue,Nairobi Metro,12
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kitengela,Nairobi Metro,3
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Ongata Rongai,Nairobi Metro,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Syokimau,Nairobi Metro,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Upper Hill,Nairobi Metro,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Westlands,Nairobi Metro,4
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Eldoret,Rift Valley,6
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kapsabet,Rift Valley,1
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kericho,Rift Valley,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kitale,Rift Valley,4
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Naivasha,Rift Valley,1
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Nakuru,Rift Valley,4
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Narok,Rift Valley,3
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Nyahururu,Rift Valley,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Bungoma,Western & Nyanza,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Busia,Western & Nyanza,2
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Homa Bay,Western & Nyanza,1
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kakamega,Western & Nyanza,5
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kisii,Western & Nyanza,7
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Kisumu,Western & Nyanza,3
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Migori,Western & Nyanza,4
+KRA PIN in the wrong format,KYC,Medium,Branch operations,Siaya,Western & Nyanza,2
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Digo Road,Coast,167
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kilifi,Coast,50
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Malindi,Coast,97
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Mtwapa,Coast,52
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Nyali,Coast,93
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Ukunda,Coast,34
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Voi,Coast,56
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Embu,Mount Kenya,95
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kerugoya,Mount Kenya,85
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kiambu,Mount Kenya,86
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Meru,Mount Kenya,148
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Murang'a,Mount Kenya,102
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Nanyuki,Mount Kenya,54
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Nyeri,Mount Kenya,128
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Ruiru,Mount Kenya,10
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Thika,Mount Kenya,144
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Eastleigh,Nairobi Metro,114
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Industrial Area,Nairobi Metro,143
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Karen,Nairobi Metro,72
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kasarani,Nairobi Metro,97
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kenyatta Avenue,Nairobi Metro,346
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kitengela,Nairobi Metro,54
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Ongata Rongai,Nairobi Metro,44
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Syokimau,Nairobi Metro,14
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Upper Hill,Nairobi Metro,111
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Westlands,Nairobi Metro,157
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Eldoret,Rift Valley,172
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kapsabet,Rift Valley,45
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kericho,Rift Valley,94
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kitale,Rift Valley,105
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Naivasha,Rift Valley,8
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Nakuru,Rift Valley,190
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Narok,Rift Valley,44
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Nyahururu,Rift Valley,55
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Bungoma,Western & Nyanza,104
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Busia,Western & Nyanza,55
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Homa Bay,Western & Nyanza,69
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kakamega,Western & Nyanza,116
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kisii,Western & Nyanza,95
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Kisumu,Western & Nyanza,175
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Migori,Western & Nyanza,61
+Transaction written twice by the extract job,Extract,Medium,Data engineering,Siaya,Western & Nyanza,33

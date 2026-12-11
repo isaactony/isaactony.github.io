@@ -1,0 +1,1621 @@
+month_end,region_name,channel_name,channel_group,is_customer_initiated,transactions,value
+2023-01-31,Coast,Agent,Agent,true,2743,108496507
+2023-01-31,Coast,ATM and cash deposit machine,Self-service,true,2323,84897137
+2023-01-31,Coast,Banking hall,Branch,true,2224,215395611
+2023-01-31,Coast,Card,Self-service,true,1155,23472155
+2023-01-31,Coast,Internet banking,Digital,true,2015,986538306
+2023-01-31,Coast,Mobile app,Digital,true,3634,477615762
+2023-01-31,Coast,Mobile money,Digital,true,3873,177267663
+2023-01-31,Coast,System posting,System,false,6181,1513352794
+2023-01-31,Coast,USSD,Digital,true,2096,69578699
+2023-01-31,Mount Kenya,Agent,Agent,true,3992,146021639
+2023-01-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,3658,125311857
+2023-01-31,Mount Kenya,Banking hall,Branch,true,3001,264013161
+2023-01-31,Mount Kenya,Card,Self-service,true,1915,35324875
+2023-01-31,Mount Kenya,Internet banking,Digital,true,3395,1448470552
+2023-01-31,Mount Kenya,Mobile app,Digital,true,5944,606692234
+2023-01-31,Mount Kenya,Mobile money,Digital,true,4964,240383448
+2023-01-31,Mount Kenya,System posting,System,false,10215,2126301133
+2023-01-31,Mount Kenya,USSD,Digital,true,3275,100125044
+2023-01-31,Nairobi Metro,Agent,Agent,true,6776,243254939
+2023-01-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,5959,207363952
+2023-01-31,Nairobi Metro,Banking hall,Branch,true,3162,195124236
+2023-01-31,Nairobi Metro,Card,Self-service,true,2462,49264115
+2023-01-31,Nairobi Metro,Internet banking,Digital,true,4585,1421675537
+2023-01-31,Nairobi Metro,Mobile app,Digital,true,7824,627153780
+2023-01-31,Nairobi Metro,Mobile money,Digital,true,8815,329349313
+2023-01-31,Nairobi Metro,System posting,System,false,12750,1994272237
+2023-01-31,Nairobi Metro,USSD,Digital,true,4355,146009440
+2023-01-31,Rift Valley,Agent,Agent,true,3072,118764053
+2023-01-31,Rift Valley,ATM and cash deposit machine,Self-service,true,2836,113608790
+2023-01-31,Rift Valley,Banking hall,Branch,true,2713,296388964
+2023-01-31,Rift Valley,Card,Self-service,true,1547,27968027
+2023-01-31,Rift Valley,Internet banking,Digital,true,2940,1526414204
+2023-01-31,Rift Valley,Mobile app,Digital,true,4737,529368112
+2023-01-31,Rift Valley,Mobile money,Digital,true,3931,193476734
+2023-01-31,Rift Valley,System posting,System,false,8469,2237529064
+2023-01-31,Rift Valley,USSD,Digital,true,2672,83980656
+2023-01-31,Western & Nyanza,Agent,Agent,true,3263,115681505
+2023-01-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,2904,102484861
+2023-01-31,Western & Nyanza,Banking hall,Branch,true,3335,218829186
+2023-01-31,Western & Nyanza,Card,Self-service,true,1666,29946494
+2023-01-31,Western & Nyanza,Internet banking,Digital,true,2908,1037000370
+2023-01-31,Western & Nyanza,Mobile app,Digital,true,4879,427579905
+2023-01-31,Western & Nyanza,Mobile money,Digital,true,4541,189012213
+2023-01-31,Western & Nyanza,System posting,System,false,8529,1488870488
+2023-01-31,Western & Nyanza,USSD,Digital,true,2812,79335701
+2023-02-28,Coast,Agent,Agent,true,2666,104166317
+2023-02-28,Coast,ATM and cash deposit machine,Self-service,true,2269,86522292
+2023-02-28,Coast,Banking hall,Branch,true,2199,255081376
+2023-02-28,Coast,Card,Self-service,true,1106,22574893
+2023-02-28,Coast,Internet banking,Digital,true,2151,1126569536
+2023-02-28,Coast,Mobile app,Digital,true,3672,423698810
+2023-02-28,Coast,Mobile money,Digital,true,3880,174999684
+2023-02-28,Coast,System posting,System,false,6212,1630865361
+2023-02-28,Coast,USSD,Digital,true,1974,67884456
+2023-02-28,Mount Kenya,Agent,Agent,true,4158,148805642
+2023-02-28,Mount Kenya,ATM and cash deposit machine,Self-service,true,3626,128087141
+2023-02-28,Mount Kenya,Banking hall,Branch,true,3059,281315855
+2023-02-28,Mount Kenya,Card,Self-service,true,2033,36519767
+2023-02-28,Mount Kenya,Internet banking,Digital,true,3378,1288273817
+2023-02-28,Mount Kenya,Mobile app,Digital,true,6076,627254385
+2023-02-28,Mount Kenya,Mobile money,Digital,true,5081,225741458
+2023-02-28,Mount Kenya,System posting,System,false,10395,2066086009
+2023-02-28,Mount Kenya,USSD,Digital,true,3344,102182446
+2023-02-28,Nairobi Metro,Agent,Agent,true,6820,232337540
+2023-02-28,Nairobi Metro,ATM and cash deposit machine,Self-service,true,5979,208331650
+2023-02-28,Nairobi Metro,Banking hall,Branch,true,3238,185145489
+2023-02-28,Nairobi Metro,Card,Self-service,true,2428,50640537
+2023-02-28,Nairobi Metro,Internet banking,Digital,true,4750,1469517696
+2023-02-28,Nairobi Metro,Mobile app,Digital,true,7904,679551894
+2023-02-28,Nairobi Metro,Mobile money,Digital,true,8768,328920590
+2023-02-28,Nairobi Metro,System posting,System,false,12859,2083758538
+2023-02-28,Nairobi Metro,USSD,Digital,true,4378,144155110
+2023-02-28,Rift Valley,Agent,Agent,true,3211,130163042
+2023-02-28,Rift Valley,ATM and cash deposit machine,Self-service,true,2775,106179834
+2023-02-28,Rift Valley,Banking hall,Branch,true,2775,243237044
+2023-02-28,Rift Valley,Card,Self-service,true,1564,26929121
+2023-02-28,Rift Valley,Internet banking,Digital,true,2931,1561106937
+2023-02-28,Rift Valley,Mobile app,Digital,true,5020,550636793
+2023-02-28,Rift Valley,Mobile money,Digital,true,4018,196688540
+2023-02-28,Rift Valley,System posting,System,false,8438,2202036341
+2023-02-28,Rift Valley,USSD,Digital,true,2686,87250786
+2023-02-28,Western & Nyanza,Agent,Agent,true,3357,119598559
+2023-02-28,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3015,103130786
+2023-02-28,Western & Nyanza,Banking hall,Branch,true,3319,208327911
+2023-02-28,Western & Nyanza,Card,Self-service,true,1694,29711916
+2023-02-28,Western & Nyanza,Internet banking,Digital,true,2957,1043699778
+2023-02-28,Western & Nyanza,Mobile app,Digital,true,5060,450946024
+2023-02-28,Western & Nyanza,Mobile money,Digital,true,4526,194069879
+2023-02-28,Western & Nyanza,System posting,System,false,8634,1520977626
+2023-02-28,Western & Nyanza,USSD,Digital,true,2877,88935801
+2023-03-31,Coast,Agent,Agent,true,2611,110630161
+2023-03-31,Coast,ATM and cash deposit machine,Self-service,true,2324,98018861
+2023-03-31,Coast,Banking hall,Branch,true,2222,211814158
+2023-03-31,Coast,Card,Self-service,true,1163,24251721
+2023-03-31,Coast,Internet banking,Digital,true,2297,1154305491
+2023-03-31,Coast,Mobile app,Digital,true,3694,461097554
+2023-03-31,Coast,Mobile money,Digital,true,3905,177519344
+2023-03-31,Coast,System posting,System,false,6250,1622295045
+2023-03-31,Coast,USSD,Digital,true,1974,67158408
+2023-03-31,Mount Kenya,Agent,Agent,true,4112,162866047
+2023-03-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,3794,138909846
+2023-03-31,Mount Kenya,Banking hall,Branch,true,3160,263176063
+2023-03-31,Mount Kenya,Card,Self-service,true,1989,38841517
+2023-03-31,Mount Kenya,Internet banking,Digital,true,3600,1496636084
+2023-03-31,Mount Kenya,Mobile app,Digital,true,6180,575539680
+2023-03-31,Mount Kenya,Mobile money,Digital,true,5045,225306891
+2023-03-31,Mount Kenya,System posting,System,false,10479,2147290265
+2023-03-31,Mount Kenya,USSD,Digital,true,3350,103534155
+2023-03-31,Nairobi Metro,Agent,Agent,true,6663,234015815
+2023-03-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6228,212204915
+2023-03-31,Nairobi Metro,Banking hall,Branch,true,3182,202693972
+2023-03-31,Nairobi Metro,Card,Self-service,true,2456,49109130
+2023-03-31,Nairobi Metro,Internet banking,Digital,true,4794,1474845425
+2023-03-31,Nairobi Metro,Mobile app,Digital,true,8059,701005019
+2023-03-31,Nairobi Metro,Mobile money,Digital,true,9077,343254896
+2023-03-31,Nairobi Metro,System posting,System,false,12950,2105118170
+2023-03-31,Nairobi Metro,USSD,Digital,true,4285,145343085
+2023-03-31,Rift Valley,Agent,Agent,true,3234,128312990
+2023-03-31,Rift Valley,ATM and cash deposit machine,Self-service,true,2930,108675122
+2023-03-31,Rift Valley,Banking hall,Branch,true,2766,272994118
+2023-03-31,Rift Valley,Card,Self-service,true,1597,29632328
+2023-03-31,Rift Valley,Internet banking,Digital,true,2981,1606964255
+2023-03-31,Rift Valley,Mobile app,Digital,true,5014,650502190
+2023-03-31,Rift Valley,Mobile money,Digital,true,4056,205744168
+2023-03-31,Rift Valley,System posting,System,false,8472,2341231835
+2023-03-31,Rift Valley,USSD,Digital,true,2711,82335656
+2023-03-31,Western & Nyanza,Agent,Agent,true,3216,123180931
+2023-03-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,2959,113732394
+2023-03-31,Western & Nyanza,Banking hall,Branch,true,3220,252108658
+2023-03-31,Western & Nyanza,Card,Self-service,true,1528,28714829
+2023-03-31,Western & Nyanza,Internet banking,Digital,true,2892,1028798506
+2023-03-31,Western & Nyanza,Mobile app,Digital,true,5065,506603948
+2023-03-31,Western & Nyanza,Mobile money,Digital,true,4498,181388867
+2023-03-31,Western & Nyanza,System posting,System,false,8775,1612161951
+2023-03-31,Western & Nyanza,USSD,Digital,true,2770,89601607
+2023-04-30,Coast,Agent,Agent,true,2723,111681544
+2023-04-30,Coast,ATM and cash deposit machine,Self-service,true,2491,106180186
+2023-04-30,Coast,Banking hall,Branch,true,2140,198216488
+2023-04-30,Coast,Card,Self-service,true,1171,23329871
+2023-04-30,Coast,Internet banking,Digital,true,2121,1029816235
+2023-04-30,Coast,Mobile app,Digital,true,4041,580883996
+2023-04-30,Coast,Mobile money,Digital,true,3978,181332419
+2023-04-30,Coast,System posting,System,false,6337,1630719588
+2023-04-30,Coast,USSD,Digital,true,2012,70336249
+2023-04-30,Mount Kenya,Agent,Agent,true,4137,155042769
+2023-04-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,3778,143659491
+2023-04-30,Mount Kenya,Banking hall,Branch,true,2943,221706646
+2023-04-30,Mount Kenya,Card,Self-service,true,1942,36953912
+2023-04-30,Mount Kenya,Internet banking,Digital,true,3483,1581294696
+2023-04-30,Mount Kenya,Mobile app,Digital,true,6255,564665137
+2023-04-30,Mount Kenya,Mobile money,Digital,true,5137,236757849
+2023-04-30,Mount Kenya,System posting,System,false,10565,2183456525
+2023-04-30,Mount Kenya,USSD,Digital,true,3309,105932713
+2023-04-30,Nairobi Metro,Agent,Agent,true,6936,259285473
+2023-04-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6122,216282019
+2023-04-30,Nairobi Metro,Banking hall,Branch,true,3125,185836450
+2023-04-30,Nairobi Metro,Card,Self-service,true,2450,50492977
+2023-04-30,Nairobi Metro,Internet banking,Digital,true,4916,1404451690
+2023-04-30,Nairobi Metro,Mobile app,Digital,true,8186,732434030
+2023-04-30,Nairobi Metro,Mobile money,Digital,true,9100,342711804
+2023-04-30,Nairobi Metro,System posting,System,false,13116,2062906437
+2023-04-30,Nairobi Metro,USSD,Digital,true,4223,141254925
+2023-04-30,Rift Valley,Agent,Agent,true,3390,126115966
+2023-04-30,Rift Valley,ATM and cash deposit machine,Self-service,true,2943,120541809
+2023-04-30,Rift Valley,Banking hall,Branch,true,2624,303901107
+2023-04-30,Rift Valley,Card,Self-service,true,1522,28897611
+2023-04-30,Rift Valley,Internet banking,Digital,true,2997,1503631670
+2023-04-30,Rift Valley,Mobile app,Digital,true,5063,674157680
+2023-04-30,Rift Valley,Mobile money,Digital,true,4132,202683863
+2023-04-30,Rift Valley,System posting,System,false,8650,2215835571
+2023-04-30,Rift Valley,USSD,Digital,true,2805,90043253
+2023-04-30,Western & Nyanza,Agent,Agent,true,3325,125642561
+2023-04-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,2950,106377687
+2023-04-30,Western & Nyanza,Banking hall,Branch,true,3294,240814256
+2023-04-30,Western & Nyanza,Card,Self-service,true,1614,31648506
+2023-04-30,Western & Nyanza,Internet banking,Digital,true,2996,1017493784
+2023-04-30,Western & Nyanza,Mobile app,Digital,true,5145,514630517
+2023-04-30,Western & Nyanza,Mobile money,Digital,true,4685,199339315
+2023-04-30,Western & Nyanza,System posting,System,false,8834,1623096036
+2023-04-30,Western & Nyanza,USSD,Digital,true,2793,92214537
+2023-05-31,Coast,Agent,Agent,true,2738,113550555
+2023-05-31,Coast,ATM and cash deposit machine,Self-service,true,2499,96572952
+2023-05-31,Coast,Banking hall,Branch,true,2152,224503405
+2023-05-31,Coast,Card,Self-service,true,1211,26008270
+2023-05-31,Coast,Internet banking,Digital,true,2206,1175790759
+2023-05-31,Coast,Mobile app,Digital,true,3845,528892303
+2023-05-31,Coast,Mobile money,Digital,true,3890,183801444
+2023-05-31,Coast,System posting,System,false,6398,1693733527
+2023-05-31,Coast,USSD,Digital,true,1951,73176472
+2023-05-31,Mount Kenya,Agent,Agent,true,4170,157557368
+2023-05-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,3848,145491501
+2023-05-31,Mount Kenya,Banking hall,Branch,true,3069,244494721
+2023-05-31,Mount Kenya,Card,Self-service,true,2015,39660193
+2023-05-31,Mount Kenya,Internet banking,Digital,true,3544,1443948767
+2023-05-31,Mount Kenya,Mobile app,Digital,true,6446,662350344
+2023-05-31,Mount Kenya,Mobile money,Digital,true,5274,246049817
+2023-05-31,Mount Kenya,System posting,System,false,10679,2168085607
+2023-05-31,Mount Kenya,USSD,Digital,true,3301,109354011
+2023-05-31,Nairobi Metro,Agent,Agent,true,7206,252365693
+2023-05-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6312,224412044
+2023-05-31,Nairobi Metro,Banking hall,Branch,true,3078,178493839
+2023-05-31,Nairobi Metro,Card,Self-service,true,2509,52585555
+2023-05-31,Nairobi Metro,Internet banking,Digital,true,4878,1474622310
+2023-05-31,Nairobi Metro,Mobile app,Digital,true,8308,775913734
+2023-05-31,Nairobi Metro,Mobile money,Digital,true,9294,358099968
+2023-05-31,Nairobi Metro,System posting,System,false,13104,2127824816
+2023-05-31,Nairobi Metro,USSD,Digital,true,4246,141061237
+2023-05-31,Rift Valley,Agent,Agent,true,3307,139299892
+2023-05-31,Rift Valley,ATM and cash deposit machine,Self-service,true,2980,112176470
+2023-05-31,Rift Valley,Banking hall,Branch,true,2673,320797389
+2023-05-31,Rift Valley,Card,Self-service,true,1563,28690558
+2023-05-31,Rift Valley,Internet banking,Digital,true,3010,1502720000
+2023-05-31,Rift Valley,Mobile app,Digital,true,5051,628078218
+2023-05-31,Rift Valley,Mobile money,Digital,true,4069,197235838
+2023-05-31,Rift Valley,System posting,System,false,8678,2257258982
+2023-05-31,Rift Valley,USSD,Digital,true,2665,78916945
+2023-05-31,Western & Nyanza,Agent,Agent,true,3345,120316804
+2023-05-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3022,102243066
+2023-05-31,Western & Nyanza,Banking hall,Branch,true,3331,279384661
+2023-05-31,Western & Nyanza,Card,Self-service,true,1718,30878244
+2023-05-31,Western & Nyanza,Internet banking,Digital,true,2929,1022118875
+2023-05-31,Western & Nyanza,Mobile app,Digital,true,5177,498948544
+2023-05-31,Western & Nyanza,Mobile money,Digital,true,4616,201522019
+2023-05-31,Western & Nyanza,System posting,System,false,8835,1682192415
+2023-05-31,Western & Nyanza,USSD,Digital,true,2749,84098948
+2023-06-30,Coast,Agent,Agent,true,2875,119120781
+2023-06-30,Coast,ATM and cash deposit machine,Self-service,true,2504,101729607
+2023-06-30,Coast,Banking hall,Branch,true,2192,216904851
+2023-06-30,Coast,Card,Self-service,true,1189,23867195
+2023-06-30,Coast,Internet banking,Digital,true,2204,1106556496
+2023-06-30,Coast,Mobile app,Digital,true,3964,527832783
+2023-06-30,Coast,Mobile money,Digital,true,4017,183108221
+2023-06-30,Coast,System posting,System,false,6445,1717908485
+2023-06-30,Coast,USSD,Digital,true,1968,64622536
+2023-06-30,Mount Kenya,Agent,Agent,true,4234,173832967
+2023-06-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,3816,142213562
+2023-06-30,Mount Kenya,Banking hall,Branch,true,2934,234867440
+2023-06-30,Mount Kenya,Card,Self-service,true,1950,38049805
+2023-06-30,Mount Kenya,Internet banking,Digital,true,3563,1581731571
+2023-06-30,Mount Kenya,Mobile app,Digital,true,6396,639349974
+2023-06-30,Mount Kenya,Mobile money,Digital,true,5237,243984586
+2023-06-30,Mount Kenya,System posting,System,false,10687,2255355768
+2023-06-30,Mount Kenya,USSD,Digital,true,3236,108769336
+2023-06-30,Nairobi Metro,Agent,Agent,true,7181,262395054
+2023-06-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6406,227660906
+2023-06-30,Nairobi Metro,Banking hall,Branch,true,3059,205762623
+2023-06-30,Nairobi Metro,Card,Self-service,true,2522,50639332
+2023-06-30,Nairobi Metro,Internet banking,Digital,true,4871,1483517690
+2023-06-30,Nairobi Metro,Mobile app,Digital,true,8592,690844284
+2023-06-30,Nairobi Metro,Mobile money,Digital,true,9479,364900183
+2023-06-30,Nairobi Metro,System posting,System,false,13174,2090871876
+2023-06-30,Nairobi Metro,USSD,Digital,true,4292,141292201
+2023-06-30,Rift Valley,Agent,Agent,true,3268,133067238
+2023-06-30,Rift Valley,ATM and cash deposit machine,Self-service,true,3049,125305337
+2023-06-30,Rift Valley,Banking hall,Branch,true,2668,240308188
+2023-06-30,Rift Valley,Card,Self-service,true,1629,31059555
+2023-06-30,Rift Valley,Internet banking,Digital,true,3087,1730810695
+2023-06-30,Rift Valley,Mobile app,Digital,true,5174,608827886
+2023-06-30,Rift Valley,Mobile money,Digital,true,4201,212480382
+2023-06-30,Rift Valley,System posting,System,false,8708,2390628067
+2023-06-30,Rift Valley,USSD,Digital,true,2516,85306415
+2023-06-30,Western & Nyanza,Agent,Agent,true,3339,121999180
+2023-06-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3084,114405964
+2023-06-30,Western & Nyanza,Banking hall,Branch,true,3324,244062756
+2023-06-30,Western & Nyanza,Card,Self-service,true,1671,32945627
+2023-06-30,Western & Nyanza,Internet banking,Digital,true,3071,1291991243
+2023-06-30,Western & Nyanza,Mobile app,Digital,true,5453,503576270
+2023-06-30,Western & Nyanza,Mobile money,Digital,true,4745,203654500
+2023-06-30,Western & Nyanza,System posting,System,false,8933,1820382979
+2023-06-30,Western & Nyanza,USSD,Digital,true,2739,82794607
+2023-07-31,Coast,Agent,Agent,true,2933,115133917
+2023-07-31,Coast,ATM and cash deposit machine,Self-service,true,2530,103053865
+2023-07-31,Coast,Banking hall,Branch,true,2236,185585122
+2023-07-31,Coast,Card,Self-service,true,1215,24624688
+2023-07-31,Coast,Internet banking,Digital,true,2355,1177485363
+2023-07-31,Coast,Mobile app,Digital,true,3929,482508238
+2023-07-31,Coast,Mobile money,Digital,true,3954,180157752
+2023-07-31,Coast,System posting,System,false,6505,1669189613
+2023-07-31,Coast,USSD,Digital,true,1954,72527215
+2023-07-31,Mount Kenya,Agent,Agent,true,4286,168172073
+2023-07-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,3930,149649803
+2023-07-31,Mount Kenya,Banking hall,Branch,true,3044,218868535
+2023-07-31,Mount Kenya,Card,Self-service,true,2046,38672762
+2023-07-31,Mount Kenya,Internet banking,Digital,true,3610,1577813034
+2023-07-31,Mount Kenya,Mobile app,Digital,true,6409,589949569
+2023-07-31,Mount Kenya,Mobile money,Digital,true,5332,256424558
+2023-07-31,Mount Kenya,System posting,System,false,10716,2193160936
+2023-07-31,Mount Kenya,USSD,Digital,true,3216,104073394
+2023-07-31,Nairobi Metro,Agent,Agent,true,7219,261638190
+2023-07-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6274,221484661
+2023-07-31,Nairobi Metro,Banking hall,Branch,true,3160,188700210
+2023-07-31,Nairobi Metro,Card,Self-service,true,2592,55135156
+2023-07-31,Nairobi Metro,Internet banking,Digital,true,5069,1538026405
+2023-07-31,Nairobi Metro,Mobile app,Digital,true,8572,713343719
+2023-07-31,Nairobi Metro,Mobile money,Digital,true,9390,367732702
+2023-07-31,Nairobi Metro,System posting,System,false,13296,2163962409
+2023-07-31,Nairobi Metro,USSD,Digital,true,4253,134082054
+2023-07-31,Rift Valley,Agent,Agent,true,3270,130781998
+2023-07-31,Rift Valley,ATM and cash deposit machine,Self-service,true,2893,114459051
+2023-07-31,Rift Valley,Banking hall,Branch,true,2669,298531125
+2023-07-31,Rift Valley,Card,Self-service,true,1559,29138815
+2023-07-31,Rift Valley,Internet banking,Digital,true,2946,1610675487
+2023-07-31,Rift Valley,Mobile app,Digital,true,5272,628127470
+2023-07-31,Rift Valley,Mobile money,Digital,true,4141,223438944
+2023-07-31,Rift Valley,System posting,System,false,8832,2328763511
+2023-07-31,Rift Valley,USSD,Digital,true,2676,93059409
+2023-07-31,Western & Nyanza,Agent,Agent,true,3411,130117662
+2023-07-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3136,111610962
+2023-07-31,Western & Nyanza,Banking hall,Branch,true,3275,262674479
+2023-07-31,Western & Nyanza,Card,Self-service,true,1712,32870593
+2023-07-31,Western & Nyanza,Internet banking,Digital,true,2973,1184518710
+2023-07-31,Western & Nyanza,Mobile app,Digital,true,5559,570332383
+2023-07-31,Western & Nyanza,Mobile money,Digital,true,4768,215269201
+2023-07-31,Western & Nyanza,System posting,System,false,9042,1820119502
+2023-07-31,Western & Nyanza,USSD,Digital,true,2719,85181059
+2023-08-31,Coast,Agent,Agent,true,2994,129258152
+2023-08-31,Coast,ATM and cash deposit machine,Self-service,true,2550,114164534
+2023-08-31,Coast,Banking hall,Branch,true,2206,214578379
+2023-08-31,Coast,Card,Self-service,true,1234,24382811
+2023-08-31,Coast,Internet banking,Digital,true,2347,1073342724
+2023-08-31,Coast,Mobile app,Digital,true,4087,508236806
+2023-08-31,Coast,Mobile money,Digital,true,3921,194594770
+2023-08-31,Coast,System posting,System,false,6516,1664425116
+2023-08-31,Coast,USSD,Digital,true,1970,68037727
+2023-08-31,Mount Kenya,Agent,Agent,true,4376,171670775
+2023-08-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,3915,145063296
+2023-08-31,Mount Kenya,Banking hall,Branch,true,3022,235275034
+2023-08-31,Mount Kenya,Card,Self-service,true,2059,39237379
+2023-08-31,Mount Kenya,Internet banking,Digital,true,3707,1565624698
+2023-08-31,Mount Kenya,Mobile app,Digital,true,6609,663922093
+2023-08-31,Mount Kenya,Mobile money,Digital,true,5196,242247444
+2023-08-31,Mount Kenya,System posting,System,false,10845,2256279000
+2023-08-31,Mount Kenya,USSD,Digital,true,3245,100974763
+2023-08-31,Nairobi Metro,Agent,Agent,true,7366,272442353
+2023-08-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6450,241074066
+2023-08-31,Nairobi Metro,Banking hall,Branch,true,3045,175808386
+2023-08-31,Nairobi Metro,Card,Self-service,true,2525,53371441
+2023-08-31,Nairobi Metro,Internet banking,Digital,true,4957,1562957362
+2023-08-31,Nairobi Metro,Mobile app,Digital,true,8704,740747828
+2023-08-31,Nairobi Metro,Mobile money,Digital,true,9652,379127975
+2023-08-31,Nairobi Metro,System posting,System,false,13444,2242379366
+2023-08-31,Nairobi Metro,USSD,Digital,true,4246,145780026
+2023-08-31,Rift Valley,Agent,Agent,true,3314,134948471
+2023-08-31,Rift Valley,ATM and cash deposit machine,Self-service,true,2978,124585981
+2023-08-31,Rift Valley,Banking hall,Branch,true,2614,271159671
+2023-08-31,Rift Valley,Card,Self-service,true,1627,30742115
+2023-08-31,Rift Valley,Internet banking,Digital,true,3032,1552286093
+2023-08-31,Rift Valley,Mobile app,Digital,true,5397,745272924
+2023-08-31,Rift Valley,Mobile money,Digital,true,4249,223703238
+2023-08-31,Rift Valley,System posting,System,false,8804,2354300964
+2023-08-31,Rift Valley,USSD,Digital,true,2621,94655027
+2023-08-31,Western & Nyanza,Agent,Agent,true,3558,139914691
+2023-08-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3116,114305191
+2023-08-31,Western & Nyanza,Banking hall,Branch,true,3295,231053661
+2023-08-31,Western & Nyanza,Card,Self-service,true,1603,31335947
+2023-08-31,Western & Nyanza,Internet banking,Digital,true,3135,1296836541
+2023-08-31,Western & Nyanza,Mobile app,Digital,true,5488,624014057
+2023-08-31,Western & Nyanza,Mobile money,Digital,true,4676,202458982
+2023-08-31,Western & Nyanza,System posting,System,false,9113,1968346702
+2023-08-31,Western & Nyanza,USSD,Digital,true,2629,79491357
+2023-09-30,Coast,Agent,Agent,true,2852,120427219
+2023-09-30,Coast,ATM and cash deposit machine,Self-service,true,2623,106747833
+2023-09-30,Coast,Banking hall,Branch,true,2238,218721429
+2023-09-30,Coast,Card,Self-service,true,1251,26349279
+2023-09-30,Coast,Internet banking,Digital,true,2327,1118828898
+2023-09-30,Coast,Mobile app,Digital,true,4052,539111652
+2023-09-30,Coast,Mobile money,Digital,true,4124,181137224
+2023-09-30,Coast,System posting,System,false,6676,1683949707
+2023-09-30,Coast,USSD,Digital,true,1998,71417336
+2023-09-30,Mount Kenya,Agent,Agent,true,4464,187347279
+2023-09-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,3962,158414293
+2023-09-30,Mount Kenya,Banking hall,Branch,true,2902,210489525
+2023-09-30,Mount Kenya,Card,Self-service,true,2111,41621513
+2023-09-30,Mount Kenya,Internet banking,Digital,true,3671,1612656683
+2023-09-30,Mount Kenya,Mobile app,Digital,true,6684,674424217
+2023-09-30,Mount Kenya,Mobile money,Digital,true,5347,269392019
+2023-09-30,Mount Kenya,System posting,System,false,10881,2319319586
+2023-09-30,Mount Kenya,USSD,Digital,true,3135,107946267
+2023-09-30,Nairobi Metro,Agent,Agent,true,7441,273777350
+2023-09-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6396,227459863
+2023-09-30,Nairobi Metro,Banking hall,Branch,true,3069,194910103
+2023-09-30,Nairobi Metro,Card,Self-service,true,2648,53923323
+2023-09-30,Nairobi Metro,Internet banking,Digital,true,4954,1478998237
+2023-09-30,Nairobi Metro,Mobile app,Digital,true,8934,823841218
+2023-09-30,Nairobi Metro,Mobile money,Digital,true,9582,378393986
+2023-09-30,Nairobi Metro,System posting,System,false,13452,2188776843
+2023-09-30,Nairobi Metro,USSD,Digital,true,4193,140428419
+2023-09-30,Rift Valley,Agent,Agent,true,3388,153287062
+2023-09-30,Rift Valley,ATM and cash deposit machine,Self-service,true,3107,128919588
+2023-09-30,Rift Valley,Banking hall,Branch,true,2690,282153197
+2023-09-30,Rift Valley,Card,Self-service,true,1534,29227538
+2023-09-30,Rift Valley,Internet banking,Digital,true,2991,1577884986
+2023-09-30,Rift Valley,Mobile app,Digital,true,5339,692800117
+2023-09-30,Rift Valley,Mobile money,Digital,true,4128,234291718
+2023-09-30,Rift Valley,System posting,System,false,8728,2289415068
+2023-09-30,Rift Valley,USSD,Digital,true,2530,82768713
+2023-09-30,Western & Nyanza,Agent,Agent,true,3599,134144792
+2023-09-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3222,118942443
+2023-09-30,Western & Nyanza,Banking hall,Branch,true,3112,238387910
+2023-09-30,Western & Nyanza,Card,Self-service,true,1711,33420789
+2023-09-30,Western & Nyanza,Internet banking,Digital,true,3234,1311297255
+2023-09-30,Western & Nyanza,Mobile app,Digital,true,5617,582885187
+2023-09-30,Western & Nyanza,Mobile money,Digital,true,4712,210864633
+2023-09-30,Western & Nyanza,System posting,System,false,9257,1971900219
+2023-09-30,Western & Nyanza,USSD,Digital,true,2706,88235010
+2023-10-31,Coast,Agent,Agent,true,3034,123371562
+2023-10-31,Coast,ATM and cash deposit machine,Self-service,true,2611,108416451
+2023-10-31,Coast,Banking hall,Branch,true,2166,257606627
+2023-10-31,Coast,Card,Self-service,true,1250,27467064
+2023-10-31,Coast,Internet banking,Digital,true,2459,1242718221
+2023-10-31,Coast,Mobile app,Digital,true,4167,428173337
+2023-10-31,Coast,Mobile money,Digital,true,4078,199416918
+2023-10-31,Coast,System posting,System,false,6687,1757719172
+2023-10-31,Coast,USSD,Digital,true,1913,70766803
+2023-10-31,Mount Kenya,Agent,Agent,true,4445,193082343
+2023-10-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4004,169377541
+2023-10-31,Mount Kenya,Banking hall,Branch,true,2837,234004532
+2023-10-31,Mount Kenya,Card,Self-service,true,2098,46845317
+2023-10-31,Mount Kenya,Internet banking,Digital,true,3793,1523936692
+2023-10-31,Mount Kenya,Mobile app,Digital,true,6664,763832123
+2023-10-31,Mount Kenya,Mobile money,Digital,true,5313,277079217
+2023-10-31,Mount Kenya,System posting,System,false,11069,2340528986
+2023-10-31,Mount Kenya,USSD,Digital,true,3118,110570203
+2023-10-31,Nairobi Metro,Agent,Agent,true,7435,274082827
+2023-10-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6550,240539625
+2023-10-31,Nairobi Metro,Banking hall,Branch,true,3064,193210572
+2023-10-31,Nairobi Metro,Card,Self-service,true,2662,57213823
+2023-10-31,Nairobi Metro,Internet banking,Digital,true,5032,1471845169
+2023-10-31,Nairobi Metro,Mobile app,Digital,true,8884,766693241
+2023-10-31,Nairobi Metro,Mobile money,Digital,true,9756,387916534
+2023-10-31,Nairobi Metro,System posting,System,false,13470,2137745958
+2023-10-31,Nairobi Metro,USSD,Digital,true,4101,139625781
+2023-10-31,Rift Valley,Agent,Agent,true,3403,148857308
+2023-10-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3058,127854696
+2023-10-31,Rift Valley,Banking hall,Branch,true,2620,279071266
+2023-10-31,Rift Valley,Card,Self-service,true,1588,36923651
+2023-10-31,Rift Valley,Internet banking,Digital,true,3131,1644297693
+2023-10-31,Rift Valley,Mobile app,Digital,true,5406,668091508
+2023-10-31,Rift Valley,Mobile money,Digital,true,4337,230976310
+2023-10-31,Rift Valley,System posting,System,false,8979,2420655829
+2023-10-31,Rift Valley,USSD,Digital,true,2563,87733878
+2023-10-31,Western & Nyanza,Agent,Agent,true,3573,139071283
+2023-10-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3304,128424474
+2023-10-31,Western & Nyanza,Banking hall,Branch,true,3163,252230520
+2023-10-31,Western & Nyanza,Card,Self-service,true,1804,41365611
+2023-10-31,Western & Nyanza,Internet banking,Digital,true,3176,1318524705
+2023-10-31,Western & Nyanza,Mobile app,Digital,true,5723,640154215
+2023-10-31,Western & Nyanza,Mobile money,Digital,true,4761,223419013
+2023-10-31,Western & Nyanza,System posting,System,false,9317,2035872165
+2023-10-31,Western & Nyanza,USSD,Digital,true,2718,96057394
+2023-11-30,Coast,Agent,Agent,true,3054,126031084
+2023-11-30,Coast,ATM and cash deposit machine,Self-service,true,2599,110648377
+2023-11-30,Coast,Banking hall,Branch,true,2233,234492406
+2023-11-30,Coast,Card,Self-service,true,1282,25490246
+2023-11-30,Coast,Internet banking,Digital,true,2473,1269147126
+2023-11-30,Coast,Mobile app,Digital,true,4204,526497622
+2023-11-30,Coast,Mobile money,Digital,true,4102,198605778
+2023-11-30,Coast,System posting,System,false,6708,1805662589
+2023-11-30,Coast,USSD,Digital,true,1938,75259032
+2023-11-30,Mount Kenya,Agent,Agent,true,4582,187946353
+2023-11-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,4149,159377336
+2023-11-30,Mount Kenya,Banking hall,Branch,true,2894,248300742
+2023-11-30,Mount Kenya,Card,Self-service,true,2034,39141008
+2023-11-30,Mount Kenya,Internet banking,Digital,true,3739,1589847538
+2023-11-30,Mount Kenya,Mobile app,Digital,true,6759,677352090
+2023-11-30,Mount Kenya,Mobile money,Digital,true,5480,263572570
+2023-11-30,Mount Kenya,System posting,System,false,11054,2328693198
+2023-11-30,Mount Kenya,USSD,Digital,true,3184,98728386
+2023-11-30,Nairobi Metro,Agent,Agent,true,7529,280975522
+2023-11-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6507,238134709
+2023-11-30,Nairobi Metro,Banking hall,Branch,true,2997,197539653
+2023-11-30,Nairobi Metro,Card,Self-service,true,2568,56249878
+2023-11-30,Nairobi Metro,Internet banking,Digital,true,5156,1529332241
+2023-11-30,Nairobi Metro,Mobile app,Digital,true,9006,785528968
+2023-11-30,Nairobi Metro,Mobile money,Digital,true,9646,377420463
+2023-11-30,Nairobi Metro,System posting,System,false,13777,2242792210
+2023-11-30,Nairobi Metro,USSD,Digital,true,4061,136355054
+2023-11-30,Rift Valley,Agent,Agent,true,3449,161129087
+2023-11-30,Rift Valley,ATM and cash deposit machine,Self-service,true,3149,123352664
+2023-11-30,Rift Valley,Banking hall,Branch,true,2562,245962477
+2023-11-30,Rift Valley,Card,Self-service,true,1615,30151806
+2023-11-30,Rift Valley,Internet banking,Digital,true,3134,1651287382
+2023-11-30,Rift Valley,Mobile app,Digital,true,5432,792414924
+2023-11-30,Rift Valley,Mobile money,Digital,true,4292,242310571
+2023-11-30,Rift Valley,System posting,System,false,8947,2490180652
+2023-11-30,Rift Valley,USSD,Digital,true,2458,91136938
+2023-11-30,Western & Nyanza,Agent,Agent,true,3655,144569943
+2023-11-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3248,117665342
+2023-11-30,Western & Nyanza,Banking hall,Branch,true,3049,239112139
+2023-11-30,Western & Nyanza,Card,Self-service,true,1735,32476407
+2023-11-30,Western & Nyanza,Internet banking,Digital,true,3264,1309618896
+2023-11-30,Western & Nyanza,Mobile app,Digital,true,5766,637006533
+2023-11-30,Western & Nyanza,Mobile money,Digital,true,4787,223166741
+2023-11-30,Western & Nyanza,System posting,System,false,9444,2065988314
+2023-11-30,Western & Nyanza,USSD,Digital,true,2637,86749757
+2023-12-31,Coast,Agent,Agent,true,3151,129166678
+2023-12-31,Coast,ATM and cash deposit machine,Self-service,true,2663,103187608
+2023-12-31,Coast,Banking hall,Branch,true,2256,209183845
+2023-12-31,Coast,Card,Self-service,true,1275,26325457
+2023-12-31,Coast,Internet banking,Digital,true,2518,1228921528
+2023-12-31,Coast,Mobile app,Digital,true,4209,521254983
+2023-12-31,Coast,Mobile money,Digital,true,4062,194308929
+2023-12-31,Coast,System posting,System,false,6784,1797358416
+2023-12-31,Coast,USSD,Digital,true,1995,73152649
+2023-12-31,Mount Kenya,Agent,Agent,true,4737,195797117
+2023-12-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4222,161825214
+2023-12-31,Mount Kenya,Banking hall,Branch,true,2915,277937291
+2023-12-31,Mount Kenya,Card,Self-service,true,2069,40527563
+2023-12-31,Mount Kenya,Internet banking,Digital,true,3858,1700808961
+2023-12-31,Mount Kenya,Mobile app,Digital,true,6862,716578674
+2023-12-31,Mount Kenya,Mobile money,Digital,true,5430,270223331
+2023-12-31,Mount Kenya,System posting,System,false,11113,2470660780
+2023-12-31,Mount Kenya,USSD,Digital,true,3123,106659816
+2023-12-31,Nairobi Metro,Agent,Agent,true,7543,277276519
+2023-12-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6570,239821665
+2023-12-31,Nairobi Metro,Banking hall,Branch,true,3015,193009766
+2023-12-31,Nairobi Metro,Card,Self-service,true,2635,57232587
+2023-12-31,Nairobi Metro,Internet banking,Digital,true,5135,1717829585
+2023-12-31,Nairobi Metro,Mobile app,Digital,true,9140,771657855
+2023-12-31,Nairobi Metro,Mobile money,Digital,true,9776,396426941
+2023-12-31,Nairobi Metro,System posting,System,false,13883,2348495877
+2023-12-31,Nairobi Metro,USSD,Digital,true,4017,137229862
+2023-12-31,Rift Valley,Agent,Agent,true,3574,150867714
+2023-12-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3312,143843617
+2023-12-31,Rift Valley,Banking hall,Branch,true,2562,303066135
+2023-12-31,Rift Valley,Card,Self-service,true,1615,30304944
+2023-12-31,Rift Valley,Internet banking,Digital,true,3144,1657537906
+2023-12-31,Rift Valley,Mobile app,Digital,true,5597,712074404
+2023-12-31,Rift Valley,Mobile money,Digital,true,4361,233601500
+2023-12-31,Rift Valley,System posting,System,false,9064,2460064507
+2023-12-31,Rift Valley,USSD,Digital,true,2549,92427012
+2023-12-31,Western & Nyanza,Agent,Agent,true,3592,142724867
+2023-12-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3394,126321613
+2023-12-31,Western & Nyanza,Banking hall,Branch,true,3174,263636508
+2023-12-31,Western & Nyanza,Card,Self-service,true,1715,33792825
+2023-12-31,Western & Nyanza,Internet banking,Digital,true,3244,1264150066
+2023-12-31,Western & Nyanza,Mobile app,Digital,true,5672,677740463
+2023-12-31,Western & Nyanza,Mobile money,Digital,true,4832,225208633
+2023-12-31,Western & Nyanza,System posting,System,false,9410,2031357657
+2023-12-31,Western & Nyanza,USSD,Digital,true,2631,84584706
+2024-01-31,Coast,Agent,Agent,true,3110,129675358
+2024-01-31,Coast,ATM and cash deposit machine,Self-service,true,2704,116529656
+2024-01-31,Coast,Banking hall,Branch,true,2196,141631536
+2024-01-31,Coast,Card,Self-service,true,1302,24875487
+2024-01-31,Coast,Internet banking,Digital,true,2540,1428155528
+2024-01-31,Coast,Mobile app,Digital,true,4409,459026284
+2024-01-31,Coast,Mobile money,Digital,true,4303,215992138
+2024-01-31,Coast,System posting,System,false,6837,1801935040
+2024-01-31,Coast,USSD,Digital,true,1942,66473524
+2024-01-31,Mount Kenya,Agent,Agent,true,4606,201304047
+2024-01-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4223,154538422
+2024-01-31,Mount Kenya,Banking hall,Branch,true,2855,257594448
+2024-01-31,Mount Kenya,Card,Self-service,true,2176,39132106
+2024-01-31,Mount Kenya,Internet banking,Digital,true,3963,1670895118
+2024-01-31,Mount Kenya,Mobile app,Digital,true,6942,764236991
+2024-01-31,Mount Kenya,Mobile money,Digital,true,5531,283777037
+2024-01-31,Mount Kenya,System posting,System,false,11263,2516339432
+2024-01-31,Mount Kenya,USSD,Digital,true,3074,104379643
+2024-01-31,Nairobi Metro,Agent,Agent,true,7610,278420510
+2024-01-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6658,247482538
+2024-01-31,Nairobi Metro,Banking hall,Branch,true,2994,222084265
+2024-01-31,Nairobi Metro,Card,Self-service,true,2669,53469803
+2024-01-31,Nairobi Metro,Internet banking,Digital,true,5264,1581098763
+2024-01-31,Nairobi Metro,Mobile app,Digital,true,9193,786090423
+2024-01-31,Nairobi Metro,Mobile money,Digital,true,9803,399052847
+2024-01-31,Nairobi Metro,System posting,System,false,13836,2240949315
+2024-01-31,Nairobi Metro,USSD,Digital,true,4139,142462191
+2024-01-31,Rift Valley,Agent,Agent,true,3595,152483765
+2024-01-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3236,141145533
+2024-01-31,Rift Valley,Banking hall,Branch,true,2566,256146319
+2024-01-31,Rift Valley,Card,Self-service,true,1690,31774403
+2024-01-31,Rift Valley,Internet banking,Digital,true,3120,1631227819
+2024-01-31,Rift Valley,Mobile app,Digital,true,5622,695898137
+2024-01-31,Rift Valley,Mobile money,Digital,true,4394,248458546
+2024-01-31,Rift Valley,System posting,System,false,9043,2412524573
+2024-01-31,Rift Valley,USSD,Digital,true,2523,79330771
+2024-01-31,Western & Nyanza,Agent,Agent,true,3735,140890895
+2024-01-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3436,131597709
+2024-01-31,Western & Nyanza,Banking hall,Branch,true,3058,285998566
+2024-01-31,Western & Nyanza,Card,Self-service,true,1723,33241514
+2024-01-31,Western & Nyanza,Internet banking,Digital,true,3289,1408417025
+2024-01-31,Western & Nyanza,Mobile app,Digital,true,5838,538927152
+2024-01-31,Western & Nyanza,Mobile money,Digital,true,4881,222221231
+2024-01-31,Western & Nyanza,System posting,System,false,9615,2084699240
+2024-01-31,Western & Nyanza,USSD,Digital,true,2631,86717595
+2024-02-29,Coast,Agent,Agent,true,3104,121046492
+2024-02-29,Coast,ATM and cash deposit machine,Self-service,true,2934,131933576
+2024-02-29,Coast,Banking hall,Branch,true,2168,191169605
+2024-02-29,Coast,Card,Self-service,true,1281,25444838
+2024-02-29,Coast,Internet banking,Digital,true,2544,1254972616
+2024-02-29,Coast,Mobile app,Digital,true,4519,510029670
+2024-02-29,Coast,Mobile money,Digital,true,4214,197102928
+2024-02-29,Coast,System posting,System,false,6927,1748786151
+2024-02-29,Coast,USSD,Digital,true,1851,65657043
+2024-02-29,Mount Kenya,Agent,Agent,true,4733,190893738
+2024-02-29,Mount Kenya,ATM and cash deposit machine,Self-service,true,4195,178381109
+2024-02-29,Mount Kenya,Banking hall,Branch,true,2771,297781877
+2024-02-29,Mount Kenya,Card,Self-service,true,2069,38018264
+2024-02-29,Mount Kenya,Internet banking,Digital,true,3960,1833487548
+2024-02-29,Mount Kenya,Mobile app,Digital,true,7036,754159977
+2024-02-29,Mount Kenya,Mobile money,Digital,true,5483,275816869
+2024-02-29,Mount Kenya,System posting,System,false,11280,2723759278
+2024-02-29,Mount Kenya,USSD,Digital,true,3174,104247984
+2024-02-29,Nairobi Metro,Agent,Agent,true,7858,294081633
+2024-02-29,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6743,247394697
+2024-02-29,Nairobi Metro,Banking hall,Branch,true,2967,184439306
+2024-02-29,Nairobi Metro,Card,Self-service,true,2650,56083143
+2024-02-29,Nairobi Metro,Internet banking,Digital,true,5307,1661192732
+2024-02-29,Nairobi Metro,Mobile app,Digital,true,9575,872239811
+2024-02-29,Nairobi Metro,Mobile money,Digital,true,9824,395962471
+2024-02-29,Nairobi Metro,System posting,System,false,13871,2401766867
+2024-02-29,Nairobi Metro,USSD,Digital,true,3914,133385973
+2024-02-29,Rift Valley,Agent,Agent,true,3694,149497076
+2024-02-29,Rift Valley,ATM and cash deposit machine,Self-service,true,3289,132434485
+2024-02-29,Rift Valley,Banking hall,Branch,true,2427,266775598
+2024-02-29,Rift Valley,Card,Self-service,true,1673,31328640
+2024-02-29,Rift Valley,Internet banking,Digital,true,3291,1806855038
+2024-02-29,Rift Valley,Mobile app,Digital,true,5707,754536535
+2024-02-29,Rift Valley,Mobile money,Digital,true,4451,244353877
+2024-02-29,Rift Valley,System posting,System,false,9015,2555907882
+2024-02-29,Rift Valley,USSD,Digital,true,2471,90160170
+2024-02-29,Western & Nyanza,Agent,Agent,true,3757,145084643
+2024-02-29,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3351,129077203
+2024-02-29,Western & Nyanza,Banking hall,Branch,true,3135,262825204
+2024-02-29,Western & Nyanza,Card,Self-service,true,1733,32235704
+2024-02-29,Western & Nyanza,Internet banking,Digital,true,3300,1350773015
+2024-02-29,Western & Nyanza,Mobile app,Digital,true,5981,675150882
+2024-02-29,Western & Nyanza,Mobile money,Digital,true,4931,228741931
+2024-02-29,Western & Nyanza,System posting,System,false,9501,2047691827
+2024-02-29,Western & Nyanza,USSD,Digital,true,2607,86767233
+2024-03-31,Coast,Agent,Agent,true,3272,134038157
+2024-03-31,Coast,ATM and cash deposit machine,Self-service,true,2821,107908464
+2024-03-31,Coast,Banking hall,Branch,true,2162,189021439
+2024-03-31,Coast,Card,Self-service,true,1303,24109314
+2024-03-31,Coast,Internet banking,Digital,true,2563,1346880986
+2024-03-31,Coast,Mobile app,Digital,true,4493,573682350
+2024-03-31,Coast,Mobile money,Digital,true,4446,217397060
+2024-03-31,Coast,System posting,System,false,6736,1877949884
+2024-03-31,Coast,USSD,Digital,true,1901,62533198
+2024-03-31,Mount Kenya,Agent,Agent,true,4821,199087569
+2024-03-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4226,165917171
+2024-03-31,Mount Kenya,Banking hall,Branch,true,2747,224453727
+2024-03-31,Mount Kenya,Card,Self-service,true,2093,39772640
+2024-03-31,Mount Kenya,Internet banking,Digital,true,4008,2001373265
+2024-03-31,Mount Kenya,Mobile app,Digital,true,7217,786250068
+2024-03-31,Mount Kenya,Mobile money,Digital,true,5446,263267700
+2024-03-31,Mount Kenya,System posting,System,false,11086,2746283629
+2024-03-31,Mount Kenya,USSD,Digital,true,3089,103465620
+2024-03-31,Nairobi Metro,Agent,Agent,true,7749,301117894
+2024-03-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6847,246282704
+2024-03-31,Nairobi Metro,Banking hall,Branch,true,2953,194764771
+2024-03-31,Nairobi Metro,Card,Self-service,true,2781,53728828
+2024-03-31,Nairobi Metro,Internet banking,Digital,true,5325,1754684223
+2024-03-31,Nairobi Metro,Mobile app,Digital,true,9509,799778412
+2024-03-31,Nairobi Metro,Mobile money,Digital,true,9956,402984668
+2024-03-31,Nairobi Metro,System posting,System,false,13512,2327700547
+2024-03-31,Nairobi Metro,USSD,Digital,true,3958,132932673
+2024-03-31,Rift Valley,Agent,Agent,true,3646,154112429
+2024-03-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3310,136911064
+2024-03-31,Rift Valley,Banking hall,Branch,true,2360,218818054
+2024-03-31,Rift Valley,Card,Self-service,true,1597,30112854
+2024-03-31,Rift Valley,Internet banking,Digital,true,3238,1673004870
+2024-03-31,Rift Valley,Mobile app,Digital,true,5744,644998456
+2024-03-31,Rift Valley,Mobile money,Digital,true,4476,248366332
+2024-03-31,Rift Valley,System posting,System,false,8891,2357027150
+2024-03-31,Rift Valley,USSD,Digital,true,2472,83580937
+2024-03-31,Western & Nyanza,Agent,Agent,true,3733,144697367
+2024-03-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3371,128022526
+2024-03-31,Western & Nyanza,Banking hall,Branch,true,3062,270178015
+2024-03-31,Western & Nyanza,Card,Self-service,true,1737,32908739
+2024-03-31,Western & Nyanza,Internet banking,Digital,true,3344,1384788599
+2024-03-31,Western & Nyanza,Mobile app,Digital,true,6034,696006704
+2024-03-31,Western & Nyanza,Mobile money,Digital,true,4948,233639627
+2024-03-31,Western & Nyanza,System posting,System,false,9252,2160734046
+2024-03-31,Western & Nyanza,USSD,Digital,true,2634,88588172
+2024-04-30,Coast,Agent,Agent,true,3258,128796264
+2024-04-30,Coast,ATM and cash deposit machine,Self-service,true,2838,112414042
+2024-04-30,Coast,Banking hall,Branch,true,2009,169989593
+2024-04-30,Coast,Card,Self-service,true,1299,24491689
+2024-04-30,Coast,Internet banking,Digital,true,2570,1245642772
+2024-04-30,Coast,Mobile app,Digital,true,4505,624149193
+2024-04-30,Coast,Mobile money,Digital,true,4366,223201291
+2024-04-30,Coast,System posting,System,false,6805,1792646073
+2024-04-30,Coast,USSD,Digital,true,1915,68477605
+2024-04-30,Mount Kenya,Agent,Agent,true,4776,192328117
+2024-04-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,4382,164398124
+2024-04-30,Mount Kenya,Banking hall,Branch,true,2718,230314855
+2024-04-30,Mount Kenya,Card,Self-service,true,2187,43670745
+2024-04-30,Mount Kenya,Internet banking,Digital,true,3901,1999256079
+2024-04-30,Mount Kenya,Mobile app,Digital,true,7290,895544169
+2024-04-30,Mount Kenya,Mobile money,Digital,true,5703,274368165
+2024-04-30,Mount Kenya,System posting,System,false,11277,2859456845
+2024-04-30,Mount Kenya,USSD,Digital,true,3055,102943697
+2024-04-30,Nairobi Metro,Agent,Agent,true,8006,298437299
+2024-04-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,6764,264367093
+2024-04-30,Nairobi Metro,Banking hall,Branch,true,2903,193184457
+2024-04-30,Nairobi Metro,Card,Self-service,true,2737,56019164
+2024-04-30,Nairobi Metro,Internet banking,Digital,true,5416,1663252440
+2024-04-30,Nairobi Metro,Mobile app,Digital,true,9731,831443845
+2024-04-30,Nairobi Metro,Mobile money,Digital,true,10240,413454650
+2024-04-30,Nairobi Metro,System posting,System,false,13845,2294596838
+2024-04-30,Nairobi Metro,USSD,Digital,true,4049,136779063
+2024-04-30,Rift Valley,Agent,Agent,true,3788,166109771
+2024-04-30,Rift Valley,ATM and cash deposit machine,Self-service,true,3341,132679492
+2024-04-30,Rift Valley,Banking hall,Branch,true,2548,180969469
+2024-04-30,Rift Valley,Card,Self-service,true,1656,32127535
+2024-04-30,Rift Valley,Internet banking,Digital,true,3451,1742869694
+2024-04-30,Rift Valley,Mobile app,Digital,true,5793,720482145
+2024-04-30,Rift Valley,Mobile money,Digital,true,4511,251072528
+2024-04-30,Rift Valley,System posting,System,false,8940,2416966817
+2024-04-30,Rift Valley,USSD,Digital,true,2440,85544609
+2024-04-30,Western & Nyanza,Agent,Agent,true,3808,155457522
+2024-04-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3528,142115379
+2024-04-30,Western & Nyanza,Banking hall,Branch,true,3006,252541903
+2024-04-30,Western & Nyanza,Card,Self-service,true,1820,33830549
+2024-04-30,Western & Nyanza,Internet banking,Digital,true,3466,1546410556
+2024-04-30,Western & Nyanza,Mobile app,Digital,true,5991,578975031
+2024-04-30,Western & Nyanza,Mobile money,Digital,true,5041,242412475
+2024-04-30,Western & Nyanza,System posting,System,false,9387,2216270552
+2024-04-30,Western & Nyanza,USSD,Digital,true,2564,83413322
+2024-05-31,Coast,Agent,Agent,true,3165,143537980
+2024-05-31,Coast,ATM and cash deposit machine,Self-service,true,2883,118565054
+2024-05-31,Coast,Banking hall,Branch,true,2046,185473940
+2024-05-31,Coast,Card,Self-service,true,1361,27003921
+2024-05-31,Coast,Internet banking,Digital,true,2540,1268900636
+2024-05-31,Coast,Mobile app,Digital,true,4735,632818790
+2024-05-31,Coast,Mobile money,Digital,true,4470,223097110
+2024-05-31,Coast,System posting,System,false,7030,1882049718
+2024-05-31,Coast,USSD,Digital,true,1867,70647420
+2024-05-31,Mount Kenya,Agent,Agent,true,4757,187737694
+2024-05-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4332,170958515
+2024-05-31,Mount Kenya,Banking hall,Branch,true,2789,238219564
+2024-05-31,Mount Kenya,Card,Self-service,true,2182,42249170
+2024-05-31,Mount Kenya,Internet banking,Digital,true,4027,1991430664
+2024-05-31,Mount Kenya,Mobile app,Digital,true,7537,817119619
+2024-05-31,Mount Kenya,Mobile money,Digital,true,5583,291095702
+2024-05-31,Mount Kenya,System posting,System,false,11466,2857261976
+2024-05-31,Mount Kenya,USSD,Digital,true,3074,108803212
+2024-05-31,Nairobi Metro,Agent,Agent,true,7995,293641178
+2024-05-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7073,274722332
+2024-05-31,Nairobi Metro,Banking hall,Branch,true,2803,191615073
+2024-05-31,Nairobi Metro,Card,Self-service,true,2648,55617865
+2024-05-31,Nairobi Metro,Internet banking,Digital,true,5493,1681313727
+2024-05-31,Nairobi Metro,Mobile app,Digital,true,9682,808370554
+2024-05-31,Nairobi Metro,Mobile money,Digital,true,10174,413550075
+2024-05-31,Nairobi Metro,System posting,System,false,14298,2383466247
+2024-05-31,Nairobi Metro,USSD,Digital,true,4098,145972599
+2024-05-31,Rift Valley,Agent,Agent,true,3685,166703555
+2024-05-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3376,141295840
+2024-05-31,Rift Valley,Banking hall,Branch,true,2547,234383056
+2024-05-31,Rift Valley,Card,Self-service,true,1663,32749834
+2024-05-31,Rift Valley,Internet banking,Digital,true,3299,1669706571
+2024-05-31,Rift Valley,Mobile app,Digital,true,5869,773975007
+2024-05-31,Rift Valley,Mobile money,Digital,true,4420,248226375
+2024-05-31,Rift Valley,System posting,System,false,9270,2487649341
+2024-05-31,Rift Valley,USSD,Digital,true,2420,83372423
+2024-05-31,Western & Nyanza,Agent,Agent,true,3895,149407364
+2024-05-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3520,138802010
+2024-05-31,Western & Nyanza,Banking hall,Branch,true,3021,215787493
+2024-05-31,Western & Nyanza,Card,Self-service,true,1839,36068672
+2024-05-31,Western & Nyanza,Internet banking,Digital,true,3288,1499349775
+2024-05-31,Western & Nyanza,Mobile app,Digital,true,6205,657637241
+2024-05-31,Western & Nyanza,Mobile money,Digital,true,5242,242697579
+2024-05-31,Western & Nyanza,System posting,System,false,9753,2173102877
+2024-05-31,Western & Nyanza,USSD,Digital,true,2656,95115624
+2024-06-30,Coast,Agent,Agent,true,3150,132105949
+2024-06-30,Coast,ATM and cash deposit machine,Self-service,true,2961,125273954
+2024-06-30,Coast,Banking hall,Branch,true,2034,203900842
+2024-06-30,Coast,Card,Self-service,true,1361,26706506
+2024-06-30,Coast,Internet banking,Digital,true,2555,1221836691
+2024-06-30,Coast,Mobile app,Digital,true,4745,555557409
+2024-06-30,Coast,Mobile money,Digital,true,4528,218377170
+2024-06-30,Coast,System posting,System,false,7090,1791436355
+2024-06-30,Coast,USSD,Digital,true,1916,74391633
+2024-06-30,Mount Kenya,Agent,Agent,true,4747,203541547
+2024-06-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,4403,177591367
+2024-06-30,Mount Kenya,Banking hall,Branch,true,2746,291502562
+2024-06-30,Mount Kenya,Card,Self-service,true,2141,41577203
+2024-06-30,Mount Kenya,Internet banking,Digital,true,4033,1895978327
+2024-06-30,Mount Kenya,Mobile app,Digital,true,7489,976918158
+2024-06-30,Mount Kenya,Mobile money,Digital,true,5628,286198924
+2024-06-30,Mount Kenya,System posting,System,false,11424,2881604679
+2024-06-30,Mount Kenya,USSD,Digital,true,2961,101098578
+2024-06-30,Nairobi Metro,Agent,Agent,true,8045,307439344
+2024-06-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7007,279119768
+2024-06-30,Nairobi Metro,Banking hall,Branch,true,2926,198582820
+2024-06-30,Nairobi Metro,Card,Self-service,true,2801,59925129
+2024-06-30,Nairobi Metro,Internet banking,Digital,true,5341,1749517312
+2024-06-30,Nairobi Metro,Mobile app,Digital,true,9840,914554741
+2024-06-30,Nairobi Metro,Mobile money,Digital,true,10328,432683722
+2024-06-30,Nairobi Metro,System posting,System,false,14277,2474675770
+2024-06-30,Nairobi Metro,USSD,Digital,true,4019,146132694
+2024-06-30,Rift Valley,Agent,Agent,true,3889,171727719
+2024-06-30,Rift Valley,ATM and cash deposit machine,Self-service,true,3455,158075246
+2024-06-30,Rift Valley,Banking hall,Branch,true,2464,195956827
+2024-06-30,Rift Valley,Card,Self-service,true,1628,30709101
+2024-06-30,Rift Valley,Internet banking,Digital,true,3292,1698073570
+2024-06-30,Rift Valley,Mobile app,Digital,true,5986,732772683
+2024-06-30,Rift Valley,Mobile money,Digital,true,4532,246979544
+2024-06-30,Rift Valley,System posting,System,false,9305,2395797531
+2024-06-30,Rift Valley,USSD,Digital,true,2386,81554805
+2024-06-30,Western & Nyanza,Agent,Agent,true,3953,157137220
+2024-06-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3497,139295204
+2024-06-30,Western & Nyanza,Banking hall,Branch,true,3088,226831547
+2024-06-30,Western & Nyanza,Card,Self-service,true,1775,32251331
+2024-06-30,Western & Nyanza,Internet banking,Digital,true,3551,1442088007
+2024-06-30,Western & Nyanza,Mobile app,Digital,true,6255,595921485
+2024-06-30,Western & Nyanza,Mobile money,Digital,true,5137,239354153
+2024-06-30,Western & Nyanza,System posting,System,false,9800,2027847760
+2024-06-30,Western & Nyanza,USSD,Digital,true,2609,77900679
+2024-07-31,Coast,Agent,Agent,true,3319,154012194
+2024-07-31,Coast,ATM and cash deposit machine,Self-service,true,3004,131310245
+2024-07-31,Coast,Banking hall,Branch,true,1968,141497055
+2024-07-31,Coast,Card,Self-service,true,1275,29717941
+2024-07-31,Coast,Internet banking,Digital,true,2624,1354541634
+2024-07-31,Coast,Mobile app,Digital,true,4727,584846602
+2024-07-31,Coast,Mobile money,Digital,true,4400,236768376
+2024-07-31,Coast,System posting,System,false,7180,1842745763
+2024-07-31,Coast,USSD,Digital,true,1885,79103415
+2024-07-31,Mount Kenya,Agent,Agent,true,4933,204514521
+2024-07-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4388,185587086
+2024-07-31,Mount Kenya,Banking hall,Branch,true,2784,224787058
+2024-07-31,Mount Kenya,Card,Self-service,true,2103,46255054
+2024-07-31,Mount Kenya,Internet banking,Digital,true,4111,1972980293
+2024-07-31,Mount Kenya,Mobile app,Digital,true,7603,860678523
+2024-07-31,Mount Kenya,Mobile money,Digital,true,5776,286550899
+2024-07-31,Mount Kenya,System posting,System,false,12061,2888312772
+2024-07-31,Mount Kenya,USSD,Digital,true,2943,102306811
+2024-07-31,Nairobi Metro,Agent,Agent,true,8174,321947458
+2024-07-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7174,276961203
+2024-07-31,Nairobi Metro,Banking hall,Branch,true,2836,201334476
+2024-07-31,Nairobi Metro,Card,Self-service,true,2772,62527467
+2024-07-31,Nairobi Metro,Internet banking,Digital,true,5680,1751806826
+2024-07-31,Nairobi Metro,Mobile app,Digital,true,10116,862110786
+2024-07-31,Nairobi Metro,Mobile money,Digital,true,10234,433436111
+2024-07-31,Nairobi Metro,System posting,System,false,15038,2449236448
+2024-07-31,Nairobi Metro,USSD,Digital,true,3923,144322978
+2024-07-31,Rift Valley,Agent,Agent,true,3858,172962557
+2024-07-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3509,160022836
+2024-07-31,Rift Valley,Banking hall,Branch,true,2489,265634524
+2024-07-31,Rift Valley,Card,Self-service,true,1799,38076732
+2024-07-31,Rift Valley,Internet banking,Digital,true,3440,1734197093
+2024-07-31,Rift Valley,Mobile app,Digital,true,6095,736277058
+2024-07-31,Rift Valley,Mobile money,Digital,true,4514,249507240
+2024-07-31,Rift Valley,System posting,System,false,9747,2555379708
+2024-07-31,Rift Valley,USSD,Digital,true,2457,86532071
+2024-07-31,Western & Nyanza,Agent,Agent,true,4094,159638743
+2024-07-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3574,139769728
+2024-07-31,Western & Nyanza,Banking hall,Branch,true,3036,259816757
+2024-07-31,Western & Nyanza,Card,Self-service,true,1794,36817206
+2024-07-31,Western & Nyanza,Internet banking,Digital,true,3601,1573589278
+2024-07-31,Western & Nyanza,Mobile app,Digital,true,6387,702137906
+2024-07-31,Western & Nyanza,Mobile money,Digital,true,5152,240081382
+2024-07-31,Western & Nyanza,System posting,System,false,10218,2295556006
+2024-07-31,Western & Nyanza,USSD,Digital,true,2580,89369560
+2024-08-31,Coast,Agent,Agent,true,3325,153556672
+2024-08-31,Coast,ATM and cash deposit machine,Self-service,true,2958,120475418
+2024-08-31,Coast,Banking hall,Branch,true,2041,228017895
+2024-08-31,Coast,Card,Self-service,true,1340,27718468
+2024-08-31,Coast,Internet banking,Digital,true,2756,1374142060
+2024-08-31,Coast,Mobile app,Digital,true,4831,649849839
+2024-08-31,Coast,Mobile money,Digital,true,4481,206633350
+2024-08-31,Coast,System posting,System,false,7262,2025386606
+2024-08-31,Coast,USSD,Digital,true,1804,66470718
+2024-08-31,Mount Kenya,Agent,Agent,true,4894,209783230
+2024-08-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4508,183763005
+2024-08-31,Mount Kenya,Banking hall,Branch,true,2670,218177119
+2024-08-31,Mount Kenya,Card,Self-service,true,2158,46255041
+2024-08-31,Mount Kenya,Internet banking,Digital,true,4140,2009554120
+2024-08-31,Mount Kenya,Mobile app,Digital,true,7714,871936770
+2024-08-31,Mount Kenya,Mobile money,Digital,true,5803,300055495
+2024-08-31,Mount Kenya,System posting,System,false,12110,2883844707
+2024-08-31,Mount Kenya,USSD,Digital,true,2977,102527666
+2024-08-31,Nairobi Metro,Agent,Agent,true,8393,332536768
+2024-08-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7171,275828096
+2024-08-31,Nairobi Metro,Banking hall,Branch,true,2949,217247748
+2024-08-31,Nairobi Metro,Card,Self-service,true,2835,63538836
+2024-08-31,Nairobi Metro,Internet banking,Digital,true,5601,1798361426
+2024-08-31,Nairobi Metro,Mobile app,Digital,true,10199,907361333
+2024-08-31,Nairobi Metro,Mobile money,Digital,true,10350,442742291
+2024-08-31,Nairobi Metro,System posting,System,false,15043,2600850101
+2024-08-31,Nairobi Metro,USSD,Digital,true,3974,143818952
+2024-08-31,Rift Valley,Agent,Agent,true,3928,177139727
+2024-08-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3569,162768807
+2024-08-31,Rift Valley,Banking hall,Branch,true,2351,258538931
+2024-08-31,Rift Valley,Card,Self-service,true,1668,34155948
+2024-08-31,Rift Valley,Internet banking,Digital,true,3497,1881099275
+2024-08-31,Rift Valley,Mobile app,Digital,true,6356,800796148
+2024-08-31,Rift Valley,Mobile money,Digital,true,4569,266729722
+2024-08-31,Rift Valley,System posting,System,false,9723,2663273269
+2024-08-31,Rift Valley,USSD,Digital,true,2383,84615172
+2024-08-31,Western & Nyanza,Agent,Agent,true,3937,163681338
+2024-08-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3650,146391774
+2024-08-31,Western & Nyanza,Banking hall,Branch,true,2894,215349979
+2024-08-31,Western & Nyanza,Card,Self-service,true,1825,37909284
+2024-08-31,Western & Nyanza,Internet banking,Digital,true,3570,1500660037
+2024-08-31,Western & Nyanza,Mobile app,Digital,true,6629,678685616
+2024-08-31,Western & Nyanza,Mobile money,Digital,true,5226,247535722
+2024-08-31,Western & Nyanza,System posting,System,false,10167,2177518863
+2024-08-31,Western & Nyanza,USSD,Digital,true,2563,94546222
+2024-09-30,Coast,Agent,Agent,true,3422,147782740
+2024-09-30,Coast,ATM and cash deposit machine,Self-service,true,3071,132166582
+2024-09-30,Coast,Banking hall,Branch,true,1996,183850086
+2024-09-30,Coast,Card,Self-service,true,1309,25964111
+2024-09-30,Coast,Internet banking,Digital,true,2690,1404372709
+2024-09-30,Coast,Mobile app,Digital,true,4929,638187039
+2024-09-30,Coast,Mobile money,Digital,true,4514,225547005
+2024-09-30,Coast,System posting,System,false,7273,2051141804
+2024-09-30,Coast,USSD,Digital,true,1824,72648068
+2024-09-30,Mount Kenya,Agent,Agent,true,5042,205753334
+2024-09-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,4405,179730780
+2024-09-30,Mount Kenya,Banking hall,Branch,true,2829,294633096
+2024-09-30,Mount Kenya,Card,Self-service,true,2195,42461655
+2024-09-30,Mount Kenya,Internet banking,Digital,true,4108,2052032988
+2024-09-30,Mount Kenya,Mobile app,Digital,true,7825,957573158
+2024-09-30,Mount Kenya,Mobile money,Digital,true,5834,309025136
+2024-09-30,Mount Kenya,System posting,System,false,11902,3006061054
+2024-09-30,Mount Kenya,USSD,Digital,true,2951,100561146
+2024-09-30,Nairobi Metro,Agent,Agent,true,8309,329155471
+2024-09-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7194,269883906
+2024-09-30,Nairobi Metro,Banking hall,Branch,true,2720,209537331
+2024-09-30,Nairobi Metro,Card,Self-service,true,2818,61024967
+2024-09-30,Nairobi Metro,Internet banking,Digital,true,5661,1791873190
+2024-09-30,Nairobi Metro,Mobile app,Digital,true,10434,939179129
+2024-09-30,Nairobi Metro,Mobile money,Digital,true,10612,450175697
+2024-09-30,Nairobi Metro,System posting,System,false,14648,2605378826
+2024-09-30,Nairobi Metro,USSD,Digital,true,3855,130758053
+2024-09-30,Rift Valley,Agent,Agent,true,3950,166851094
+2024-09-30,Rift Valley,ATM and cash deposit machine,Self-service,true,3646,156928617
+2024-09-30,Rift Valley,Banking hall,Branch,true,2402,262938329
+2024-09-30,Rift Valley,Card,Self-service,true,1642,31498929
+2024-09-30,Rift Valley,Internet banking,Digital,true,3480,1775651931
+2024-09-30,Rift Valley,Mobile app,Digital,true,6322,813662860
+2024-09-30,Rift Valley,Mobile money,Digital,true,4806,277672395
+2024-09-30,Rift Valley,System posting,System,false,9527,2609163039
+2024-09-30,Rift Valley,USSD,Digital,true,2237,85986380
+2024-09-30,Western & Nyanza,Agent,Agent,true,4051,171807196
+2024-09-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3765,136844180
+2024-09-30,Western & Nyanza,Banking hall,Branch,true,2943,246720394
+2024-09-30,Western & Nyanza,Card,Self-service,true,1775,36824081
+2024-09-30,Western & Nyanza,Internet banking,Digital,true,3503,1548367460
+2024-09-30,Western & Nyanza,Mobile app,Digital,true,6592,708462655
+2024-09-30,Western & Nyanza,Mobile money,Digital,true,5266,263594092
+2024-09-30,Western & Nyanza,System posting,System,false,9934,2235808894
+2024-09-30,Western & Nyanza,USSD,Digital,true,2538,83450234
+2024-10-31,Coast,Agent,Agent,true,3409,147305010
+2024-10-31,Coast,ATM and cash deposit machine,Self-service,true,2993,131339592
+2024-10-31,Coast,Banking hall,Branch,true,1979,225444295
+2024-10-31,Coast,Card,Self-service,true,1300,28289487
+2024-10-31,Coast,Internet banking,Digital,true,2599,1523933687
+2024-10-31,Coast,Mobile app,Digital,true,4769,616304446
+2024-10-31,Coast,Mobile money,Digital,true,4537,229570482
+2024-10-31,Coast,System posting,System,false,7255,2186354863
+2024-10-31,Coast,USSD,Digital,true,1771,73467847
+2024-10-31,Mount Kenya,Agent,Agent,true,5035,214061514
+2024-10-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4710,190087916
+2024-10-31,Mount Kenya,Banking hall,Branch,true,2728,245200528
+2024-10-31,Mount Kenya,Card,Self-service,true,2207,51341022
+2024-10-31,Mount Kenya,Internet banking,Digital,true,4230,1948599544
+2024-10-31,Mount Kenya,Mobile app,Digital,true,7958,900159177
+2024-10-31,Mount Kenya,Mobile money,Digital,true,5971,308133199
+2024-10-31,Mount Kenya,System posting,System,false,11998,2950854236
+2024-10-31,Mount Kenya,USSD,Digital,true,2948,102764335
+2024-10-31,Nairobi Metro,Agent,Agent,true,8363,345646743
+2024-10-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7489,291856729
+2024-10-31,Nairobi Metro,Banking hall,Branch,true,2845,166516814
+2024-10-31,Nairobi Metro,Card,Self-service,true,2791,62575893
+2024-10-31,Nairobi Metro,Internet banking,Digital,true,5744,1870575744
+2024-10-31,Nairobi Metro,Mobile app,Digital,true,10296,975480770
+2024-10-31,Nairobi Metro,Mobile money,Digital,true,10557,464746887
+2024-10-31,Nairobi Metro,System posting,System,false,14855,2649345183
+2024-10-31,Nairobi Metro,USSD,Digital,true,3883,140602326
+2024-10-31,Rift Valley,Agent,Agent,true,3975,185169060
+2024-10-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3639,162325769
+2024-10-31,Rift Valley,Banking hall,Branch,true,2358,236851160
+2024-10-31,Rift Valley,Card,Self-service,true,1780,41320141
+2024-10-31,Rift Valley,Internet banking,Digital,true,3500,1940910972
+2024-10-31,Rift Valley,Mobile app,Digital,true,6356,841197497
+2024-10-31,Rift Valley,Mobile money,Digital,true,4818,269759543
+2024-10-31,Rift Valley,System posting,System,false,9581,2785564966
+2024-10-31,Rift Valley,USSD,Digital,true,2320,97370514
+2024-10-31,Western & Nyanza,Agent,Agent,true,4077,169704997
+2024-10-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3680,154283410
+2024-10-31,Western & Nyanza,Banking hall,Branch,true,2872,251364148
+2024-10-31,Western & Nyanza,Card,Self-service,true,1834,41716551
+2024-10-31,Western & Nyanza,Internet banking,Digital,true,3675,1583285961
+2024-10-31,Western & Nyanza,Mobile app,Digital,true,6541,634001433
+2024-10-31,Western & Nyanza,Mobile money,Digital,true,5205,259431106
+2024-10-31,Western & Nyanza,System posting,System,false,9984,2299639247
+2024-10-31,Western & Nyanza,USSD,Digital,true,2475,94135592
+2024-11-30,Coast,Agent,Agent,true,3402,155642080
+2024-11-30,Coast,ATM and cash deposit machine,Self-service,true,3134,133744545
+2024-11-30,Coast,Banking hall,Branch,true,1902,178813551
+2024-11-30,Coast,Card,Self-service,true,1315,26823791
+2024-11-30,Coast,Internet banking,Digital,true,2668,1528004465
+2024-11-30,Coast,Mobile app,Digital,true,4990,628886229
+2024-11-30,Coast,Mobile money,Digital,true,4462,231924527
+2024-11-30,Coast,System posting,System,false,7150,2102748347
+2024-11-30,Coast,USSD,Digital,true,1837,63987091
+2024-11-30,Mount Kenya,Agent,Agent,true,5181,230540111
+2024-11-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,4712,184503991
+2024-11-30,Mount Kenya,Banking hall,Branch,true,2637,249551760
+2024-11-30,Mount Kenya,Card,Self-service,true,2201,44438646
+2024-11-30,Mount Kenya,Internet banking,Digital,true,4319,1984715940
+2024-11-30,Mount Kenya,Mobile app,Digital,true,8109,1060594996
+2024-11-30,Mount Kenya,Mobile money,Digital,true,5917,313675001
+2024-11-30,Mount Kenya,System posting,System,false,12040,3000288763
+2024-11-30,Mount Kenya,USSD,Digital,true,2909,94846277
+2024-11-30,Nairobi Metro,Agent,Agent,true,8602,330754992
+2024-11-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7343,279622364
+2024-11-30,Nairobi Metro,Banking hall,Branch,true,2740,204617856
+2024-11-30,Nairobi Metro,Card,Self-service,true,2882,61947806
+2024-11-30,Nairobi Metro,Internet banking,Digital,true,5757,1876236520
+2024-11-30,Nairobi Metro,Mobile app,Digital,true,10737,1048746904
+2024-11-30,Nairobi Metro,Mobile money,Digital,true,10976,469110903
+2024-11-30,Nairobi Metro,System posting,System,false,14889,2791115250
+2024-11-30,Nairobi Metro,USSD,Digital,true,3835,139686405
+2024-11-30,Rift Valley,Agent,Agent,true,4027,183839151
+2024-11-30,Rift Valley,ATM and cash deposit machine,Self-service,true,3673,155389787
+2024-11-30,Rift Valley,Banking hall,Branch,true,2355,236467054
+2024-11-30,Rift Valley,Card,Self-service,true,1741,33239713
+2024-11-30,Rift Valley,Internet banking,Digital,true,3520,1830080614
+2024-11-30,Rift Valley,Mobile app,Digital,true,6463,833703025
+2024-11-30,Rift Valley,Mobile money,Digital,true,4658,277611843
+2024-11-30,Rift Valley,System posting,System,false,9600,2708557176
+2024-11-30,Rift Valley,USSD,Digital,true,2352,83929135
+2024-11-30,Western & Nyanza,Agent,Agent,true,4192,172626347
+2024-11-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3736,147354229
+2024-11-30,Western & Nyanza,Banking hall,Branch,true,2884,242775804
+2024-11-30,Western & Nyanza,Card,Self-service,true,1931,37181856
+2024-11-30,Western & Nyanza,Internet banking,Digital,true,3626,1494024183
+2024-11-30,Western & Nyanza,Mobile app,Digital,true,6874,744548477
+2024-11-30,Western & Nyanza,Mobile money,Digital,true,5380,279446097
+2024-11-30,Western & Nyanza,System posting,System,false,10044,2209715745
+2024-11-30,Western & Nyanza,USSD,Digital,true,2373,79603431
+2024-12-31,Coast,Agent,Agent,true,3508,168100803
+2024-12-31,Coast,ATM and cash deposit machine,Self-service,true,2933,133019255
+2024-12-31,Coast,Banking hall,Branch,true,1875,184723056
+2024-12-31,Coast,Card,Self-service,true,1365,27440889
+2024-12-31,Coast,Internet banking,Digital,true,2771,1465790032
+2024-12-31,Coast,Mobile app,Digital,true,5029,578808953
+2024-12-31,Coast,Mobile money,Digital,true,4467,222556494
+2024-12-31,Coast,System posting,System,false,7210,2068618408
+2024-12-31,Coast,USSD,Digital,true,1773,65012156
+2024-12-31,Mount Kenya,Agent,Agent,true,5344,244058592
+2024-12-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4636,185345208
+2024-12-31,Mount Kenya,Banking hall,Branch,true,2670,249797649
+2024-12-31,Mount Kenya,Card,Self-service,true,2279,45736886
+2024-12-31,Mount Kenya,Internet banking,Digital,true,4252,2102186825
+2024-12-31,Mount Kenya,Mobile app,Digital,true,8178,888621224
+2024-12-31,Mount Kenya,Mobile money,Digital,true,6087,320579269
+2024-12-31,Mount Kenya,System posting,System,false,12160,3015919830
+2024-12-31,Mount Kenya,USSD,Digital,true,2848,101781208
+2024-12-31,Nairobi Metro,Agent,Agent,true,8411,326581568
+2024-12-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7524,306789513
+2024-12-31,Nairobi Metro,Banking hall,Branch,true,2742,190933432
+2024-12-31,Nairobi Metro,Card,Self-service,true,2961,62794989
+2024-12-31,Nairobi Metro,Internet banking,Digital,true,5881,2004107809
+2024-12-31,Nairobi Metro,Mobile app,Digital,true,10576,999670811
+2024-12-31,Nairobi Metro,Mobile money,Digital,true,10764,476277454
+2024-12-31,Nairobi Metro,System posting,System,false,15096,2794059788
+2024-12-31,Nairobi Metro,USSD,Digital,true,3782,139621552
+2024-12-31,Rift Valley,Agent,Agent,true,4056,189817104
+2024-12-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3680,165862326
+2024-12-31,Rift Valley,Banking hall,Branch,true,2479,232712810
+2024-12-31,Rift Valley,Card,Self-service,true,1779,34907206
+2024-12-31,Rift Valley,Internet banking,Digital,true,3649,1739602173
+2024-12-31,Rift Valley,Mobile app,Digital,true,6540,849496568
+2024-12-31,Rift Valley,Mobile money,Digital,true,4815,264569851
+2024-12-31,Rift Valley,System posting,System,false,9775,2592620495
+2024-12-31,Rift Valley,USSD,Digital,true,2351,76766009
+2024-12-31,Western & Nyanza,Agent,Agent,true,4212,182013661
+2024-12-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3819,156982525
+2024-12-31,Western & Nyanza,Banking hall,Branch,true,2905,256613101
+2024-12-31,Western & Nyanza,Card,Self-service,true,1779,34809796
+2024-12-31,Western & Nyanza,Internet banking,Digital,true,3751,1561562406
+2024-12-31,Western & Nyanza,Mobile app,Digital,true,6920,644762912
+2024-12-31,Western & Nyanza,Mobile money,Digital,true,5266,274388167
+2024-12-31,Western & Nyanza,System posting,System,false,10052,2210926622
+2024-12-31,Western & Nyanza,USSD,Digital,true,2406,84672522
+2025-01-31,Coast,Agent,Agent,true,3463,152593883
+2025-01-31,Coast,ATM and cash deposit machine,Self-service,true,3143,139522306
+2025-01-31,Coast,Banking hall,Branch,true,1891,205451025
+2025-01-31,Coast,Card,Self-service,true,1400,28680702
+2025-01-31,Coast,Internet banking,Digital,true,2818,1618627581
+2025-01-31,Coast,Mobile app,Digital,true,5105,718351385
+2025-01-31,Coast,Mobile money,Digital,true,4575,237379940
+2025-01-31,Coast,System posting,System,false,7237,2414437210
+2025-01-31,Coast,USSD,Digital,true,1797,66894593
+2025-01-31,Mount Kenya,Agent,Agent,true,5262,232306813
+2025-01-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4833,212958568
+2025-01-31,Mount Kenya,Banking hall,Branch,true,2617,252518728
+2025-01-31,Mount Kenya,Card,Self-service,true,2304,40352571
+2025-01-31,Mount Kenya,Internet banking,Digital,true,4317,2134993629
+2025-01-31,Mount Kenya,Mobile app,Digital,true,8299,914990436
+2025-01-31,Mount Kenya,Mobile money,Digital,true,5973,320980546
+2025-01-31,Mount Kenya,System posting,System,false,12212,3058998424
+2025-01-31,Mount Kenya,USSD,Digital,true,2800,95672822
+2025-01-31,Nairobi Metro,Agent,Agent,true,8615,338986935
+2025-01-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7405,298405618
+2025-01-31,Nairobi Metro,Banking hall,Branch,true,2694,193427858
+2025-01-31,Nairobi Metro,Card,Self-service,true,2928,62060412
+2025-01-31,Nairobi Metro,Internet banking,Digital,true,5951,2077010523
+2025-01-31,Nairobi Metro,Mobile app,Digital,true,10876,994507519
+2025-01-31,Nairobi Metro,Mobile money,Digital,true,10806,489336119
+2025-01-31,Nairobi Metro,System posting,System,false,15214,2810708909
+2025-01-31,Nairobi Metro,USSD,Digital,true,3631,128723667
+2025-01-31,Rift Valley,Agent,Agent,true,4032,190882104
+2025-01-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3781,171173272
+2025-01-31,Rift Valley,Banking hall,Branch,true,2376,264498057
+2025-01-31,Rift Valley,Card,Self-service,true,1751,32602168
+2025-01-31,Rift Valley,Internet banking,Digital,true,3678,1988691855
+2025-01-31,Rift Valley,Mobile app,Digital,true,6754,870877904
+2025-01-31,Rift Valley,Mobile money,Digital,true,4916,280128538
+2025-01-31,Rift Valley,System posting,System,false,9799,2786086437
+2025-01-31,Rift Valley,USSD,Digital,true,2284,78115897
+2025-01-31,Western & Nyanza,Agent,Agent,true,4256,187260662
+2025-01-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3770,161992570
+2025-01-31,Western & Nyanza,Banking hall,Branch,true,2818,237969253
+2025-01-31,Western & Nyanza,Card,Self-service,true,1870,36028004
+2025-01-31,Western & Nyanza,Internet banking,Digital,true,3709,1615194401
+2025-01-31,Western & Nyanza,Mobile app,Digital,true,6982,676535018
+2025-01-31,Western & Nyanza,Mobile money,Digital,true,5247,257563366
+2025-01-31,Western & Nyanza,System posting,System,false,10144,2229118876
+2025-01-31,Western & Nyanza,USSD,Digital,true,2378,86539415
+2025-02-28,Coast,Agent,Agent,true,3589,156566945
+2025-02-28,Coast,ATM and cash deposit machine,Self-service,true,3144,151485959
+2025-02-28,Coast,Banking hall,Branch,true,1861,197144523
+2025-02-28,Coast,Card,Self-service,true,1401,28889487
+2025-02-28,Coast,Internet banking,Digital,true,2780,1573893338
+2025-02-28,Coast,Mobile app,Digital,true,5034,686309058
+2025-02-28,Coast,Mobile money,Digital,true,4649,254312756
+2025-02-28,Coast,System posting,System,false,7292,2209199712
+2025-02-28,Coast,USSD,Digital,true,1728,68874905
+2025-02-28,Mount Kenya,Agent,Agent,true,5327,235467716
+2025-02-28,Mount Kenya,ATM and cash deposit machine,Self-service,true,4694,185519365
+2025-02-28,Mount Kenya,Banking hall,Branch,true,2523,236790707
+2025-02-28,Mount Kenya,Card,Self-service,true,2275,45964739
+2025-02-28,Mount Kenya,Internet banking,Digital,true,4461,2191529890
+2025-02-28,Mount Kenya,Mobile app,Digital,true,8372,1090449168
+2025-02-28,Mount Kenya,Mobile money,Digital,true,6088,340787537
+2025-02-28,Mount Kenya,System posting,System,false,12356,3285058513
+2025-02-28,Mount Kenya,USSD,Digital,true,2758,96936485
+2025-02-28,Nairobi Metro,Agent,Agent,true,8674,340668958
+2025-02-28,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7512,299020841
+2025-02-28,Nairobi Metro,Banking hall,Branch,true,2657,211810502
+2025-02-28,Nairobi Metro,Card,Self-service,true,2866,62741167
+2025-02-28,Nairobi Metro,Internet banking,Digital,true,5906,2033217949
+2025-02-28,Nairobi Metro,Mobile app,Digital,true,11053,997565551
+2025-02-28,Nairobi Metro,Mobile money,Digital,true,11244,492824105
+2025-02-28,Nairobi Metro,System posting,System,false,15217,2815741401
+2025-02-28,Nairobi Metro,USSD,Digital,true,3715,136655891
+2025-02-28,Rift Valley,Agent,Agent,true,4257,201585311
+2025-02-28,Rift Valley,ATM and cash deposit machine,Self-service,true,3797,165294403
+2025-02-28,Rift Valley,Banking hall,Branch,true,2255,222988758
+2025-02-28,Rift Valley,Card,Self-service,true,1798,31979191
+2025-02-28,Rift Valley,Internet banking,Digital,true,3654,2054104318
+2025-02-28,Rift Valley,Mobile app,Digital,true,6649,812268541
+2025-02-28,Rift Valley,Mobile money,Digital,true,4958,295597987
+2025-02-28,Rift Valley,System posting,System,false,9994,2820521962
+2025-02-28,Rift Valley,USSD,Digital,true,2329,91110935
+2025-02-28,Western & Nyanza,Agent,Agent,true,4336,187540045
+2025-02-28,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3929,156404760
+2025-02-28,Western & Nyanza,Banking hall,Branch,true,2775,245856080
+2025-02-28,Western & Nyanza,Card,Self-service,true,1845,36528646
+2025-02-28,Western & Nyanza,Internet banking,Digital,true,3668,1503803136
+2025-02-28,Western & Nyanza,Mobile app,Digital,true,7190,690843567
+2025-02-28,Western & Nyanza,Mobile money,Digital,true,5377,272804553
+2025-02-28,Western & Nyanza,System posting,System,false,10269,2187315184
+2025-02-28,Western & Nyanza,USSD,Digital,true,2353,79784483
+2025-03-31,Coast,Agent,Agent,true,3588,174647520
+2025-03-31,Coast,ATM and cash deposit machine,Self-service,true,3268,148733919
+2025-03-31,Coast,Banking hall,Branch,true,1888,185444849
+2025-03-31,Coast,Card,Self-service,true,1419,29446514
+2025-03-31,Coast,Internet banking,Digital,true,2734,1706062753
+2025-03-31,Coast,Mobile app,Digital,true,5085,732730288
+2025-03-31,Coast,Mobile money,Digital,true,4630,235239518
+2025-03-31,Coast,System posting,System,false,7416,2384545437
+2025-03-31,Coast,USSD,Digital,true,1738,70603237
+2025-03-31,Mount Kenya,Agent,Agent,true,5351,226902442
+2025-03-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4758,214719775
+2025-03-31,Mount Kenya,Banking hall,Branch,true,2386,239989567
+2025-03-31,Mount Kenya,Card,Self-service,true,2246,47471617
+2025-03-31,Mount Kenya,Internet banking,Digital,true,4408,2377474135
+2025-03-31,Mount Kenya,Mobile app,Digital,true,8365,984479896
+2025-03-31,Mount Kenya,Mobile money,Digital,true,6186,348673369
+2025-03-31,Mount Kenya,System posting,System,false,12301,3294681944
+2025-03-31,Mount Kenya,USSD,Digital,true,2799,104243808
+2025-03-31,Nairobi Metro,Agent,Agent,true,8818,367356957
+2025-03-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7623,310264819
+2025-03-31,Nairobi Metro,Banking hall,Branch,true,2691,190934632
+2025-03-31,Nairobi Metro,Card,Self-service,true,2945,64696682
+2025-03-31,Nairobi Metro,Internet banking,Digital,true,6021,1935510150
+2025-03-31,Nairobi Metro,Mobile app,Digital,true,11160,1016705420
+2025-03-31,Nairobi Metro,Mobile money,Digital,true,11002,487279033
+2025-03-31,Nairobi Metro,System posting,System,false,15384,2748942730
+2025-03-31,Nairobi Metro,USSD,Digital,true,3533,133258969
+2025-03-31,Rift Valley,Agent,Agent,true,4240,209588745
+2025-03-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3832,174720476
+2025-03-31,Rift Valley,Banking hall,Branch,true,2215,237283794
+2025-03-31,Rift Valley,Card,Self-service,true,1823,38626444
+2025-03-31,Rift Valley,Internet banking,Digital,true,3739,2040202257
+2025-03-31,Rift Valley,Mobile app,Digital,true,6869,837755910
+2025-03-31,Rift Valley,Mobile money,Digital,true,4878,264669591
+2025-03-31,Rift Valley,System posting,System,false,10159,2816564880
+2025-03-31,Rift Valley,USSD,Digital,true,2200,78484884
+2025-03-31,Western & Nyanza,Agent,Agent,true,4337,190825018
+2025-03-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3838,160900005
+2025-03-31,Western & Nyanza,Banking hall,Branch,true,2738,241538794
+2025-03-31,Western & Nyanza,Card,Self-service,true,1821,37113949
+2025-03-31,Western & Nyanza,Internet banking,Digital,true,3835,1558304189
+2025-03-31,Western & Nyanza,Mobile app,Digital,true,6947,715031323
+2025-03-31,Western & Nyanza,Mobile money,Digital,true,5540,282583777
+2025-03-31,Western & Nyanza,System posting,System,false,10323,2265967956
+2025-03-31,Western & Nyanza,USSD,Digital,true,2337,85262924
+2025-04-30,Coast,Agent,Agent,true,3688,170437954
+2025-04-30,Coast,ATM and cash deposit machine,Self-service,true,3244,148536365
+2025-04-30,Coast,Banking hall,Branch,true,1889,241926757
+2025-04-30,Coast,Card,Self-service,true,1366,30320024
+2025-04-30,Coast,Internet banking,Digital,true,2824,1557927833
+2025-04-30,Coast,Mobile app,Digital,true,5326,794630604
+2025-04-30,Coast,Mobile money,Digital,true,4757,233303951
+2025-04-30,Coast,System posting,System,false,7458,2452063876
+2025-04-30,Coast,USSD,Digital,true,1633,63786207
+2025-04-30,Mount Kenya,Agent,Agent,true,5477,260176273
+2025-04-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,4819,206733626
+2025-04-30,Mount Kenya,Banking hall,Branch,true,2494,252965084
+2025-04-30,Mount Kenya,Card,Self-service,true,2281,45743339
+2025-04-30,Mount Kenya,Internet banking,Digital,true,4487,2312968417
+2025-04-30,Mount Kenya,Mobile app,Digital,true,8616,1043319007
+2025-04-30,Mount Kenya,Mobile money,Digital,true,6102,337756374
+2025-04-30,Mount Kenya,System posting,System,false,12617,3321192772
+2025-04-30,Mount Kenya,USSD,Digital,true,2768,108520006
+2025-04-30,Nairobi Metro,Agent,Agent,true,8891,381291398
+2025-04-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7767,302222366
+2025-04-30,Nairobi Metro,Banking hall,Branch,true,2609,232551093
+2025-04-30,Nairobi Metro,Card,Self-service,true,2950,65578245
+2025-04-30,Nairobi Metro,Internet banking,Digital,true,6094,2069022953
+2025-04-30,Nairobi Metro,Mobile app,Digital,true,11294,1032467186
+2025-04-30,Nairobi Metro,Mobile money,Digital,true,11189,501969293
+2025-04-30,Nairobi Metro,System posting,System,false,15380,2831548481
+2025-04-30,Nairobi Metro,USSD,Digital,true,3601,138584977
+2025-04-30,Rift Valley,Agent,Agent,true,4230,207671147
+2025-04-30,Rift Valley,ATM and cash deposit machine,Self-service,true,3894,166932272
+2025-04-30,Rift Valley,Banking hall,Branch,true,2283,231681244
+2025-04-30,Rift Valley,Card,Self-service,true,1820,36440178
+2025-04-30,Rift Valley,Internet banking,Digital,true,3700,1932358775
+2025-04-30,Rift Valley,Mobile app,Digital,true,7049,797397070
+2025-04-30,Rift Valley,Mobile money,Digital,true,5039,300743977
+2025-04-30,Rift Valley,System posting,System,false,10200,2758404265
+2025-04-30,Rift Valley,USSD,Digital,true,2173,76352831
+2025-04-30,Western & Nyanza,Agent,Agent,true,4318,187706559
+2025-04-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,4061,175890092
+2025-04-30,Western & Nyanza,Banking hall,Branch,true,2746,266905977
+2025-04-30,Western & Nyanza,Card,Self-service,true,1826,36963993
+2025-04-30,Western & Nyanza,Internet banking,Digital,true,3910,1605510023
+2025-04-30,Western & Nyanza,Mobile app,Digital,true,7099,661032803
+2025-04-30,Western & Nyanza,Mobile money,Digital,true,5578,300437639
+2025-04-30,Western & Nyanza,System posting,System,false,10408,2265610388
+2025-04-30,Western & Nyanza,USSD,Digital,true,2285,86369643
+2025-05-31,Coast,Agent,Agent,true,3678,176614622
+2025-05-31,Coast,ATM and cash deposit machine,Self-service,true,3191,141277256
+2025-05-31,Coast,Banking hall,Branch,true,1819,187575475
+2025-05-31,Coast,Card,Self-service,true,1381,28906261
+2025-05-31,Coast,Internet banking,Digital,true,2843,1498795159
+2025-05-31,Coast,Mobile app,Digital,true,5462,756948936
+2025-05-31,Coast,Mobile money,Digital,true,4706,252285905
+2025-05-31,Coast,System posting,System,false,7509,2211639627
+2025-05-31,Coast,USSD,Digital,true,1568,63362910
+2025-05-31,Mount Kenya,Agent,Agent,true,5462,245971659
+2025-05-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4860,209714588
+2025-05-31,Mount Kenya,Banking hall,Branch,true,2442,224383175
+2025-05-31,Mount Kenya,Card,Self-service,true,2378,46698677
+2025-05-31,Mount Kenya,Internet banking,Digital,true,4636,2313712791
+2025-05-31,Mount Kenya,Mobile app,Digital,true,8503,946664707
+2025-05-31,Mount Kenya,Mobile money,Digital,true,6224,352466595
+2025-05-31,Mount Kenya,System posting,System,false,12573,3179645201
+2025-05-31,Mount Kenya,USSD,Digital,true,2831,112399022
+2025-05-31,Nairobi Metro,Agent,Agent,true,9030,381360636
+2025-05-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7709,311540853
+2025-05-31,Nairobi Metro,Banking hall,Branch,true,2603,222955978
+2025-05-31,Nairobi Metro,Card,Self-service,true,2961,64242061
+2025-05-31,Nairobi Metro,Internet banking,Digital,true,6180,2147698149
+2025-05-31,Nairobi Metro,Mobile app,Digital,true,11508,975021908
+2025-05-31,Nairobi Metro,Mobile money,Digital,true,11208,506541549
+2025-05-31,Nairobi Metro,System posting,System,false,15451,2896086153
+2025-05-31,Nairobi Metro,USSD,Digital,true,3516,128688230
+2025-05-31,Rift Valley,Agent,Agent,true,4221,198849329
+2025-05-31,Rift Valley,ATM and cash deposit machine,Self-service,true,3891,163616165
+2025-05-31,Rift Valley,Banking hall,Branch,true,2320,241587809
+2025-05-31,Rift Valley,Card,Self-service,true,1851,36182321
+2025-05-31,Rift Valley,Internet banking,Digital,true,3777,1935981213
+2025-05-31,Rift Valley,Mobile app,Digital,true,6966,924590428
+2025-05-31,Rift Valley,Mobile money,Digital,true,4929,293991291
+2025-05-31,Rift Valley,System posting,System,false,10279,2918807346
+2025-05-31,Rift Valley,USSD,Digital,true,2175,82329688
+2025-05-31,Western & Nyanza,Agent,Agent,true,4478,198501421
+2025-05-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,3972,177636798
+2025-05-31,Western & Nyanza,Banking hall,Branch,true,2735,231480476
+2025-05-31,Western & Nyanza,Card,Self-service,true,1917,39739338
+2025-05-31,Western & Nyanza,Internet banking,Digital,true,3928,1693914540
+2025-05-31,Western & Nyanza,Mobile app,Digital,true,7197,796972451
+2025-05-31,Western & Nyanza,Mobile money,Digital,true,5469,282379277
+2025-05-31,Western & Nyanza,System posting,System,false,10506,2380471719
+2025-05-31,Western & Nyanza,USSD,Digital,true,2299,86680714
+2025-06-30,Coast,Agent,Agent,true,3832,180748442
+2025-06-30,Coast,ATM and cash deposit machine,Self-service,true,3300,141091087
+2025-06-30,Coast,Banking hall,Branch,true,1796,223151515
+2025-06-30,Coast,Card,Self-service,true,1450,28290255
+2025-06-30,Coast,Internet banking,Digital,true,2972,1801444265
+2025-06-30,Coast,Mobile app,Digital,true,5469,686675284
+2025-06-30,Coast,Mobile money,Digital,true,4795,254634534
+2025-06-30,Coast,System posting,System,false,7521,2427112577
+2025-06-30,Coast,USSD,Digital,true,1650,57538730
+2025-06-30,Mount Kenya,Agent,Agent,true,5611,263495384
+2025-06-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,5018,216741245
+2025-06-30,Mount Kenya,Banking hall,Branch,true,2493,233380559
+2025-06-30,Mount Kenya,Card,Self-service,true,2281,46272321
+2025-06-30,Mount Kenya,Internet banking,Digital,true,4512,2296614940
+2025-06-30,Mount Kenya,Mobile app,Digital,true,8631,1086214571
+2025-06-30,Mount Kenya,Mobile money,Digital,true,6114,336808918
+2025-06-30,Mount Kenya,System posting,System,false,12564,3376963521
+2025-06-30,Mount Kenya,USSD,Digital,true,2627,95633537
+2025-06-30,Nairobi Metro,Agent,Agent,true,9036,370993575
+2025-06-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7847,316071153
+2025-06-30,Nairobi Metro,Banking hall,Branch,true,2547,223446955
+2025-06-30,Nairobi Metro,Card,Self-service,true,2991,66757139
+2025-06-30,Nairobi Metro,Internet banking,Digital,true,6154,2139189986
+2025-06-30,Nairobi Metro,Mobile app,Digital,true,11676,1068810265
+2025-06-30,Nairobi Metro,Mobile money,Digital,true,11177,513635931
+2025-06-30,Nairobi Metro,System posting,System,false,15562,2990337028
+2025-06-30,Nairobi Metro,USSD,Digital,true,3479,123684879
+2025-06-30,Rift Valley,Agent,Agent,true,4380,202229838
+2025-06-30,Rift Valley,ATM and cash deposit machine,Self-service,true,3988,178513333
+2025-06-30,Rift Valley,Banking hall,Branch,true,2231,203490962
+2025-06-30,Rift Valley,Card,Self-service,true,1834,36821476
+2025-06-30,Rift Valley,Internet banking,Digital,true,3910,2094997377
+2025-06-30,Rift Valley,Mobile app,Digital,true,7194,892748575
+2025-06-30,Rift Valley,Mobile money,Digital,true,5088,307169781
+2025-06-30,Rift Valley,System posting,System,false,10308,2888036820
+2025-06-30,Rift Valley,USSD,Digital,true,2168,82598630
+2025-06-30,Western & Nyanza,Agent,Agent,true,4460,201875016
+2025-06-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,4145,176130663
+2025-06-30,Western & Nyanza,Banking hall,Branch,true,2701,226747428
+2025-06-30,Western & Nyanza,Card,Self-service,true,1883,35951961
+2025-06-30,Western & Nyanza,Internet banking,Digital,true,3919,1640691885
+2025-06-30,Western & Nyanza,Mobile app,Digital,true,7334,696802581
+2025-06-30,Western & Nyanza,Mobile money,Digital,true,5510,293293721
+2025-06-30,Western & Nyanza,System posting,System,false,10489,2305411690
+2025-06-30,Western & Nyanza,USSD,Digital,true,2296,82729249
+2025-07-31,Coast,Agent,Agent,true,3717,171217989
+2025-07-31,Coast,ATM and cash deposit machine,Self-service,true,3330,140715061
+2025-07-31,Coast,Banking hall,Branch,true,1953,166818299
+2025-07-31,Coast,Card,Self-service,true,1364,28395065
+2025-07-31,Coast,Internet banking,Digital,true,2953,1603309230
+2025-07-31,Coast,Mobile app,Digital,true,5467,715689372
+2025-07-31,Coast,Mobile money,Digital,true,4700,241900268
+2025-07-31,Coast,System posting,System,false,7655,2346996584
+2025-07-31,Coast,USSD,Digital,true,1724,66861616
+2025-07-31,Mount Kenya,Agent,Agent,true,5567,258672093
+2025-07-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,4970,204126344
+2025-07-31,Mount Kenya,Banking hall,Branch,true,2306,207658159
+2025-07-31,Mount Kenya,Card,Self-service,true,2388,49163906
+2025-07-31,Mount Kenya,Internet banking,Digital,true,4652,2334774837
+2025-07-31,Mount Kenya,Mobile app,Digital,true,8680,937364615
+2025-07-31,Mount Kenya,Mobile money,Digital,true,6283,350490092
+2025-07-31,Mount Kenya,System posting,System,false,12641,3200414740
+2025-07-31,Mount Kenya,USSD,Digital,true,2665,98443907
+2025-07-31,Nairobi Metro,Agent,Agent,true,9161,388625803
+2025-07-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,7759,322098538
+2025-07-31,Nairobi Metro,Banking hall,Branch,true,2508,170417972
+2025-07-31,Nairobi Metro,Card,Self-service,true,3009,62710770
+2025-07-31,Nairobi Metro,Internet banking,Digital,true,6269,2081534036
+2025-07-31,Nairobi Metro,Mobile app,Digital,true,11615,1038295691
+2025-07-31,Nairobi Metro,Mobile money,Digital,true,11120,509996222
+2025-07-31,Nairobi Metro,System posting,System,false,15834,2911544574
+2025-07-31,Nairobi Metro,USSD,Digital,true,3555,136776450
+2025-07-31,Rift Valley,Agent,Agent,true,4385,218659832
+2025-07-31,Rift Valley,ATM and cash deposit machine,Self-service,true,4047,186790345
+2025-07-31,Rift Valley,Banking hall,Branch,true,2150,240632435
+2025-07-31,Rift Valley,Card,Self-service,true,1933,37942596
+2025-07-31,Rift Valley,Internet banking,Digital,true,3895,2108167317
+2025-07-31,Rift Valley,Mobile app,Digital,true,7203,919926058
+2025-07-31,Rift Valley,Mobile money,Digital,true,5021,292595848
+2025-07-31,Rift Valley,System posting,System,false,10437,2969039303
+2025-07-31,Rift Valley,USSD,Digital,true,2205,83356166
+2025-07-31,Western & Nyanza,Agent,Agent,true,4636,198411326
+2025-07-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,4110,175309979
+2025-07-31,Western & Nyanza,Banking hall,Branch,true,2595,249951911
+2025-07-31,Western & Nyanza,Card,Self-service,true,1959,39838201
+2025-07-31,Western & Nyanza,Internet banking,Digital,true,3871,1561220526
+2025-07-31,Western & Nyanza,Mobile app,Digital,true,7394,760127918
+2025-07-31,Western & Nyanza,Mobile money,Digital,true,5519,295556036
+2025-07-31,Western & Nyanza,System posting,System,false,10702,2297616604
+2025-07-31,Western & Nyanza,USSD,Digital,true,2341,83658740
+2025-08-31,Coast,Agent,Agent,true,3777,193967756
+2025-08-31,Coast,ATM and cash deposit machine,Self-service,true,3338,153632361
+2025-08-31,Coast,Banking hall,Branch,true,1695,193953340
+2025-08-31,Coast,Card,Self-service,true,1471,31717751
+2025-08-31,Coast,Internet banking,Digital,true,2854,1654549192
+2025-08-31,Coast,Mobile app,Digital,true,5490,750446949
+2025-08-31,Coast,Mobile money,Digital,true,4825,268775757
+2025-08-31,Coast,System posting,System,false,7636,2318627840
+2025-08-31,Coast,USSD,Digital,true,1651,67948586
+2025-08-31,Mount Kenya,Agent,Agent,true,5610,249081067
+2025-08-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,5060,230662988
+2025-08-31,Mount Kenya,Banking hall,Branch,true,2453,239799728
+2025-08-31,Mount Kenya,Card,Self-service,true,2325,46947422
+2025-08-31,Mount Kenya,Internet banking,Digital,true,4758,2369914783
+2025-08-31,Mount Kenya,Mobile app,Digital,true,8779,991850171
+2025-08-31,Mount Kenya,Mobile money,Digital,true,6270,348145611
+2025-08-31,Mount Kenya,System posting,System,false,12755,3274065499
+2025-08-31,Mount Kenya,USSD,Digital,true,2720,92357543
+2025-08-31,Nairobi Metro,Agent,Agent,true,9163,385360243
+2025-08-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,8142,319381506
+2025-08-31,Nairobi Metro,Banking hall,Branch,true,2444,190136037
+2025-08-31,Nairobi Metro,Card,Self-service,true,2996,66575033
+2025-08-31,Nairobi Metro,Internet banking,Digital,true,6355,2034269573
+2025-08-31,Nairobi Metro,Mobile app,Digital,true,11745,1104008202
+2025-08-31,Nairobi Metro,Mobile money,Digital,true,11454,502507388
+2025-08-31,Nairobi Metro,System posting,System,false,15825,2976758140
+2025-08-31,Nairobi Metro,USSD,Digital,true,3478,128797139
+2025-08-31,Rift Valley,Agent,Agent,true,4589,216364275
+2025-08-31,Rift Valley,ATM and cash deposit machine,Self-service,true,4112,184325707
+2025-08-31,Rift Valley,Banking hall,Branch,true,2260,258949105
+2025-08-31,Rift Valley,Card,Self-service,true,1870,36383427
+2025-08-31,Rift Valley,Internet banking,Digital,true,4046,2120649476
+2025-08-31,Rift Valley,Mobile app,Digital,true,7485,886236844
+2025-08-31,Rift Valley,Mobile money,Digital,true,5220,316638838
+2025-08-31,Rift Valley,System posting,System,false,10472,2967529800
+2025-08-31,Rift Valley,USSD,Digital,true,2187,94373236
+2025-08-31,Western & Nyanza,Agent,Agent,true,4713,212806382
+2025-08-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,4212,181289258
+2025-08-31,Western & Nyanza,Banking hall,Branch,true,2560,223762636
+2025-08-31,Western & Nyanza,Card,Self-service,true,1877,38758421
+2025-08-31,Western & Nyanza,Internet banking,Digital,true,3911,1540059744
+2025-08-31,Western & Nyanza,Mobile app,Digital,true,7445,764247042
+2025-08-31,Western & Nyanza,Mobile money,Digital,true,5629,293214725
+2025-08-31,Western & Nyanza,System posting,System,false,10613,2256680075
+2025-08-31,Western & Nyanza,USSD,Digital,true,2241,79637643
+2025-09-30,Coast,Agent,Agent,true,3875,175469334
+2025-09-30,Coast,ATM and cash deposit machine,Self-service,true,3379,155707556
+2025-09-30,Coast,Banking hall,Branch,true,1824,216920230
+2025-09-30,Coast,Card,Self-service,true,1421,30907761
+2025-09-30,Coast,Internet banking,Digital,true,2900,1556161870
+2025-09-30,Coast,Mobile app,Digital,true,5581,782560443
+2025-09-30,Coast,Mobile money,Digital,true,4917,274116502
+2025-09-30,Coast,System posting,System,false,7648,2334056010
+2025-09-30,Coast,USSD,Digital,true,1585,63087889
+2025-09-30,Mount Kenya,Agent,Agent,true,5811,283244787
+2025-09-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,5154,229076273
+2025-09-30,Mount Kenya,Banking hall,Branch,true,2395,220272998
+2025-09-30,Mount Kenya,Card,Self-service,true,2356,47199545
+2025-09-30,Mount Kenya,Internet banking,Digital,true,4842,2304442417
+2025-09-30,Mount Kenya,Mobile app,Digital,true,8985,1021970294
+2025-09-30,Mount Kenya,Mobile money,Digital,true,6324,368486253
+2025-09-30,Mount Kenya,System posting,System,false,12738,3200703908
+2025-09-30,Mount Kenya,USSD,Digital,true,2678,96230285
+2025-09-30,Nairobi Metro,Agent,Agent,true,9098,377471489
+2025-09-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,8051,335777903
+2025-09-30,Nairobi Metro,Banking hall,Branch,true,2458,190593951
+2025-09-30,Nairobi Metro,Card,Self-service,true,3035,69341229
+2025-09-30,Nairobi Metro,Internet banking,Digital,true,6380,2307502220
+2025-09-30,Nairobi Metro,Mobile app,Digital,true,12079,1075979844
+2025-09-30,Nairobi Metro,Mobile money,Digital,true,11197,526124887
+2025-09-30,Nairobi Metro,System posting,System,false,15765,3068846908
+2025-09-30,Nairobi Metro,USSD,Digital,true,3412,131549883
+2025-09-30,Rift Valley,Agent,Agent,true,4473,226045681
+2025-09-30,Rift Valley,ATM and cash deposit machine,Self-service,true,4211,198859165
+2025-09-30,Rift Valley,Banking hall,Branch,true,2186,240705626
+2025-09-30,Rift Valley,Card,Self-service,true,1934,37584532
+2025-09-30,Rift Valley,Internet banking,Digital,true,3992,2070627842
+2025-09-30,Rift Valley,Mobile app,Digital,true,7567,925986923
+2025-09-30,Rift Valley,Mobile money,Digital,true,5136,316129536
+2025-09-30,Rift Valley,System posting,System,false,10592,2976042078
+2025-09-30,Rift Valley,USSD,Digital,true,2137,90610932
+2025-09-30,Western & Nyanza,Agent,Agent,true,4750,223764987
+2025-09-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,4203,178986042
+2025-09-30,Western & Nyanza,Banking hall,Branch,true,2555,288690707
+2025-09-30,Western & Nyanza,Card,Self-service,true,2015,40024792
+2025-09-30,Western & Nyanza,Internet banking,Digital,true,4014,1627229514
+2025-09-30,Western & Nyanza,Mobile app,Digital,true,7679,740770677
+2025-09-30,Western & Nyanza,Mobile money,Digital,true,5547,302510833
+2025-09-30,Western & Nyanza,System posting,System,false,10638,2348743968
+2025-09-30,Western & Nyanza,USSD,Digital,true,2181,78314849
+2025-10-31,Coast,Agent,Agent,true,3821,184419332
+2025-10-31,Coast,ATM and cash deposit machine,Self-service,true,3364,155147033
+2025-10-31,Coast,Banking hall,Branch,true,1701,174899308
+2025-10-31,Coast,Card,Self-service,true,1422,31455771
+2025-10-31,Coast,Internet banking,Digital,true,3004,1678997289
+2025-10-31,Coast,Mobile app,Digital,true,5769,691530285
+2025-10-31,Coast,Mobile money,Digital,true,4757,261585241
+2025-10-31,Coast,System posting,System,false,7664,2326899202
+2025-10-31,Coast,USSD,Digital,true,1621,65300762
+2025-10-31,Mount Kenya,Agent,Agent,true,5677,266199004
+2025-10-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,5099,235222708
+2025-10-31,Mount Kenya,Banking hall,Branch,true,2468,259028545
+2025-10-31,Mount Kenya,Card,Self-service,true,2345,56684778
+2025-10-31,Mount Kenya,Internet banking,Digital,true,4904,2418225000
+2025-10-31,Mount Kenya,Mobile app,Digital,true,9134,1087467864
+2025-10-31,Mount Kenya,Mobile money,Digital,true,6282,375270675
+2025-10-31,Mount Kenya,System posting,System,false,12857,3500001691
+2025-10-31,Mount Kenya,USSD,Digital,true,2573,97324179
+2025-10-31,Nairobi Metro,Agent,Agent,true,9294,393696275
+2025-10-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,8237,351468828
+2025-10-31,Nairobi Metro,Banking hall,Branch,true,2403,184342966
+2025-10-31,Nairobi Metro,Card,Self-service,true,3116,70088243
+2025-10-31,Nairobi Metro,Internet banking,Digital,true,6300,2190408769
+2025-10-31,Nairobi Metro,Mobile app,Digital,true,12123,1103163760
+2025-10-31,Nairobi Metro,Mobile money,Digital,true,11687,550571354
+2025-10-31,Nairobi Metro,System posting,System,false,15965,3023526660
+2025-10-31,Nairobi Metro,USSD,Digital,true,3343,127978246
+2025-10-31,Rift Valley,Agent,Agent,true,4578,229794603
+2025-10-31,Rift Valley,ATM and cash deposit machine,Self-service,true,4150,209968185
+2025-10-31,Rift Valley,Banking hall,Branch,true,2085,230418449
+2025-10-31,Rift Valley,Card,Self-service,true,1792,42352686
+2025-10-31,Rift Valley,Internet banking,Digital,true,4013,2323998890
+2025-10-31,Rift Valley,Mobile app,Digital,true,7572,914712652
+2025-10-31,Rift Valley,Mobile money,Digital,true,5388,317168483
+2025-10-31,Rift Valley,System posting,System,false,10616,3179636967
+2025-10-31,Rift Valley,USSD,Digital,true,2214,88653852
+2025-10-31,Western & Nyanza,Agent,Agent,true,4653,213654705
+2025-10-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,4230,191865863
+2025-10-31,Western & Nyanza,Banking hall,Branch,true,2477,214177412
+2025-10-31,Western & Nyanza,Card,Self-service,true,1945,44928405
+2025-10-31,Western & Nyanza,Internet banking,Digital,true,4155,1711963202
+2025-10-31,Western & Nyanza,Mobile app,Digital,true,7742,805656538
+2025-10-31,Western & Nyanza,Mobile money,Digital,true,5675,320042429
+2025-10-31,Western & Nyanza,System posting,System,false,10862,2415571242
+2025-10-31,Western & Nyanza,USSD,Digital,true,2113,88665424
+2025-11-30,Coast,Agent,Agent,true,4026,192206869
+2025-11-30,Coast,ATM and cash deposit machine,Self-service,true,3401,176353326
+2025-11-30,Coast,Banking hall,Branch,true,1707,182829202
+2025-11-30,Coast,Card,Self-service,true,1470,29475061
+2025-11-30,Coast,Internet banking,Digital,true,2987,1656777056
+2025-11-30,Coast,Mobile app,Digital,true,5878,843262068
+2025-11-30,Coast,Mobile money,Digital,true,4964,269631217
+2025-11-30,Coast,System posting,System,false,7745,2339887661
+2025-11-30,Coast,USSD,Digital,true,1573,56613649
+2025-11-30,Mount Kenya,Agent,Agent,true,5708,284625641
+2025-11-30,Mount Kenya,ATM and cash deposit machine,Self-service,true,5121,240365738
+2025-11-30,Mount Kenya,Banking hall,Branch,true,2314,241836521
+2025-11-30,Mount Kenya,Card,Self-service,true,2335,48640674
+2025-11-30,Mount Kenya,Internet banking,Digital,true,4930,2478447909
+2025-11-30,Mount Kenya,Mobile app,Digital,true,9175,1028224269
+2025-11-30,Mount Kenya,Mobile money,Digital,true,6434,390367294
+2025-11-30,Mount Kenya,System posting,System,false,12972,3436338722
+2025-11-30,Mount Kenya,USSD,Digital,true,2474,90197092
+2025-11-30,Nairobi Metro,Agent,Agent,true,9544,405895882
+2025-11-30,Nairobi Metro,ATM and cash deposit machine,Self-service,true,8127,345167714
+2025-11-30,Nairobi Metro,Banking hall,Branch,true,2276,166609568
+2025-11-30,Nairobi Metro,Card,Self-service,true,3061,67687372
+2025-11-30,Nairobi Metro,Internet banking,Digital,true,6276,2180118437
+2025-11-30,Nairobi Metro,Mobile app,Digital,true,12184,1115210019
+2025-11-30,Nairobi Metro,Mobile money,Digital,true,11572,544170394
+2025-11-30,Nairobi Metro,System posting,System,false,15993,3085876343
+2025-11-30,Nairobi Metro,USSD,Digital,true,3377,131885005
+2025-11-30,Rift Valley,Agent,Agent,true,4569,228705536
+2025-11-30,Rift Valley,ATM and cash deposit machine,Self-service,true,4157,196680279
+2025-11-30,Rift Valley,Banking hall,Branch,true,2115,227500119
+2025-11-30,Rift Valley,Card,Self-service,true,1964,37682890
+2025-11-30,Rift Valley,Internet banking,Digital,true,3979,2149452125
+2025-11-30,Rift Valley,Mobile app,Digital,true,7676,999035412
+2025-11-30,Rift Valley,Mobile money,Digital,true,5209,316975132
+2025-11-30,Rift Valley,System posting,System,false,10750,3095393726
+2025-11-30,Rift Valley,USSD,Digital,true,2114,83034885
+2025-11-30,Western & Nyanza,Agent,Agent,true,4777,215776662
+2025-11-30,Western & Nyanza,ATM and cash deposit machine,Self-service,true,4365,188927265
+2025-11-30,Western & Nyanza,Banking hall,Branch,true,2437,228803118
+2025-11-30,Western & Nyanza,Card,Self-service,true,1980,39441814
+2025-11-30,Western & Nyanza,Internet banking,Digital,true,3995,1655742977
+2025-11-30,Western & Nyanza,Mobile app,Digital,true,7644,737868340
+2025-11-30,Western & Nyanza,Mobile money,Digital,true,5785,305063966
+2025-11-30,Western & Nyanza,System posting,System,false,10788,2318792302
+2025-11-30,Western & Nyanza,USSD,Digital,true,2125,78007509
+2025-12-31,Coast,Agent,Agent,true,3917,183669445
+2025-12-31,Coast,ATM and cash deposit machine,Self-service,true,3537,158260252
+2025-12-31,Coast,Banking hall,Branch,true,1678,190320736
+2025-12-31,Coast,Card,Self-service,true,1451,30521662
+2025-12-31,Coast,Internet banking,Digital,true,3130,1779678817
+2025-12-31,Coast,Mobile app,Digital,true,5816,744894003
+2025-12-31,Coast,Mobile money,Digital,true,4899,261764641
+2025-12-31,Coast,System posting,System,false,7828,2431685672
+2025-12-31,Coast,USSD,Digital,true,1543,62175119
+2025-12-31,Mount Kenya,Agent,Agent,true,5929,274203254
+2025-12-31,Mount Kenya,ATM and cash deposit machine,Self-service,true,5294,231811056
+2025-12-31,Mount Kenya,Banking hall,Branch,true,2241,213103301
+2025-12-31,Mount Kenya,Card,Self-service,true,2348,49679792
+2025-12-31,Mount Kenya,Internet banking,Digital,true,4967,2313715616
+2025-12-31,Mount Kenya,Mobile app,Digital,true,9172,1044427162
+2025-12-31,Mount Kenya,Mobile money,Digital,true,6520,388964456
+2025-12-31,Mount Kenya,System posting,System,false,12994,3268015598
+2025-12-31,Mount Kenya,USSD,Digital,true,2527,99151737
+2025-12-31,Nairobi Metro,Agent,Agent,true,9657,422263190
+2025-12-31,Nairobi Metro,ATM and cash deposit machine,Self-service,true,8297,344196139
+2025-12-31,Nairobi Metro,Banking hall,Branch,true,2390,173835431
+2025-12-31,Nairobi Metro,Card,Self-service,true,2979,67755100
+2025-12-31,Nairobi Metro,Internet banking,Digital,true,6544,2198935735
+2025-12-31,Nairobi Metro,Mobile app,Digital,true,12308,1225485141
+2025-12-31,Nairobi Metro,Mobile money,Digital,true,11564,538044945
+2025-12-31,Nairobi Metro,System posting,System,false,16161,3108420673
+2025-12-31,Nairobi Metro,USSD,Digital,true,3250,121041115
+2025-12-31,Rift Valley,Agent,Agent,true,4552,232808216
+2025-12-31,Rift Valley,ATM and cash deposit machine,Self-service,true,4265,205250630
+2025-12-31,Rift Valley,Banking hall,Branch,true,2062,263598625
+2025-12-31,Rift Valley,Card,Self-service,true,1931,37140063
+2025-12-31,Rift Valley,Internet banking,Digital,true,4045,2200533755
+2025-12-31,Rift Valley,Mobile app,Digital,true,7699,1005172249
+2025-12-31,Rift Valley,Mobile money,Digital,true,5392,357926003
+2025-12-31,Rift Valley,System posting,System,false,10745,3222584677
+2025-12-31,Rift Valley,USSD,Digital,true,2010,71418634
+2025-12-31,Western & Nyanza,Agent,Agent,true,4797,213897346
+2025-12-31,Western & Nyanza,ATM and cash deposit machine,Self-service,true,4399,186750234
+2025-12-31,Western & Nyanza,Banking hall,Branch,true,2444,218065990
+2025-12-31,Western & Nyanza,Card,Self-service,true,1918,38730040
+2025-12-31,Western & Nyanza,Internet banking,Digital,true,4038,1620513013
+2025-12-31,Western & Nyanza,Mobile app,Digital,true,7761,701343283
+2025-12-31,Western & Nyanza,Mobile money,Digital,true,5860,321082176
+2025-12-31,Western & Nyanza,System posting,System,false,10880,2277935925
+2025-12-31,Western & Nyanza,USSD,Digital,true,2081,74857767
