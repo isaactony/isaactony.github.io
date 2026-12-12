@@ -1,0 +1,979 @@
+county_code,county_name,sector_group,finance_group,placed_usd
+1,Mombasa,Agriculture,Grant,1150623
+1,Mombasa,Agriculture,Loan,13292771
+1,Mombasa,Budget support and food aid,Not given,58388
+1,Mombasa,Economic infrastructure,Grant,7624425
+1,Mombasa,Economic infrastructure,Loan,117239342
+1,Mombasa,Education,Grant,630600
+1,Mombasa,Education,Loan,3967532
+1,Mombasa,Education,Not given,845734
+1,Mombasa,Environment,Grant,10299214
+1,Mombasa,Environment,Loan,-10436
+1,Mombasa,Environment,Not given,966154
+1,Mombasa,Government and civil society,Grant,1469265
+1,Mombasa,Government and civil society,Loan,10999049
+1,Mombasa,Government and civil society,Not given,382817
+1,Mombasa,Health,Grant,806264
+1,Mombasa,Health,Loan,1513737
+1,Mombasa,Health,Not given,385008
+1,Mombasa,Humanitarian,Grant,32023033
+1,Mombasa,Humanitarian,Loan,1055497
+1,Mombasa,"Industry, trade and business",Grant,39693080
+1,Mombasa,"Industry, trade and business",Loan,2762367
+1,Mombasa,"Industry, trade and business",Not given,21427
+1,Mombasa,Multisector,Loan,10306211
+1,Mombasa,Other social services,Grant,618445
+1,Mombasa,Other social services,Loan,6163475
+1,Mombasa,Population and reproductive health,Grant,2138841
+1,Mombasa,Population and reproductive health,Loan,653481
+1,Mombasa,Water and sanitation,Loan,96754990
+2,Kwale,Agriculture,Loan,13292771
+2,Kwale,Economic infrastructure,Grant,75612
+2,Kwale,Economic infrastructure,Loan,6669530
+2,Kwale,Education,Grant,1136293
+2,Kwale,Education,Loan,8519737
+2,Kwale,Environment,Grant,2272400
+2,Kwale,Environment,Loan,3923642
+2,Kwale,Government and civil society,Grant,6102359
+2,Kwale,Government and civil society,Loan,1198003
+2,Kwale,Health,Grant,1042425
+2,Kwale,Health,Loan,1524790
+2,Kwale,Humanitarian,Grant,10240
+2,Kwale,"Industry, trade and business",Grant,0
+2,Kwale,"Industry, trade and business",Loan,3409534
+2,Kwale,Other social services,Grant,1750239
+2,Kwale,Other social services,Loan,6012690
+2,Kwale,Population and reproductive health,Grant,2716698
+2,Kwale,Population and reproductive health,Loan,653481
+2,Kwale,Water and sanitation,Grant,564533
+2,Kwale,Water and sanitation,Loan,97595678
+3,Kilifi,Administrative costs,Grant,72010
+3,Kilifi,Agriculture,Grant,7569
+3,Kilifi,Agriculture,Loan,14164991
+3,Kilifi,Budget support and food aid,Grant,2262563
+3,Kilifi,Budget support and food aid,Not given,58388
+3,Kilifi,Economic infrastructure,Grant,75612
+3,Kilifi,Economic infrastructure,Loan,41682587
+3,Kilifi,Education,Grant,1206381
+3,Kilifi,Education,Loan,8519737
+3,Kilifi,Environment,Grant,2529248
+3,Kilifi,Environment,Loan,3923642
+3,Kilifi,Government and civil society,Grant,2262022
+3,Kilifi,Health,Grant,8376219
+3,Kilifi,Health,Loan,1179682
+3,Kilifi,Health,Not given,385008
+3,Kilifi,Humanitarian,Grant,10240
+3,Kilifi,"Industry, trade and business",Grant,0
+3,Kilifi,"Industry, trade and business",Loan,3409534
+3,Kilifi,Multisector,Grant,7569
+3,Kilifi,Other social services,Grant,4313653
+3,Kilifi,Other social services,Loan,6012690
+3,Kilifi,Population and reproductive health,Grant,2172162
+3,Kilifi,Population and reproductive health,Loan,653481
+3,Kilifi,Unallocated,Grant,7700
+3,Kilifi,Water and sanitation,Grant,572102
+3,Kilifi,Water and sanitation,Loan,24203061
+4,Tana River,Agriculture,Grant,1936505
+4,Tana River,Agriculture,Loan,26185246
+4,Tana River,Budget support and food aid,Not given,58388
+4,Tana River,Economic infrastructure,Loan,4063082
+4,Tana River,Education,Grant,681377
+4,Tana River,Education,Loan,8519737
+4,Tana River,Environment,Grant,10381308
+4,Tana River,Government and civil society,Grant,2968466
+4,Tana River,Government and civil society,Loan,1198003
+4,Tana River,Health,Grant,6642048
+4,Tana River,Health,Loan,1524790
+4,Tana River,Health,Not given,385008
+4,Tana River,Humanitarian,Grant,143574
+4,Tana River,"Industry, trade and business",Grant,1675441
+4,Tana River,Other social services,Grant,487206
+4,Tana River,Other social services,Loan,6012690
+4,Tana River,Population and reproductive health,Grant,1956570
+4,Tana River,Population and reproductive health,Loan,653481
+4,Tana River,Water and sanitation,Grant,2411923
+4,Tana River,Water and sanitation,Loan,22660511
+5,Lamu,Agriculture,Grant,371545
+5,Lamu,Agriculture,Loan,23343625
+5,Lamu,Economic infrastructure,Loan,4063082
+5,Lamu,Education,Grant,630600
+5,Lamu,Education,Loan,3188123
+5,Lamu,Environment,Grant,2194092
+5,Lamu,Environment,Loan,-10436
+5,Lamu,Government and civil society,Grant,1565286
+5,Lamu,Government and civil society,Loan,1198003
+5,Lamu,Health,Grant,176051
+5,Lamu,Health,Loan,1524790
+5,Lamu,Health,Not given,385008
+5,Lamu,Humanitarian,Grant,297347
+5,Lamu,"Industry, trade and business",Grant,0
+5,Lamu,Multisector,Grant,531479
+5,Lamu,Other social services,Grant,24231
+5,Lamu,Other social services,Loan,6012690
+5,Lamu,Population and reproductive health,Grant,2219424
+5,Lamu,Population and reproductive health,Loan,653481
+5,Lamu,Unallocated,Grant,312206
+5,Lamu,Water and sanitation,Loan,23503669
+6,Taita Taveta,Agriculture,Grant,917254
+6,Taita Taveta,Agriculture,Loan,10029983
+6,Taita Taveta,Economic infrastructure,Grant,31752
+6,Taita Taveta,Economic infrastructure,Loan,5970139
+6,Taita Taveta,Education,Grant,630600
+6,Taita Taveta,Education,Loan,5983805
+6,Taita Taveta,Environment,Grant,4731795
+6,Taita Taveta,Environment,Loan,-10436
+6,Taita Taveta,Government and civil society,Grant,479
+6,Taita Taveta,Government and civil society,Loan,1198003
+6,Taita Taveta,Government and civil society,Not given,860
+6,Taita Taveta,Health,Grant,10407
+6,Taita Taveta,Health,Loan,1524790
+6,Taita Taveta,Humanitarian,Grant,10240
+6,Taita Taveta,"Industry, trade and business",Grant,0
+6,Taita Taveta,Other social services,Grant,28980
+6,Taita Taveta,Other social services,Loan,6012690
+6,Taita Taveta,Population and reproductive health,Grant,348275
+6,Taita Taveta,Population and reproductive health,Loan,653481
+6,Taita Taveta,Water and sanitation,Loan,23503669
+7,Garissa,Administrative costs,Grant,72010
+7,Garissa,Agriculture,Grant,31752
+7,Garissa,Agriculture,Loan,10050855
+7,Garissa,Budget support and food aid,Not given,58388
+7,Garissa,Economic infrastructure,Grant,67741
+7,Garissa,Economic infrastructure,Loan,93129724
+7,Garissa,Education,Grant,815501
+7,Garissa,Education,Loan,5983805
+7,Garissa,Environment,Grant,47159
+7,Garissa,Government and civil society,Grant,6184970
+7,Garissa,Government and civil society,Loan,1198003
+7,Garissa,Government and civil society,Not given,52789
+7,Garissa,Health,Grant,10553263
+7,Garissa,Health,Loan,1524790
+7,Garissa,Health,Not given,385008
+7,Garissa,Humanitarian,Grant,156577135
+7,Garissa,"Industry, trade and business",Grant,0
+7,Garissa,Multisector,Grant,30330
+7,Garissa,Multisector,Loan,6235007
+7,Garissa,Other social services,Grant,7335199
+7,Garissa,Other social services,Loan,10078401
+7,Garissa,Other social services,Not given,562890
+7,Garissa,Population and reproductive health,Grant,2271193
+7,Garissa,Population and reproductive health,Loan,653481
+7,Garissa,Population and reproductive health,Not given,4795
+7,Garissa,Unallocated,Grant,625264
+7,Garissa,Water and sanitation,Grant,2411923
+7,Garissa,Water and sanitation,Loan,22660511
+8,Wajir,Agriculture,Grant,31752
+8,Wajir,Agriculture,Loan,10050855
+8,Wajir,Budget support and food aid,Not given,58388
+8,Wajir,Economic infrastructure,Grant,156280
+8,Wajir,Economic infrastructure,Loan,79652143
+8,Wajir,Education,Grant,1139237
+8,Wajir,Education,Loan,5983805
+8,Wajir,Environment,Grant,47159
+8,Wajir,Government and civil society,Grant,3057005
+8,Wajir,Government and civil society,Not given,16459
+8,Wajir,Health,Grant,7496906
+8,Wajir,Health,Loan,1179682
+8,Wajir,Health,Not given,1955500
+8,Wajir,Humanitarian,Grant,11877832
+8,Wajir,"Industry, trade and business",Grant,0
+8,Wajir,Other social services,Grant,8839331
+8,Wajir,Other social services,Loan,10078401
+8,Wajir,Other social services,Not given,2025478
+8,Wajir,Population and reproductive health,Grant,2396501
+8,Wajir,Population and reproductive health,Loan,653481
+8,Wajir,Water and sanitation,Grant,2411923
+8,Wajir,Water and sanitation,Loan,22660511
+9,Mandera,Agriculture,Grant,31752
+9,Mandera,Agriculture,Loan,10050855
+9,Mandera,Budget support and food aid,Not given,58388
+9,Mandera,Economic infrastructure,Grant,92784
+9,Mandera,Economic infrastructure,Loan,74477601
+9,Mandera,Education,Grant,681377
+9,Mandera,Education,Loan,5983805
+9,Mandera,Environment,Grant,47159
+9,Mandera,Government and civil society,Grant,5696530
+9,Mandera,Government and civil society,Not given,16459
+9,Mandera,Health,Grant,7220190
+9,Mandera,Health,Loan,1524790
+9,Mandera,Health,Not given,1955500
+9,Mandera,Humanitarian,Grant,11877832
+9,Mandera,"Industry, trade and business",Grant,0
+9,Mandera,Other social services,Grant,8839331
+9,Mandera,Other social services,Loan,6012690
+9,Mandera,Other social services,Not given,2025478
+9,Mandera,Population and reproductive health,Grant,1956570
+9,Mandera,Population and reproductive health,Loan,653481
+9,Mandera,Water and sanitation,Grant,2411923
+9,Mandera,Water and sanitation,Loan,22660511
+10,Marsabit,Agriculture,Grant,790979
+10,Marsabit,Agriculture,Loan,10050855
+10,Marsabit,Budget support and food aid,Not given,58388
+10,Marsabit,Economic infrastructure,Grant,2185807
+10,Marsabit,Economic infrastructure,Loan,3834891
+10,Marsabit,Education,Grant,950756
+10,Marsabit,Education,Loan,5983805
+10,Marsabit,Environment,Grant,739849
+10,Marsabit,Government and civil society,Grant,3379682
+10,Marsabit,Government and civil society,Not given,16459
+10,Marsabit,Health,Grant,7220190
+10,Marsabit,Health,Loan,1524790
+10,Marsabit,Health,Not given,1955500
+10,Marsabit,Humanitarian,Grant,11937753
+10,Marsabit,"Industry, trade and business",Grant,0
+10,Marsabit,Multisector,Grant,10383
+10,Marsabit,Other social services,Grant,10486306
+10,Marsabit,Other social services,Loan,6012690
+10,Marsabit,Other social services,Not given,2025478
+10,Marsabit,Population and reproductive health,Grant,1956570
+10,Marsabit,Population and reproductive health,Loan,653481
+10,Marsabit,Water and sanitation,Grant,2411923
+10,Marsabit,Water and sanitation,Loan,22660511
+11,Isiolo,Administrative costs,Grant,72010
+11,Isiolo,Agriculture,Grant,918379
+11,Isiolo,Agriculture,Loan,10050855
+11,Isiolo,Budget support and food aid,Not given,58388
+11,Isiolo,Economic infrastructure,Grant,2171271
+11,Isiolo,Economic infrastructure,Loan,74477601
+11,Isiolo,Education,Grant,681377
+11,Isiolo,Education,Loan,5983805
+11,Isiolo,Environment,Grant,933786
+11,Isiolo,Environment,Not given,26383
+11,Isiolo,Government and civil society,Grant,2968466
+11,Isiolo,Health,Grant,7220190
+11,Isiolo,Health,Loan,1524790
+11,Isiolo,Health,Not given,385008
+11,Isiolo,Humanitarian,Grant,10240
+11,Isiolo,"Industry, trade and business",Grant,0
+11,Isiolo,Multisector,Grant,387873
+11,Isiolo,Other social services,Grant,486175
+11,Isiolo,Other social services,Loan,6012690
+11,Isiolo,Population and reproductive health,Grant,2301183
+11,Isiolo,Population and reproductive health,Loan,653481
+11,Isiolo,Water and sanitation,Grant,4061988
+11,Isiolo,Water and sanitation,Loan,22660511
+12,Meru,Agriculture,Grant,3147296
+12,Meru,Agriculture,Loan,9318652
+12,Meru,Economic infrastructure,Grant,2164561
+12,Meru,Economic infrastructure,Loan,1371351
+12,Meru,Education,Grant,713655
+12,Meru,Education,Loan,1431600
+12,Meru,Environment,Grant,0
+12,Meru,Environment,Loan,3934078
+12,Meru,Government and civil society,Grant,84742
+12,Meru,Government and civil society,Loan,1198003
+12,Meru,Health,Grant,163993
+12,Meru,Health,Loan,1524790
+12,Meru,Humanitarian,Grant,10240
+12,Meru,"Industry, trade and business",Grant,0
+12,Meru,"Industry, trade and business",Loan,3409534
+12,Meru,Other social services,Grant,18140
+12,Meru,Other social services,Loan,6012690
+12,Meru,Population and reproductive health,Grant,1831
+12,Meru,Population and reproductive health,Loan,653481
+12,Meru,Water and sanitation,Loan,710301
+13,Tharaka-Nithi,Agriculture,Grant,1936505
+13,Tharaka-Nithi,Agriculture,Loan,35754788
+13,Tharaka-Nithi,Economic infrastructure,Grant,3592218
+13,Tharaka-Nithi,Economic infrastructure,Loan,544845
+13,Tharaka-Nithi,Education,Grant,630600
+13,Tharaka-Nithi,Education,Loan,652191
+13,Tharaka-Nithi,Environment,Grant,0
+13,Tharaka-Nithi,Government and civil society,Grant,479
+13,Tharaka-Nithi,Government and civil society,Loan,1198003
+13,Tharaka-Nithi,Health,Loan,1168629
+13,Tharaka-Nithi,Humanitarian,Grant,10240
+13,Tharaka-Nithi,"Industry, trade and business",Grant,0
+13,Tharaka-Nithi,Other social services,Grant,18140
+13,Tharaka-Nithi,Other social services,Loan,6012690
+13,Tharaka-Nithi,Population and reproductive health,Grant,1831
+13,Tharaka-Nithi,Population and reproductive health,Loan,653481
+14,Embu,Administrative costs,Grant,72010
+14,Embu,Agriculture,Grant,31752
+14,Embu,Agriculture,Loan,2742978
+14,Embu,Economic infrastructure,Grant,349424
+14,Embu,Economic infrastructure,Loan,25522134
+14,Embu,Education,Grant,630600
+14,Embu,Education,Loan,652191
+14,Embu,Environment,Grant,42336
+14,Embu,Environment,Loan,3934078
+14,Embu,Government and civil society,Grant,479
+14,Embu,Government and civil society,Loan,10999049
+14,Embu,Health,Loan,1513737
+14,Embu,Humanitarian,Grant,10240
+14,Embu,Humanitarian,Loan,1055497
+14,Embu,"Industry, trade and business",Loan,3409534
+14,Embu,Multisector,Loan,4071204
+14,Embu,Other social services,Grant,25175
+14,Embu,Other social services,Loan,6163475
+14,Embu,Population and reproductive health,Grant,1831
+14,Embu,Population and reproductive health,Loan,653481
+14,Embu,Water and sanitation,Loan,699392
+15,Kitui,Agriculture,Grant,25985391
+15,Kitui,Agriculture,Loan,51736538
+15,Kitui,Budget support and food aid,Not given,58388
+15,Kitui,Economic infrastructure,Grant,32611
+15,Kitui,Economic infrastructure,Loan,1371351
+15,Kitui,Education,Grant,964096
+15,Kitui,Education,Loan,6763214
+15,Kitui,Environment,Grant,1319881
+15,Kitui,Environment,Loan,3934078
+15,Kitui,Government and civil society,Grant,517708
+15,Kitui,Government and civil society,Loan,10999049
+15,Kitui,Health,Grant,6092627
+15,Kitui,Health,Loan,1524790
+15,Kitui,Humanitarian,Grant,10240
+15,Kitui,Humanitarian,Loan,1055497
+15,Kitui,"Industry, trade and business",Grant,1974668
+15,Kitui,"Industry, trade and business",Loan,8736137
+15,Kitui,Multisector,Grant,3626075
+15,Kitui,Multisector,Loan,4071204
+15,Kitui,Other social services,Grant,18140
+15,Kitui,Other social services,Loan,6163475
+15,Kitui,Population and reproductive health,Grant,1831
+15,Kitui,Population and reproductive health,Loan,653481
+15,Kitui,Water and sanitation,Grant,1330506
+15,Kitui,Water and sanitation,Loan,86674512
+16,Machakos,Agriculture,Grant,2248096
+16,Machakos,Agriculture,Loan,100424765
+16,Machakos,Economic infrastructure,Grant,1067515
+16,Machakos,Economic infrastructure,Loan,32700733
+16,Machakos,Education,Grant,1378647
+16,Machakos,Education,Loan,6763214
+16,Machakos,Environment,Grant,42336
+16,Machakos,Government and civil society,Grant,227031
+16,Machakos,Government and civil society,Loan,9996917
+16,Machakos,Health,Grant,336775
+16,Machakos,Health,Loan,1524790
+16,Machakos,Humanitarian,Loan,8430296
+16,Machakos,"Industry, trade and business",Grant,0
+16,Machakos,Multisector,Loan,5988807
+16,Machakos,Not given,Not given,73536
+16,Machakos,Other social services,Grant,174157
+16,Machakos,Other social services,Loan,52137590
+16,Machakos,Population and reproductive health,Grant,177077
+16,Machakos,Population and reproductive health,Loan,653481
+16,Machakos,Water and sanitation,Loan,93976916
+17,Makueni,Agriculture,Grant,2267379
+17,Makueni,Agriculture,Loan,2820748
+17,Makueni,Budget support and food aid,Not given,58388
+17,Makueni,Economic infrastructure,Grant,1211614
+17,Makueni,Economic infrastructure,Loan,1371351
+17,Makueni,Education,Grant,630600
+17,Makueni,Education,Loan,5983805
+17,Makueni,Environment,Grant,3674473
+17,Makueni,Environment,Loan,3934078
+17,Makueni,Government and civil society,Grant,479
+17,Makueni,Government and civil society,Loan,1198003
+17,Makueni,Health,Grant,11166
+17,Makueni,Health,Loan,1524790
+17,Makueni,Humanitarian,Grant,10240
+17,Makueni,"Industry, trade and business",Grant,0
+17,Makueni,"Industry, trade and business",Loan,3409534
+17,Makueni,Other social services,Grant,18140
+17,Makueni,Other social services,Loan,6012690
+17,Makueni,Population and reproductive health,Grant,1831
+17,Makueni,Population and reproductive health,Loan,653481
+17,Makueni,Water and sanitation,Grant,338346
+17,Makueni,Water and sanitation,Loan,87506761
+18,Nyandarua,Agriculture,Grant,2589748
+18,Nyandarua,Agriculture,Loan,27459534
+18,Nyandarua,Economic infrastructure,Grant,56794
+18,Nyandarua,Economic infrastructure,Loan,671959
+18,Nyandarua,Education,Grant,636310
+18,Nyandarua,Education,Loan,652191
+18,Nyandarua,Environment,Grant,42336
+18,Nyandarua,Government and civil society,Grant,0
+18,Nyandarua,Government and civil society,Loan,1198003
+18,Nyandarua,Health,Grant,8080
+18,Nyandarua,Health,Loan,1524790
+18,Nyandarua,Other social services,Grant,8066
+18,Nyandarua,Other social services,Loan,6012690
+18,Nyandarua,Population and reproductive health,Grant,246484
+18,Nyandarua,Population and reproductive health,Loan,653481
+19,Nyeri,Agriculture,Grant,1968258
+19,Nyeri,Agriculture,Loan,16486801
+19,Nyeri,Economic infrastructure,Grant,92784
+19,Nyeri,Economic infrastructure,Loan,24949857
+19,Nyeri,Education,Grant,648100
+19,Nyeri,Education,Loan,1431600
+19,Nyeri,Environment,Grant,42336
+19,Nyeri,Government and civil society,Grant,84742
+19,Nyeri,Government and civil society,Loan,10999049
+19,Nyeri,Government and civil society,Not given,860
+19,Nyeri,Health,Grant,175939
+19,Nyeri,Health,Loan,1524790
+19,Nyeri,Humanitarian,Grant,10240
+19,Nyeri,Humanitarian,Loan,1055497
+19,Nyeri,"Industry, trade and business",Grant,0
+19,Nyeri,Multisector,Grant,129397
+19,Nyeri,Multisector,Loan,4071204
+19,Nyeri,Other social services,Grant,98692
+19,Nyeri,Other social services,Loan,6163475
+19,Nyeri,Population and reproductive health,Grant,246484
+19,Nyeri,Population and reproductive health,Loan,653481
+19,Nyeri,Water and sanitation,Grant,132590
+19,Nyeri,Water and sanitation,Loan,10910
+20,Kirinyaga,Agriculture,Loan,3615198
+20,Kirinyaga,Economic infrastructure,Grant,61031
+20,Kirinyaga,Economic infrastructure,Loan,25421057
+20,Kirinyaga,Education,Grant,630600
+20,Kirinyaga,Education,Loan,652191
+20,Kirinyaga,Environment,Loan,3934078
+20,Kirinyaga,Health,Loan,1524790
+20,Kirinyaga,"Industry, trade and business",Loan,3409534
+20,Kirinyaga,Not given,Grant,155742
+20,Kirinyaga,Other social services,Grant,8066
+20,Kirinyaga,Other social services,Loan,6012690
+20,Kirinyaga,Population and reproductive health,Grant,246484
+20,Kirinyaga,Population and reproductive health,Loan,653481
+20,Kirinyaga,Water and sanitation,Loan,699392
+21,Murang'a,Agriculture,Grant,1936505
+21,Murang'a,Agriculture,Loan,5563727
+21,Murang'a,Economic infrastructure,Grant,61031
+21,Murang'a,Economic infrastructure,Loan,38898638
+21,Murang'a,Education,Grant,630600
+21,Murang'a,Education,Loan,5983805
+21,Murang'a,Environment,Grant,1324796
+21,Murang'a,Environment,Loan,3934078
+21,Murang'a,Government and civil society,Loan,1198003
+21,Murang'a,Health,Loan,1179682
+21,Murang'a,"Industry, trade and business",Loan,3409534
+21,Murang'a,Multisector,Loan,6235007
+21,Murang'a,Other social services,Grant,8066
+21,Murang'a,Other social services,Loan,6012690
+21,Murang'a,Population and reproductive health,Grant,1831
+21,Murang'a,Population and reproductive health,Loan,653481
+21,Murang'a,Water and sanitation,Loan,699392
+22,Kiambu,Administrative costs,Grant,72010
+22,Kiambu,Agriculture,Grant,302127
+22,Kiambu,Agriculture,Loan,87553161
+22,Kiambu,Economic infrastructure,Grant,35989
+22,Kiambu,Economic infrastructure,Loan,73511972
+22,Kiambu,Education,Grant,4711012
+22,Kiambu,Education,Loan,652191
+22,Kiambu,Environment,Loan,3934078
+22,Kiambu,Government and civil society,Grant,362148
+22,Kiambu,Government and civil society,Loan,195871
+22,Kiambu,Government and civil society,Not given,21379
+22,Kiambu,Health,Grant,11422
+22,Kiambu,Health,Loan,1524790
+22,Kiambu,Health,Not given,58136
+22,Kiambu,Humanitarian,Loan,7374799
+22,Kiambu,"Industry, trade and business",Loan,6171901
+22,Kiambu,Multisector,Loan,1917604
+22,Kiambu,Other social services,Grant,325554
+22,Kiambu,Other social services,Loan,51986804
+22,Kiambu,Population and reproductive health,Grant,246484
+22,Kiambu,Population and reproductive health,Loan,653481
+22,Kiambu,Water and sanitation,Loan,13039284
+23,Turkana,Agriculture,Grant,30953
+23,Turkana,Budget support and food aid,Not given,58388
+23,Turkana,Economic infrastructure,Grant,160893
+23,Turkana,Economic infrastructure,Loan,76233817
+23,Turkana,Education,Grant,24494963
+23,Turkana,Education,Loan,5983805
+23,Turkana,Environment,Grant,35775
+23,Turkana,Environment,Loan,3934078
+23,Turkana,Government and civil society,Grant,17075135
+23,Turkana,Government and civil society,Loan,1198003
+23,Turkana,Government and civil society,Not given,69247
+23,Turkana,Health,Grant,84492219
+23,Turkana,Health,Loan,1524790
+23,Turkana,Health,Not given,1755843
+23,Turkana,Humanitarian,Grant,173934766
+23,Turkana,"Industry, trade and business",Grant,29007
+23,Turkana,"Industry, trade and business",Loan,6171901
+23,Turkana,Multisector,Grant,275812
+23,Turkana,Other social services,Grant,12443515
+23,Turkana,Other social services,Loan,10078401
+23,Turkana,Other social services,Not given,2588367
+23,Turkana,Population and reproductive health,Grant,6822426
+23,Turkana,Population and reproductive health,Loan,653481
+23,Turkana,Population and reproductive health,Not given,4795
+23,Turkana,Water and sanitation,Grant,22423018
+23,Turkana,Water and sanitation,Loan,23359903
+24,West Pokot,Agriculture,Loan,10050855
+24,West Pokot,Budget support and food aid,Not given,58388
+24,West Pokot,Economic infrastructure,Grant,25042
+24,West Pokot,Economic infrastructure,Loan,70131693
+24,West Pokot,Education,Grant,681377
+24,West Pokot,Education,Loan,5983805
+24,West Pokot,Environment,Grant,4822
+24,West Pokot,Government and civil society,Grant,2963406
+24,West Pokot,Health,Grant,7579751
+24,West Pokot,Health,Loan,1524790
+24,West Pokot,Humanitarian,Grant,70162
+24,West Pokot,"Industry, trade and business",Grant,0
+24,West Pokot,"Industry, trade and business",Loan,2762367
+24,West Pokot,Other social services,Grant,2134180
+24,West Pokot,Other social services,Loan,6012690
+24,West Pokot,Population and reproductive health,Grant,1956570
+24,West Pokot,Population and reproductive health,Loan,653481
+24,West Pokot,Water and sanitation,Grant,2411923
+24,West Pokot,Water and sanitation,Loan,22660511
+25,Samburu,Agriculture,Loan,35070553
+25,Samburu,Budget support and food aid,Not given,58388
+25,Samburu,Economic infrastructure,Grant,2491144
+25,Samburu,Economic infrastructure,Loan,4762473
+25,Samburu,Education,Grant,681377
+25,Samburu,Education,Loan,5983805
+25,Samburu,Environment,Grant,4822
+25,Samburu,Environment,Loan,3934078
+25,Samburu,Environment,Not given,26383
+25,Samburu,Government and civil society,Grant,4512804
+25,Samburu,Government and civil society,Loan,1198003
+25,Samburu,Health,Grant,10553263
+25,Samburu,Health,Loan,1524790
+25,Samburu,Humanitarian,Grant,70162
+25,Samburu,"Industry, trade and business",Loan,4657234
+25,Samburu,Other social services,Grant,5575646
+25,Samburu,Other social services,Loan,6012690
+25,Samburu,Population and reproductive health,Grant,1956570
+25,Samburu,Population and reproductive health,Loan,653481
+25,Samburu,Water and sanitation,Grant,4194820
+25,Samburu,Water and sanitation,Loan,840688
+26,Trans Nzoia,Economic infrastructure,Grant,25042
+26,Trans Nzoia,Economic infrastructure,Loan,69347019
+26,Trans Nzoia,Education,Grant,630600
+26,Trans Nzoia,Education,Loan,652191
+26,Trans Nzoia,Environment,Loan,3934078
+26,Trans Nzoia,Government and civil society,Grant,5060
+26,Trans Nzoia,Health,Grant,257766
+26,Trans Nzoia,Health,Loan,1524790
+26,Trans Nzoia,"Industry, trade and business",Loan,6171901
+26,Trans Nzoia,Other social services,Grant,8066
+26,Trans Nzoia,Other social services,Loan,6012690
+26,Trans Nzoia,Population and reproductive health,Grant,1831
+26,Trans Nzoia,Population and reproductive health,Loan,653481
+26,Trans Nzoia,Water and sanitation,Loan,699392
+27,Uasin Gishu,Agriculture,Grant,212538
+27,Uasin Gishu,Agriculture,Loan,11261325
+27,Uasin Gishu,Economic infrastructure,Grant,85241
+27,Uasin Gishu,Economic infrastructure,Loan,79862847
+27,Uasin Gishu,Education,Grant,661999
+27,Uasin Gishu,Education,Loan,652191
+27,Uasin Gishu,Environment,Grant,1498070
+27,Uasin Gishu,Government and civil society,Grant,5060
+27,Uasin Gishu,Government and civil society,Loan,9801046
+27,Uasin Gishu,Health,Grant,18572
+27,Uasin Gishu,Health,Loan,1513737
+27,Uasin Gishu,Humanitarian,Grant,32023033
+27,Uasin Gishu,Humanitarian,Loan,1055497
+27,Uasin Gishu,"Industry, trade and business",Grant,18448
+27,Uasin Gishu,"Industry, trade and business",Loan,2924117
+27,Uasin Gishu,Multisector,Grant,76898
+27,Uasin Gishu,Multisector,Loan,10306211
+27,Uasin Gishu,Other social services,Grant,8066
+27,Uasin Gishu,Other social services,Loan,6163475
+27,Uasin Gishu,Population and reproductive health,Grant,1831
+27,Uasin Gishu,Population and reproductive health,Loan,653481
+28,Elgeyo-Marakwet,Administrative costs,Grant,72010
+28,Elgeyo-Marakwet,Agriculture,Grant,162690
+28,Elgeyo-Marakwet,Agriculture,Loan,10050855
+28,Elgeyo-Marakwet,Economic infrastructure,Grant,56794
+28,Elgeyo-Marakwet,Economic infrastructure,Loan,671959
+28,Elgeyo-Marakwet,Education,Grant,630600
+28,Elgeyo-Marakwet,Education,Loan,5983805
+28,Elgeyo-Marakwet,Environment,Grant,1147619
+28,Elgeyo-Marakwet,Government and civil society,Loan,1198003
+28,Elgeyo-Marakwet,Health,Grant,2046623
+28,Elgeyo-Marakwet,Health,Loan,1524790
+28,Elgeyo-Marakwet,Other social services,Grant,15101
+28,Elgeyo-Marakwet,Other social services,Loan,6012690
+28,Elgeyo-Marakwet,Population and reproductive health,Grant,2005648
+28,Elgeyo-Marakwet,Population and reproductive health,Loan,653481
+28,Elgeyo-Marakwet,Unallocated,Grant,114541
+28,Elgeyo-Marakwet,Water and sanitation,Loan,843158
+29,Nandi,Agriculture,Grant,1048192
+29,Nandi,Agriculture,Loan,3160365
+29,Nandi,Economic infrastructure,Grant,92784
+29,Nandi,Economic infrastructure,Loan,1143160
+29,Nandi,Education,Grant,630600
+29,Nandi,Education,Loan,5983805
+29,Nandi,Environment,Grant,173274
+29,Nandi,Environment,Loan,3934078
+29,Nandi,Health,Loan,1524790
+29,Nandi,"Industry, trade and business",Loan,4206551
+29,Nandi,Multisector,Grant,198195
+29,Nandi,Other social services,Grant,8066
+29,Nandi,Other social services,Loan,6012690
+29,Nandi,Population and reproductive health,Grant,1831
+29,Nandi,Population and reproductive health,Loan,653481
+29,Nandi,Water and sanitation,Loan,1542550
+30,Baringo,Administrative costs,Grant,72010
+30,Baringo,Agriculture,Grant,776673
+30,Baringo,Agriculture,Loan,12793833
+30,Baringo,Economic infrastructure,Grant,56794
+30,Baringo,Economic infrastructure,Loan,1493475
+30,Baringo,Education,Grant,731346
+30,Baringo,Education,Loan,5983805
+30,Baringo,Environment,Grant,2477638
+30,Baringo,Environment,Not given,992537
+30,Baringo,Government and civil society,Grant,1199743
+30,Baringo,Government and civil society,Loan,1198003
+30,Baringo,Health,Grant,7044139
+30,Baringo,Health,Loan,1524790
+30,Baringo,Humanitarian,Grant,18882
+30,Baringo,Other social services,Grant,270229
+30,Baringo,Other social services,Loan,6012690
+30,Baringo,Population and reproductive health,Grant,1875987
+30,Baringo,Population and reproductive health,Loan,653481
+30,Baringo,Water and sanitation,Grant,2411923
+31,Laikipia,Agriculture,Grant,795030
+31,Laikipia,Agriculture,Loan,10050855
+31,Laikipia,Budget support and food aid,Not given,58388
+31,Laikipia,Economic infrastructure,Grant,2657354
+31,Laikipia,Economic infrastructure,Loan,1493475
+31,Laikipia,Education,Grant,334801
+31,Laikipia,Education,Loan,5983805
+31,Laikipia,Environment,Grant,799853
+31,Laikipia,Government and civil society,Grant,682514
+31,Laikipia,Government and civil society,Loan,1198003
+31,Laikipia,Health,Grant,176051
+31,Laikipia,Health,Loan,1524790
+31,Laikipia,Humanitarian,Grant,10240
+31,Laikipia,Multisector,Grant,204679
+31,Laikipia,Other social services,Grant,18140
+31,Laikipia,Other social services,Loan,6012690
+31,Laikipia,Population and reproductive health,Grant,82414
+31,Laikipia,Population and reproductive health,Loan,653481
+31,Laikipia,Water and sanitation,Grant,1558468
+32,Nakuru,Agriculture,Grant,1894706
+32,Nakuru,Agriculture,Loan,49854918
+32,Nakuru,Budget support and food aid,Not given,58388
+32,Nakuru,Economic infrastructure,Grant,121231
+32,Nakuru,Economic infrastructure,Loan,16400684
+32,Nakuru,Education,Grant,1860093
+32,Nakuru,Education,Loan,652191
+32,Nakuru,Environment,Grant,157276
+32,Nakuru,Environment,Loan,3934078
+32,Nakuru,Environment,Not given,966154
+32,Nakuru,Government and civil society,Grant,1035633
+32,Nakuru,Government and civil society,Loan,10999049
+32,Nakuru,Government and civil society,Not given,860
+32,Nakuru,Health,Loan,1513737
+32,Nakuru,Humanitarian,Grant,32023033
+32,Nakuru,Humanitarian,Loan,1055497
+32,Nakuru,"Industry, trade and business",Grant,630111
+32,Nakuru,"Industry, trade and business",Loan,20244047
+32,Nakuru,Multisector,Grant,2574174
+32,Nakuru,Multisector,Loan,10306211
+32,Nakuru,Not given,Grant,155742
+32,Nakuru,Other social services,Grant,492676
+32,Nakuru,Other social services,Loan,6163475
+32,Nakuru,Population and reproductive health,Grant,296468
+32,Nakuru,Population and reproductive health,Loan,653481
+32,Nakuru,Water and sanitation,Grant,1827135
+32,Nakuru,Water and sanitation,Loan,699392
+33,Narok,Agriculture,Grant,3612104
+33,Narok,Economic infrastructure,Grant,61031
+33,Narok,Economic infrastructure,Loan,5355798
+33,Narok,Education,Grant,630600
+33,Narok,Education,Loan,5983805
+33,Narok,Environment,Grant,1231193
+33,Narok,Environment,Loan,3934078
+33,Narok,Government and civil society,Grant,229737
+33,Narok,Health,Grant,176051
+33,Narok,Health,Loan,1524790
+33,Narok,Humanitarian,Grant,10240
+33,Narok,"Industry, trade and business",Grant,0
+33,Narok,"Industry, trade and business",Loan,3409534
+33,Narok,Other social services,Grant,3756286
+33,Narok,Other social services,Loan,6012690
+33,Narok,Population and reproductive health,Grant,2219424
+33,Narok,Population and reproductive health,Loan,653481
+33,Narok,Water and sanitation,Grant,564533
+33,Narok,Water and sanitation,Loan,840688
+34,Kajiado,Administrative costs,Grant,72010
+34,Kajiado,Agriculture,Grant,3132936
+34,Kajiado,Agriculture,Loan,12871603
+34,Kajiado,Budget support and food aid,Not given,58388
+34,Kajiado,Economic infrastructure,Grant,566569
+34,Kajiado,Economic infrastructure,Loan,31021867
+34,Kajiado,Education,Grant,635499
+34,Kajiado,Education,Loan,5983805
+34,Kajiado,Education,Not given,845734
+34,Kajiado,Environment,Grant,42336
+34,Kajiado,Government and civil society,Grant,1220268
+34,Kajiado,Government and civil society,Loan,1393874
+34,Kajiado,Health,Grant,487954
+34,Kajiado,Health,Loan,1524790
+34,Kajiado,Health,Not given,309013
+34,Kajiado,Humanitarian,Grant,10240
+34,Kajiado,"Industry, trade and business",Grant,0
+34,Kajiado,Multisector,Loan,1917604
+34,Kajiado,Other social services,Grant,31266
+34,Kajiado,Other social services,Loan,51986804
+34,Kajiado,Population and reproductive health,Grant,2769364
+34,Kajiado,Population and reproductive health,Loan,653481
+34,Kajiado,Water and sanitation,Grant,564533
+34,Kajiado,Water and sanitation,Loan,13183050
+35,Kericho,Administrative costs,Grant,72010
+35,Kericho,Agriculture,Grant,31752
+35,Kericho,Agriculture,Loan,12793833
+35,Kericho,Economic infrastructure,Grant,92784
+35,Kericho,Economic infrastructure,Loan,2350825
+35,Kericho,Education,Grant,630600
+35,Kericho,Education,Loan,652191
+35,Kericho,Environment,Grant,42336
+35,Kericho,Health,Grant,794842
+35,Kericho,Health,Loan,1524790
+35,Kericho,Other social services,Grant,15101
+35,Kericho,Other social services,Loan,6012690
+35,Kericho,Population and reproductive health,Grant,1831
+35,Kericho,Population and reproductive health,Loan,653481
+36,Bomet,Administrative costs,Grant,72010
+36,Bomet,Agriculture,Grant,1968258
+36,Bomet,Agriculture,Loan,15614582
+36,Bomet,Economic infrastructure,Grant,92784
+36,Bomet,Economic infrastructure,Loan,671959
+36,Bomet,Education,Grant,630600
+36,Bomet,Education,Loan,5983805
+36,Bomet,Environment,Grant,42336
+36,Bomet,Government and civil society,Loan,1198003
+36,Bomet,Health,Loan,1524790
+36,Bomet,"Industry, trade and business",Grant,0
+36,Bomet,Other social services,Grant,15101
+36,Bomet,Other social services,Loan,6012690
+36,Bomet,Population and reproductive health,Grant,1831
+36,Bomet,Population and reproductive health,Loan,653481
+37,Kakamega,Administrative costs,Grant,72010
+37,Kakamega,Agriculture,Grant,279177
+37,Kakamega,Agriculture,Loan,10050855
+37,Kakamega,Economic infrastructure,Grant,219977
+37,Kakamega,Economic infrastructure,Loan,2451902
+37,Kakamega,Education,Grant,669587
+37,Kakamega,Education,Loan,5983805
+37,Kakamega,Environment,Grant,901245
+37,Kakamega,Government and civil society,Grant,351361
+37,Kakamega,Government and civil society,Loan,1198003
+37,Kakamega,Health,Grant,762326
+37,Kakamega,Health,Loan,1513737
+37,Kakamega,Humanitarian,Grant,10240
+37,Kakamega,"Industry, trade and business",Grant,953189
+37,Kakamega,Other social services,Grant,1809672
+37,Kakamega,Other social services,Loan,5561645
+37,Kakamega,Population and reproductive health,Grant,723494
+37,Kakamega,Population and reproductive health,Loan,653481
+37,Kakamega,Population and reproductive health,Not given,4795
+37,Kakamega,Water and sanitation,Loan,578259
+38,Vihiga,Agriculture,Grant,31752
+38,Vihiga,Economic infrastructure,Grant,56794
+38,Vihiga,Economic infrastructure,Loan,3278408
+38,Vihiga,Education,Grant,630600
+38,Vihiga,Education,Loan,652191
+38,Vihiga,Environment,Grant,42336
+38,Vihiga,Environment,Loan,3934078
+38,Vihiga,Government and civil society,Grant,479
+38,Vihiga,Government and civil society,Loan,1198003
+38,Vihiga,Health,Grant,49146
+38,Vihiga,Health,Loan,1524790
+38,Vihiga,Humanitarian,Grant,10240
+38,Vihiga,"Industry, trade and business",Grant,0
+38,Vihiga,"Industry, trade and business",Loan,3409534
+38,Vihiga,Other social services,Grant,18140
+38,Vihiga,Other social services,Loan,5561645
+38,Vihiga,Population and reproductive health,Grant,1831
+38,Vihiga,Population and reproductive health,Loan,653481
+38,Vihiga,Water and sanitation,Loan,1277650
+39,Bungoma,Administrative costs,Grant,72010
+39,Bungoma,Agriculture,Grant,65267
+39,Bungoma,Agriculture,Loan,80412017
+39,Bungoma,Economic infrastructure,Grant,87033
+39,Bungoma,Economic infrastructure,Loan,3278408
+39,Bungoma,Education,Grant,714891
+39,Bungoma,Education,Loan,5983805
+39,Bungoma,Environment,Grant,42336
+39,Bungoma,Environment,Loan,3934078
+39,Bungoma,Government and civil society,Grant,83312
+39,Bungoma,Government and civil society,Loan,1198003
+39,Bungoma,Health,Grant,1065781
+39,Bungoma,Health,Loan,1179682
+39,Bungoma,Humanitarian,Grant,10240
+39,Bungoma,Humanitarian,Loan,22680313
+39,Bungoma,"Industry, trade and business",Loan,3409534
+39,Bungoma,Not given,Grant,155742
+39,Bungoma,Other social services,Grant,444386
+39,Bungoma,Other social services,Loan,5561645
+39,Bungoma,Population and reproductive health,Grant,862325
+39,Bungoma,Population and reproductive health,Loan,653481
+39,Bungoma,Population and reproductive health,Not given,4795
+39,Bungoma,Water and sanitation,Loan,1277650
+40,Busia,Administrative costs,Grant,72010
+40,Busia,Agriculture,Loan,10050855
+40,Busia,Economic infrastructure,Grant,25042
+40,Busia,Economic infrastructure,Loan,2579016
+40,Busia,Education,Grant,681377
+40,Busia,Education,Loan,5983805
+40,Busia,Government and civil society,Grant,229737
+40,Busia,Government and civil society,Loan,1198003
+40,Busia,Health,Grant,1241832
+40,Busia,Health,Loan,1524790
+40,Busia,Humanitarian,Grant,10240
+40,Busia,Other social services,Grant,450477
+40,Busia,Other social services,Loan,5561645
+40,Busia,Population and reproductive health,Grant,82414
+40,Busia,Population and reproductive health,Loan,653481
+40,Busia,Water and sanitation,Grant,427627
+40,Busia,Water and sanitation,Loan,578259
+41,Siaya,Agriculture,Grant,39321
+41,Siaya,Agriculture,Loan,10050855
+41,Siaya,Economic infrastructure,Grant,92784
+41,Siaya,Economic infrastructure,Loan,13921349
+41,Siaya,Education,Grant,630600
+41,Siaya,Education,Loan,652191
+41,Siaya,Environment,Grant,42336
+41,Siaya,Government and civil society,Grant,479
+41,Siaya,Government and civil society,Loan,1198003
+41,Siaya,Health,Grant,923693
+41,Siaya,Health,Loan,1524790
+41,Siaya,Humanitarian,Grant,10240
+41,Siaya,Multisector,Loan,6235007
+41,Siaya,Other social services,Grant,18140
+41,Siaya,Other social services,Loan,5561645
+41,Siaya,Population and reproductive health,Grant,82414
+41,Siaya,Population and reproductive health,Loan,653481
+41,Siaya,Water and sanitation,Grant,564533
+41,Siaya,Water and sanitation,Loan,-253990
+42,Kisumu,Agriculture,Grant,31752
+42,Kisumu,Agriculture,Loan,10923075
+42,Kisumu,Budget support and food aid,Not given,58388
+42,Kisumu,Economic infrastructure,Grant,287718
+42,Kisumu,Economic infrastructure,Loan,15828406
+42,Kisumu,Education,Grant,1363079
+42,Kisumu,Education,Loan,652191
+42,Kisumu,Environment,Grant,42336
+42,Kisumu,Government and civil society,Grant,775605
+42,Kisumu,Government and civil society,Loan,10999049
+42,Kisumu,Health,Grant,2909316
+42,Kisumu,Health,Loan,1524790
+42,Kisumu,Humanitarian,Grant,32116691
+42,Kisumu,Humanitarian,Loan,1055497
+42,Kisumu,Multisector,Grant,166835
+42,Kisumu,Multisector,Loan,10306211
+42,Kisumu,Other social services,Grant,799899
+42,Kisumu,Other social services,Loan,6163475
+42,Kisumu,Population and reproductive health,Grant,646280
+42,Kisumu,Population and reproductive health,Loan,653481
+42,Kisumu,Unallocated,Grant,7700
+42,Kisumu,Water and sanitation,Grant,2495340
+43,Homa Bay,Administrative costs,Grant,72010
+43,Homa Bay,Agriculture,Grant,108412
+43,Homa Bay,Economic infrastructure,Grant,8578837
+43,Homa Bay,Economic infrastructure,Loan,166389367
+43,Homa Bay,Education,Grant,1039142
+43,Homa Bay,Education,Loan,5983805
+43,Homa Bay,Environment,Grant,686734
+43,Homa Bay,Environment,Loan,3934078
+43,Homa Bay,Government and civil society,Grant,479
+43,Homa Bay,Government and civil society,Loan,1198003
+43,Homa Bay,Health,Grant,1001733
+43,Homa Bay,Health,Loan,1168629
+43,Homa Bay,Humanitarian,Grant,10240
+43,Homa Bay,"Industry, trade and business",Grant,644398
+43,Homa Bay,"Industry, trade and business",Loan,3409534
+43,Homa Bay,Multisector,Grant,115502
+43,Homa Bay,Other social services,Grant,2190243
+43,Homa Bay,Other social services,Loan,6012690
+43,Homa Bay,Population and reproductive health,Grant,2597650
+43,Homa Bay,Population and reproductive health,Loan,653481
+43,Homa Bay,Population and reproductive health,Not given,4795
+43,Homa Bay,Water and sanitation,Grant,2776610
+43,Homa Bay,Water and sanitation,Loan,699392
+44,Migori,Agriculture,Grant,98383
+44,Migori,Economic infrastructure,Grant,92784
+44,Migori,Economic infrastructure,Loan,1143160
+44,Migori,Education,Grant,630600
+44,Migori,Education,Loan,5983805
+44,Migori,Environment,Grant,42336
+44,Migori,Environment,Loan,3934078
+44,Migori,Government and civil society,Grant,849206
+44,Migori,Government and civil society,Not given,492724
+44,Migori,Health,Grant,3509124
+44,Migori,Health,Loan,1524790
+44,Migori,Humanitarian,Grant,10240
+44,Migori,"Industry, trade and business",Grant,308791
+44,Migori,"Industry, trade and business",Loan,3409534
+44,Migori,Other social services,Grant,3459606
+44,Migori,Other social services,Loan,6012690
+44,Migori,Population and reproductive health,Grant,2303014
+44,Migori,Population and reproductive health,Loan,653481
+44,Migori,Water and sanitation,Grant,564533
+44,Migori,Water and sanitation,Loan,699392
+45,Kisii,Agriculture,Grant,31752
+45,Kisii,Agriculture,Loan,3615198
+45,Kisii,Economic infrastructure,Grant,56794
+45,Kisii,Economic infrastructure,Loan,1371351
+45,Kisii,Education,Grant,630600
+45,Kisii,Education,Loan,5983805
+45,Kisii,Environment,Grant,42336
+45,Kisii,Environment,Loan,3934078
+45,Kisii,Government and civil society,Grant,826849
+45,Kisii,Government and civil society,Loan,1198003
+45,Kisii,Health,Loan,1524790
+45,Kisii,Humanitarian,Grant,10240
+45,Kisii,"Industry, trade and business",Loan,3409534
+45,Kisii,Other social services,Grant,18140
+45,Kisii,Other social services,Loan,6012690
+45,Kisii,Population and reproductive health,Grant,1831
+45,Kisii,Population and reproductive health,Loan,653481
+45,Kisii,Water and sanitation,Loan,699392
+46,Nyamira,Agriculture,Loan,2742978
+46,Nyamira,Economic infrastructure,Grant,25042
+46,Nyamira,Economic infrastructure,Loan,1143160
+46,Nyamira,Education,Grant,630600
+46,Nyamira,Education,Loan,652191
+46,Nyamira,Environment,Loan,3934078
+46,Nyamira,Government and civil society,Grant,479
+46,Nyamira,Health,Loan,1524790
+46,Nyamira,Humanitarian,Grant,10240
+46,Nyamira,"Industry, trade and business",Loan,3409534
+46,Nyamira,Other social services,Grant,18140
+46,Nyamira,Other social services,Loan,6012690
+46,Nyamira,Population and reproductive health,Grant,1831
+46,Nyamira,Population and reproductive health,Loan,653481
+46,Nyamira,Water and sanitation,Loan,699392
+47,Nairobi,Administrative costs,Grant,43854452
+47,Nairobi,Administrative costs,Not given,73564
+47,Nairobi,Agriculture,Grant,86489008
+47,Nairobi,Agriculture,Loan,1120831554
+47,Nairobi,Budget support and food aid,Grant,43264722
+47,Nairobi,Budget support and food aid,Loan,689110745
+47,Nairobi,Budget support and food aid,Not given,58388
+47,Nairobi,Economic infrastructure,Grant,41463428
+47,Nairobi,Economic infrastructure,Loan,1671128173
+47,Nairobi,Economic infrastructure,Not given,768154
+47,Nairobi,Education,Grant,92760807
+47,Nairobi,Education,Loan,169472233
+47,Nairobi,Education,Not given,916188
+47,Nairobi,Environment,Grant,27231149
+47,Nairobi,Environment,Loan,135427608
+47,Nairobi,Environment,Not given,10858116
+47,Nairobi,Government and civil society,Grant,73628501
+47,Nairobi,Government and civil society,Loan,2673281915
+47,Nairobi,Government and civil society,Not given,5044409
+47,Nairobi,Health,Grant,120880381
+47,Nairobi,Health,Loan,160460408
+47,Nairobi,Health,Not given,483712
+47,Nairobi,Humanitarian,Grant,928101290
+47,Nairobi,Humanitarian,Loan,554103477
+47,Nairobi,Humanitarian,Not given,5816710
+47,Nairobi,"Industry, trade and business",Grant,28996167
+47,Nairobi,"Industry, trade and business",Loan,134360587
+47,Nairobi,"Industry, trade and business",Not given,5919359
+47,Nairobi,Multisector,Grant,77611604
+47,Nairobi,Multisector,Loan,209702163
+47,Nairobi,Multisector,Not given,5092459
+47,Nairobi,Not given,Grant,135912
+47,Nairobi,Not given,Other,38669
+47,Nairobi,Other social services,Grant,53492752
+47,Nairobi,Other social services,Loan,573655638
+47,Nairobi,Population and reproductive health,Grant,57629899
+47,Nairobi,Population and reproductive health,Loan,653481
+47,Nairobi,Population and reproductive health,Not given,4795
+47,Nairobi,Refugees in donor countries,Grant,505
+47,Nairobi,Unallocated,Grant,10238983
+47,Nairobi,Unallocated,Not given,0
+47,Nairobi,Water and sanitation,Grant,16720163
+47,Nairobi,Water and sanitation,Loan,317257327
