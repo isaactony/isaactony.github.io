@@ -1,0 +1,48 @@
+county_code,county_name,area_km2,normal_annual_mm,dryness_rank,is_dry_county,is_maize_belt
+1,Mombasa,234,1321,27,f,f
+2,Kwale,8283,1019,19,f,f
+3,Kilifi,12599,907,17,f,f
+4,Tana River,39192,548,6,t,f
+5,Lamu,6060,1324,28,f,f
+6,Taita Taveta,17156,705,11,f,f
+7,Garissa,43638,574,7,t,f
+8,Wajir,56777,416,3,t,f
+9,Mandera,26044,388,2,t,f
+10,Marsabit,76129,426,4,t,f
+11,Isiolo,25399,438,5,t,f
+12,Meru,6993,1456,33,f,f
+13,Tharaka-Nithi,2581,1246,25,f,f
+14,Embu,2824,1050,21,f,f
+15,Kitui,30457,687,10,t,f
+16,Machakos,6044,804,14,f,f
+17,Makueni,8175,761,13,f,f
+18,Nyandarua,3267,1116,23,f,f
+19,Nyeri,3335,1258,26,f,f
+20,Kirinyaga,1475,1457,34,f,f
+21,Murang'a,2525,1535,37,f,f
+22,Kiambu,2543,1205,24,f,f
+23,Turkana,60383,357,1,t,f
+24,West Pokot,9260,901,16,f,f
+25,Samburu,21016,638,8,t,f
+26,Trans Nzoia,2472,1363,31,f,t
+27,Uasin Gishu,3397,1327,29,f,t
+28,Elgeyo-Marakwet,3008,1358,30,f,f
+29,Nandi,2836,1817,43,f,t
+30,Baringo,10889,1003,18,f,f
+31,Laikipia,9537,740,12,f,f
+32,Nakuru,7487,1067,22,f,t
+33,Narok,17912,1035,20,f,f
+34,Kajiado,21905,642,9,t,f
+35,Kericho,2513,1730,40,f,f
+36,Bomet,2438,1673,39,f,f
+37,Kakamega,3008,2036,46,f,f
+38,Vihiga,560,2196,47,f,f
+39,Bungoma,3012,1847,44,f,t
+40,Busia,1770,1785,42,f,f
+41,Siaya,3514,1463,35,f,f
+42,Kisumu,2665,1587,38,f,f
+43,Homa Bay,4700,1502,36,f,f
+44,Migori,3155,1436,32,f,f
+45,Kisii,1314,1773,41,f,f
+46,Nyamira,897,1940,45,f,f
+47,Nairobi,708,892,15,f,f

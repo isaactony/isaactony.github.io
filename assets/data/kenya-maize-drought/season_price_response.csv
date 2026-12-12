@@ -1,0 +1,40 @@
+year,season,season_label,kenya_share_of_normal,maize_belt_share_of_normal,dry_counties_share_of_normal,rain_outcome,real_price_before,real_price_after,real_price_change
+2006,Long rains,2006 long rains,1.087,1.097,1.061,Normal or wet season,63.70,64.50,0.013
+2006,Short rains,2006 short rains,1.943,1.601,2.016,Normal or wet season,67.00,51.30,-0.235
+2007,Long rains,2007 long rains,0.883,0.797,0.867,Normal or wet season,53.50,52.40,-0.022
+2007,Short rains,2007 short rains,0.682,0.552,0.711,Poor season,52.50,53.70,0.025
+2008,Long rains,2008 long rains,0.897,0.750,0.928,Normal or wet season,47.20,69.80,0.480
+2008,Short rains,2008 short rains,0.757,0.982,0.713,Poor season,67.50,77.80,0.152
+2009,Long rains,2009 long rains,0.606,0.872,0.518,Poor season,71.30,78.00,0.094
+2009,Short rains,2009 short rains,1.067,1.254,1.021,Normal or wet season,81.30,60.70,-0.253
+2010,Long rains,2010 long rains,1.302,1.366,1.336,Normal or wet season,68.90,43.00,-0.377
+2010,Short rains,2010 short rains,0.538,0.818,0.434,Poor season,39.60,64.60,0.633
+2011,Long rains,2011 long rains,0.570,0.816,0.426,Poor season,43.60,92.20,1.115
+2011,Short rains,2011 short rains,1.572,1.423,1.742,Normal or wet season,98.30,74.90,-0.238
+2012,Long rains,2012 long rains,1.029,1.303,0.926,Normal or wet season,77.50,75.70,-0.023
+2012,Short rains,2012 short rains,1.047,1.266,0.957,Normal or wet season,76.00,63.00,-0.170
+2013,Long rains,2013 long rains,1.385,1.249,1.517,Normal or wet season,62.80,64.10,0.019
+2013,Short rains,2013 short rains,0.775,1.011,0.717,Poor season,62.00,64.70,0.043
+2014,Long rains,2014 long rains,0.819,0.708,0.872,Normal or wet season,63.50,61.30,-0.034
+2014,Short rains,2014 short rains,0.880,1.047,0.819,Normal or wet season,62.70,53.50,-0.148
+2015,Long rains,2015 long rains,1.066,1.022,1.073,Normal or wet season,48.80,56.80,0.163
+2015,Short rains,2015 short rains,1.282,1.316,1.246,Normal or wet season,58.70,50.20,-0.144
+2016,Long rains,2016 long rains,0.985,1.122,0.982,Normal or wet season,50.00,53.30,0.065
+2016,Short rains,2016 short rains,0.560,0.594,0.539,Poor season,52.80,71.00,0.343
+2017,Long rains,2017 long rains,0.712,0.720,0.640,Poor season,56.60,65.70,0.160
+2017,Short rains,2017 short rains,0.870,0.937,0.848,Normal or wet season,66.20,48.20,-0.272
+2018,Long rains,2018 long rains,2.119,1.871,2.364,Normal or wet season,51.80,36.70,-0.291
+2018,Short rains,2018 short rains,0.832,0.786,0.814,Normal or wet season,36.70,42.40,0.156
+2019,Long rains,2019 long rains,0.728,0.653,0.691,Poor season,36.30,53.70,0.480
+2019,Short rains,2019 short rains,2.218,1.935,2.277,Normal or wet season,54.90,48.70,-0.113
+2020,Long rains,2020 long rains,1.570,1.503,1.615,Normal or wet season,48.90,41.90,-0.144
+2020,Short rains,2020 short rains,0.951,0.989,0.892,Normal or wet season,42.40,38.10,-0.101
+2021,Long rains,2021 long rains,0.882,1.004,0.817,Normal or wet season,36.50,38.60,0.056
+2021,Short rains,2021 short rains,0.869,0.843,0.834,Normal or wet season,39.60,49.90,0.259
+2022,Long rains,2022 long rains,0.689,0.759,0.639,Poor season,40.90,77.20,0.886
+2022,Short rains,2022 short rains,0.765,1.584,0.556,Poor season,78.70,74.50,-0.053
+2023,Long rains,2023 long rains,1.381,1.123,1.586,Normal or wet season,68.10,74.10,0.088
+2023,Short rains,2023 short rains,1.965,1.166,2.175,Normal or wet season,75.60,47.30,-0.374
+2024,Long rains,2024 long rains,1.472,1.229,1.555,Normal or wet season,50.10,43.60,-0.131
+2024,Short rains,2024 short rains,0.993,1.172,0.912,Normal or wet season,42.80,51.60,0.206
+2025,Long rains,2025 long rains,1.327,1.267,1.402,Normal or wet season,46.10,51.90,0.124
