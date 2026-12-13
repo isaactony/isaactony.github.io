@@ -1,6 +1,8 @@
 ---
 title: Kenya's remittances stopped growing in 2026
 summary: I rebuilt the Central Bank of Kenya's remittances-by-country data in a database and found the first year-on-year fall since the series began, almost all of it from the United States and Saudi Arabia.
+topic: Finance
+short: The Central Bank's remittances by country rebuilt in a database.
 date: 2026-10-30
 tools: Python, Postgres, dbt, Metabase
 image: /assets/img/kenya-remittances/remittances-by-month-usd.png

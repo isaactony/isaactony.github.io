@@ -2,7 +2,13 @@
 layout: default
 ---
 <article class="project">
+  <p class="kicker">{{ page.topic }}</p>
   <h1>{{ page.title }}</h1>
-  <p class="byline">{{ page.date | date: "%-d %B %Y" }}{% if page.repo %} · <a href="{{ page.repo }}">Code on GitHub</a>{% endif %}</p>
+  <p class="byline">{{ page.date | date: "%-d %B %Y" }} · {{ page.tools }}</p>
+  <p class="actions">{% if page.repo %}<a href="{{ page.repo }}">Code on GitHub</a>{% endif %}<a href="#download-the-data">Download the data</a></p>
   {{ content }}
 </article>
+<nav class="pager" aria-label="More projects">
+  {% if page.previous %}<a class="older" href="{{ page.previous.url }}"><span>Older</span>{{ page.previous.title }}</a>{% endif %}
+  {% if page.next %}<a class="newer" href="{{ page.next.url }}"><span>Newer</span>{{ page.next.title }}</a>{% endif %}
+</nav>

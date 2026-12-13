@@ -1,6 +1,8 @@
 ---
 title: Building regional dashboards for a fictional Kenyan bank
 summary: I simulated three years of core-banking data for a made-up bank with 43 branches, built its loan book in dbt and gave each regional manager dashboards that can only see their own region, with the rule enforced in Postgres.
+topic: Finance
+short: A simulated bank's loan book in dbt, with dashboards locked to each manager's region.
 date: 2026-10-29
 tools: Python, Postgres, dbt, Metabase
 image: /assets/img/mavuno-bank/new-branch-vintage.png

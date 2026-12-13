@@ -1,6 +1,8 @@
 ---
 title: Kenya's forest accounts and what the satellites saw
 summary: KNBS published natural capital accounts for Kenya's forests in October, reporting a net gain of 124,003 hectares between 2019 and 2024. I rebuilt the tables in a warehouse, checked them against each other and set them beside the satellite record. The arithmetic holds up. The deforestation figures do not match what satellites detect, county by county or in total.
+topic: Food and environment
+short: KNBS forest accounts rebuilt, checked against each other and set beside the satellite record.
 date: 2026-12-12
 tools: Python, Postgres, PostGIS, rasterio, dbt, Metabase
 image: /assets/img/kenya-forest-loss/agreement_scatter.png

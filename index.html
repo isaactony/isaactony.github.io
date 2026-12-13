@@ -1,21 +1,55 @@
 ---
 layout: default
+wide: true
 ---
 <section class="intro">
+  <p class="kicker">{{ site.role }}</p>
   <h1>{{ site.title }}</h1>
   <p>These are write-ups of data projects I've built, mostly with public Kenyan data. Each one starts from the original source files, goes through a tested database and ends in a set of dashboards, and every article links to the data behind it.</p>
+  <p class="actions"><a href="#projects">See the projects</a><a href="{{ site.github }}">GitHub</a>{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}</p>
 </section>
 
 <section id="projects">
   <h2>Projects</h2>
-  <ul class="project-list">
+  <div class="filters" role="group" aria-label="Show projects by topic">
+    <button type="button" data-topic="all" aria-pressed="true">All</button>
+    {% for t in site.topics %}<button type="button" data-topic="{{ t }}" aria-pressed="false">{{ t }}</button>
+    {% endfor %}
+  </div>
+  <ul class="cards">
     {% assign projects = site.projects | sort: "date" | reverse %}
     {% for p in projects %}
-    <li>
-      <a href="{{ p.url }}">{{ p.title }}</a>
-      <p>{{ p.summary }}</p>
-      <span class="meta">{{ p.date | date: "%B %Y" }} · {{ p.tools }}</span>
+    <li class="card" data-topic="{{ p.topic }}">
+      <a href="{{ p.url }}">
+        <img src="{{ p.image }}" alt="" loading="lazy">
+        <span class="topic">{{ p.topic }}</span>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.short }}</p>
+        <span class="meta">{{ p.date | date: "%B %Y" }} · {{ p.tools }}</span>
+      </a>
     </li>
     {% endfor %}
   </ul>
 </section>
+
+<section id="how-i-work" class="how">
+  <h2>How I work</h2>
+  <p>Most of these projects start with documents rather than a clean dataset, usually PDFs published by a regulator or a government agency. I keep the original files, record where each one came from with its hash, and read the tables out with Python so that every number can be traced back to the page and line it was printed on.</p>
+  <p>From there everything goes into Postgres and is modelled in dbt, in layers from raw text to staging, intermediate models and marts. Before I write about a figure I check it against the documents themselves, whether the parts add up to the totals, whether the same number is printed the same way in two places, and whether a table is just last quarter's table again. In the recent projects every failure gets a written reason, and the build stops if a new one appears without one.</p>
+  <p>The dashboards are Metabase, defined in YAML and deployed through its API, so they live in the repository with the models. The articles come last, and each one links to its code and to the data as CSV files.</p>
+  <p class="stack">Python · Postgres and PostGIS · dbt · Metabase · pdftotext and OCR · rasterio · Docker</p>
+</section>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.filters button');
+    var cards = document.querySelectorAll('.card');
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var t = b.getAttribute('data-topic');
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        cards.forEach(function (c) { c.hidden = t !== 'all' && c.getAttribute('data-topic') !== t; });
+      });
+    });
+  })();
+</script>

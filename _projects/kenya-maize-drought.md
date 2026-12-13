@@ -1,6 +1,8 @@
 ---
 title: Kenya's maize price rose after ten of the last eleven failed rainy seasons
 summary: I built county rainfall for every month since 1991 from satellite estimates and lined it up against twenty years of WFP maize prices. When the rains fail across the country, the real wholesale price of maize rises by about a third over the following months. When they fail only in the dry north and east, it barely moves.
+topic: Food and environment
+short: County rainfall for every month since 1991 lined up against twenty years of maize prices.
 date: 2026-12-12
 tools: Python, Postgres, PostGIS, dbt, Metabase
 image: /assets/img/kenya-maize-drought/nairobi-real-price.png

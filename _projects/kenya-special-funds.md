@@ -1,6 +1,8 @@
 ---
 title: A quarter of Kenya's unit trust money is now in special funds, and three quarters of that is Mansa-X
 summary: I rebuilt the Capital Markets Authority's figures on special funds, every special fund approval it has announced, and Standard Investment Bank's Mansa-X fact sheets and audited accounts. Special funds went from 5% of unit trust assets in 2020 to 27% in June 2026, and the four Mansa-X funds hold three quarters of that. The shilling fund has reported between 15% and 21% a year after its 5% charge, about three quarters of its income came from offshore trading, and the charge took a fifth of what it earned in 2025.
+topic: Finance
+short: CMA statistics and approvals alongside Mansa-X's fact sheets and audited accounts.
 date: 2026-12-13
 tools: Python, Postgres, dbt, Metabase
 image: /assets/img/kenya-special-funds/special_share.png

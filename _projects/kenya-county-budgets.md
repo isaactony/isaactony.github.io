@@ -1,6 +1,8 @@
 ---
 title: Kenya's counties are spending less of their development budgets
 summary: I pulled the county tables out of three Controller of Budget reports and rebuilt them in a database. Counties left KES 107 billion of development money unspent last year, up from 80.7 billion two years earlier.
+topic: Public finance
+short: County tables pulled out of three Controller of Budget reports and rebuilt in a database.
 date: 2026-12-11
 tools: Python, Postgres, dbt, Metabase
 image: /assets/img/kenya-county-budgets/development-unspent.png

@@ -1,6 +1,8 @@
 ---
 title: One in seventeen Kenyans lives more than 5 km from a public health facility
 summary: I measured the straight-line distance from every populated 100 metre square in Kenya to the nearest public dispensary, health centre and hospital. About 3.4 million people are more than 5 km from any of them, and the number of facilities a county has says almost nothing about who they are.
+topic: Health
+short: Distance from every populated 100 metre square in Kenya to the nearest public facility.
 date: 2026-12-11
 tools: Python, Postgres, PostGIS, dbt, Metabase
 image: /assets/img/kenya-health-access/distance-map.png

@@ -1,7 +1,12 @@
 title: isaactonyloi
 description: Data projects on Kenyan public and financial data, from raw sources to tested models and dashboards.
 url: https://isaactony.github.io
+role: Data & analytics engineer
 github: https://github.com/isaactony
+# Paste the LinkedIn profile URL here. The links stay hidden while it is empty.
+linkedin: https://www.linkedin.com/in/isaactonyloi/
+image: /assets/img/kenya-special-funds/special_share.png
+topics: [Finance, Telecom, Public finance, Food and environment, Health]
 
 markdown: kramdown
 kramdown:
@@ -18,6 +23,9 @@ defaults:
     values: {layout: project}
   - scope: {path: ""}
     values: {layout: default}
+
+plugins:
+  - jekyll-sitemap
 
 exclude:
   - README.md
