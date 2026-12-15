@@ -1,0 +1,21 @@
+population,origin,snapshot_date,people,households,people_per_household,children,children_pct,unaccompanied_children,female_headed_households,female_headed_pct
+asylum_seekers,Somalia,2026-11-30,160769,31563,5.1,110543,68.8,1011,21133,67.0
+asylum_seekers,Burundi,2026-11-30,24478,11465,2.1,9374,38.3,0,2801,24.4
+asylum_seekers,DR Congo,2026-11-30,22510,11670,1.9,7917,35.2,74,4427,37.9
+asylum_seekers,Ethiopia,2026-11-30,14348,8753,1.6,4110,28.6,79,3481,39.8
+asylum_seekers,Other,2026-11-30,9657,6390,1.5,2652,27.5,62,3056,47.8
+asylum_seekers,Sudan,2026-11-30,6317,1973,3.2,2811,44.5,122,714,36.2
+asylum_seekers,Uganda,2026-11-30,3542,1702,2.1,1398,39.5,59,618,36.3
+asylum_seekers,South Sudan,2026-11-30,126,48,2.6,55,43.7,1,17,35.4
+asylum_seekers,Rwanda,2021-02-28,0,0,,409,,0,0,
+asylum_seekers,Eritrea,2021-02-28,0,0,,258,,0,0,
+refugees,Somalia,2026-11-30,335221,67216,5.0,162674,48.5,812,39754,59.1
+refugees,South Sudan,2026-11-30,220553,35880,6.1,121245,55.0,4152,23165,64.6
+refugees,DR Congo,2026-11-30,45539,14024,3.2,20864,45.8,195,5296,37.8
+refugees,Ethiopia,2026-11-30,29199,10644,2.7,11432,39.2,48,4618,43.4
+refugees,Burundi,2026-11-30,10626,2793,3.8,5403,50.8,36,987,35.3
+refugees,Sudan,2026-11-30,7705,2167,3.6,2363,30.7,51,726,33.5
+refugees,Other,2026-11-30,3063,1643,1.9,747,24.4,6,670,40.8
+refugees,Uganda,2026-11-30,894,392,2.3,279,31.2,1,124,31.6
+refugees,Rwanda,2021-02-28,0,0,,223,,0,0,
+refugees,Eritrea,2021-02-28,0,0,,200,,0,0,

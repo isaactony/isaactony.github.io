@@ -1,0 +1,1196 @@
+year,origin,age_band,band_order,female,male
+2001,Burundi,0 to 4,1,16,21
+2001,Burundi,5 to 11,2,33,50
+2001,Burundi,12 to 17,3,30,41
+2001,Burundi,18 to 59,4,122,169
+2001,Burundi,60 and over,5,0,5
+2001,DR Congo,0 to 4,1,26,31
+2001,DR Congo,5 to 11,2,171,119
+2001,DR Congo,12 to 17,3,147,102
+2001,DR Congo,18 to 59,4,251,431
+2001,DR Congo,60 and over,5,5,14
+2001,Eritrea,0 to 4,1,9,10
+2001,Eritrea,5 to 11,2,16,45
+2001,Eritrea,12 to 17,3,9,33
+2001,Eritrea,18 to 59,4,110,198
+2001,Eritrea,60 and over,5,111,5
+2001,Ethiopia,0 to 4,1,347,333
+2001,Ethiopia,5 to 11,2,1226,1198
+2001,Ethiopia,12 to 17,3,1050,1027
+2001,Ethiopia,18 to 59,4,3192,5023
+2001,Ethiopia,60 and over,5,62,83
+2001,Other,0 to 4,1,0,8
+2001,Other,5 to 11,2,8,6
+2001,Other,12 to 17,3,7,6
+2001,Other,18 to 59,4,32,44
+2001,Other,60 and over,5,5,0
+2001,Rwanda,0 to 4,1,155,226
+2001,Rwanda,5 to 11,2,148,327
+2001,Rwanda,12 to 17,3,128,280
+2001,Rwanda,18 to 59,4,562,1429
+2001,Rwanda,60 and over,5,9,13
+2001,Somalia,0 to 4,1,9842,10515
+2001,Somalia,5 to 11,2,13151,14952
+2001,Somalia,12 to 17,3,11273,12816
+2001,Somalia,18 to 59,4,34636,33277
+2001,Somalia,60 and over,5,1800,2087
+2001,Sudan,0 to 4,1,5668,6494
+2001,Sudan,5 to 11,2,4982,8505
+2001,Sudan,12 to 17,3,4272,7289
+2001,Sudan,18 to 59,4,11062,20450
+2001,Sudan,60 and over,5,597,485
+2001,Uganda,0 to 4,1,529,420
+2001,Uganda,5 to 11,2,448,479
+2001,Uganda,12 to 17,3,383,410
+2001,Uganda,18 to 59,4,1090,2034
+2001,Uganda,60 and over,5,0,11
+2002,Burundi,0 to 4,1,15,19
+2002,Burundi,5 to 11,2,29,40
+2002,Burundi,12 to 17,3,27,34
+2002,Burundi,18 to 59,4,98,135
+2002,Burundi,60 and over,5,0,5
+2002,DR Congo,0 to 4,1,34,43
+2002,DR Congo,5 to 11,2,143,104
+2002,DR Congo,12 to 17,3,122,89
+2002,DR Congo,18 to 59,4,215,367
+2002,DR Congo,60 and over,5,5,12
+2002,Eritrea,0 to 4,1,7,5
+2002,Eritrea,5 to 11,2,12,36
+2002,Eritrea,12 to 17,3,6,26
+2002,Eritrea,18 to 59,4,92,169
+2002,Eritrea,60 and over,5,78,0
+2002,Ethiopia,0 to 4,1,344,361
+2002,Ethiopia,5 to 11,2,938,976
+2002,Ethiopia,12 to 17,3,804,835
+2002,Ethiopia,18 to 59,4,2616,4217
+2002,Ethiopia,60 and over,5,41,70
+2002,Other,0 to 4,1,0,0
+2002,Other,5 to 11,2,0,0
+2002,Other,12 to 17,3,0,0
+2002,Other,18 to 59,4,0,0
+2002,Other,60 and over,5,0,0
+2002,Rwanda,0 to 4,1,119,164
+2002,Rwanda,5 to 11,2,120,248
+2002,Rwanda,12 to 17,3,102,212
+2002,Rwanda,18 to 59,4,435,1096
+2002,Rwanda,60 and over,5,5,8
+2002,Somalia,0 to 4,1,12952,14015
+2002,Somalia,5 to 11,2,13658,15662
+2002,Somalia,12 to 17,3,11706,13422
+2002,Somalia,18 to 59,4,35737,34687
+2002,Somalia,60 and over,5,1808,2120
+2002,Sudan,0 to 4,1,4541,5172
+2002,Sudan,5 to 11,2,3964,6564
+2002,Sudan,12 to 17,3,3397,5626
+2002,Sudan,18 to 59,4,9878,17676
+2002,Sudan,60 and over,5,536,425
+2002,Uganda,0 to 4,1,402,321
+2002,Uganda,5 to 11,2,342,366
+2002,Uganda,12 to 17,3,292,315
+2002,Uganda,18 to 59,4,833,1550
+2002,Uganda,60 and over,5,0,11
+2003,Burundi,0 to 4,1,14,26
+2003,Burundi,5 to 11,2,35,47
+2003,Burundi,12 to 17,3,33,41
+2003,Burundi,18 to 59,4,130,221
+2003,Burundi,60 and over,5,0,5
+2003,DR Congo,0 to 4,1,64,81
+2003,DR Congo,5 to 11,2,173,144
+2003,DR Congo,12 to 17,3,148,119
+2003,DR Congo,18 to 59,4,345,608
+2003,DR Congo,60 and over,5,5,6
+2003,Eritrea,0 to 4,1,7,5
+2003,Eritrea,5 to 11,2,6,34
+2003,Eritrea,12 to 17,3,11,32
+2003,Eritrea,18 to 59,4,98,225
+2003,Eritrea,60 and over,5,77,0
+2003,Ethiopia,0 to 4,1,316,378
+2003,Ethiopia,5 to 11,2,1025,1070
+2003,Ethiopia,12 to 17,3,873,912
+2003,Ethiopia,18 to 59,4,3186,5235
+2003,Ethiopia,60 and over,5,46,76
+2003,Other,0 to 4,1,5,0
+2003,Other,5 to 11,2,0,0
+2003,Other,12 to 17,3,0,0
+2003,Other,18 to 59,4,12,6
+2003,Other,60 and over,5,0,0
+2003,Rwanda,0 to 4,1,138,181
+2003,Rwanda,5 to 11,2,137,272
+2003,Rwanda,12 to 17,3,118,232
+2003,Rwanda,18 to 59,4,493,1171
+2003,Rwanda,60 and over,5,5,8
+2003,Somalia,0 to 4,1,11526,12377
+2003,Somalia,5 to 11,2,13619,15578
+2003,Somalia,12 to 17,3,11677,13357
+2003,Somalia,18 to 59,4,36595,35731
+2003,Somalia,60 and over,5,1752,2105
+2003,Sudan,0 to 4,1,3667,4166
+2003,Sudan,5 to 11,2,4911,7486
+2003,Sudan,12 to 17,3,4210,6422
+2003,Sudan,18 to 59,4,11328,20230
+2003,Sudan,60 and over,5,473,336
+2003,Uganda,0 to 4,1,424,337
+2003,Uganda,5 to 11,2,361,389
+2003,Uganda,12 to 17,3,309,334
+2003,Uganda,18 to 59,4,934,1677
+2003,Uganda,60 and over,5,0,10
+2004,Burundi,0 to 4,1,92,21
+2004,Burundi,5 to 11,2,113,74
+2004,Burundi,12 to 17,3,106,63
+2004,Burundi,18 to 59,4,161,160
+2004,Burundi,60 and over,5,0,0
+2004,DR Congo,0 to 4,1,135,155
+2004,DR Congo,5 to 11,2,352,510
+2004,DR Congo,12 to 17,3,300,431
+2004,DR Congo,18 to 59,4,381,660
+2004,DR Congo,60 and over,5,5,10
+2004,Eritrea,0 to 4,1,0,10
+2004,Eritrea,5 to 11,2,76,138
+2004,Eritrea,12 to 17,3,63,120
+2004,Eritrea,18 to 59,4,57,104
+2004,Eritrea,60 and over,5,0,16
+2004,Ethiopia,0 to 4,1,492,639
+2004,Ethiopia,5 to 11,2,1534,3092
+2004,Ethiopia,12 to 17,3,1318,2649
+2004,Ethiopia,18 to 59,4,2057,3447
+2004,Ethiopia,60 and over,5,36,89
+2004,Other,0 to 4,1,0,0
+2004,Other,5 to 11,2,5,5
+2004,Other,12 to 17,3,0,7
+2004,Other,18 to 59,4,5,5
+2004,Other,60 and over,5,0,0
+2004,Rwanda,0 to 4,1,124,126
+2004,Rwanda,5 to 11,2,245,155
+2004,Rwanda,12 to 17,3,219,139
+2004,Rwanda,18 to 59,4,322,458
+2004,Rwanda,60 and over,5,0,0
+2004,Somalia,0 to 4,1,11122,12024
+2004,Somalia,5 to 11,2,13932,15697
+2004,Somalia,12 to 17,3,11946,13469
+2004,Somalia,18 to 59,4,38241,37609
+2004,Somalia,60 and over,5,1837,2272
+2004,Sudan,0 to 4,1,4413,4949
+2004,Sudan,5 to 11,2,5284,8135
+2004,Sudan,12 to 17,3,4537,6961
+2004,Sudan,18 to 59,4,12107,20278
+2004,Sudan,60 and over,5,521,411
+2004,Uganda,0 to 4,1,74,81
+2004,Uganda,5 to 11,2,173,138
+2004,Uganda,12 to 17,3,157,117
+2004,Uganda,18 to 59,4,210,295
+2004,Uganda,60 and over,5,17,17
+2005,Burundi,0 to 4,1,79,16
+2005,Burundi,5 to 11,2,69,69
+2005,Burundi,12 to 17,3,59,59
+2005,Burundi,18 to 59,4,404,438
+2005,Burundi,60 and over,5,0,0
+2005,DR Congo,0 to 4,1,89,91
+2005,DR Congo,5 to 11,2,125,159
+2005,DR Congo,12 to 17,3,111,148
+2005,DR Congo,18 to 59,4,790,1224
+2005,DR Congo,60 and over,5,5,7
+2005,Eritrea,0 to 4,1,0,20
+2005,Eritrea,5 to 11,2,20,15
+2005,Eritrea,12 to 17,3,18,24
+2005,Eritrea,18 to 59,4,186,369
+2005,Eritrea,60 and over,5,0,14
+2005,Ethiopia,0 to 4,1,461,535
+2005,Ethiopia,5 to 11,2,711,925
+2005,Ethiopia,12 to 17,3,611,794
+2005,Ethiopia,18 to 59,4,3777,9421
+2005,Ethiopia,60 and over,5,38,215
+2005,Other,0 to 4,1,0,0
+2005,Other,5 to 11,2,5,0
+2005,Other,12 to 17,3,0,0
+2005,Other,18 to 59,4,0,5
+2005,Other,60 and over,5,0,0
+2005,Rwanda,0 to 4,1,55,63
+2005,Rwanda,5 to 11,2,239,190
+2005,Rwanda,12 to 17,3,214,166
+2005,Rwanda,18 to 59,4,984,650
+2005,Rwanda,60 and over,5,0,0
+2005,Somalia,0 to 4,1,10499,11409
+2005,Somalia,5 to 11,2,14000,15678
+2005,Somalia,12 to 17,3,12000,13436
+2005,Somalia,18 to 59,4,40378,40882
+2005,Somalia,60 and over,5,1921,2710
+2005,Sudan,0 to 4,1,4775,5184
+2005,Sudan,5 to 11,2,6104,9204
+2005,Sudan,12 to 17,3,5231,7889
+2005,Sudan,18 to 59,4,14068,23142
+2005,Sudan,60 and over,5,640,474
+2005,Uganda,0 to 4,1,60,138
+2005,Uganda,5 to 11,2,252,420
+2005,Uganda,12 to 17,3,210,361
+2005,Uganda,18 to 59,4,727,842
+2005,Uganda,60 and over,5,136,198
+2006,Burundi,0 to 4,1,94,15
+2006,Burundi,5 to 11,2,84,65
+2006,Burundi,12 to 17,3,51,72
+2006,Burundi,18 to 59,4,438,471
+2006,Burundi,60 and over,5,0,0
+2006,DR Congo,0 to 4,1,96,99
+2006,DR Congo,5 to 11,2,143,210
+2006,DR Congo,12 to 17,3,108,102
+2006,DR Congo,18 to 59,4,798,1247
+2006,DR Congo,60 and over,5,11,12
+2006,Eritrea,0 to 4,1,0,15
+2006,Eritrea,5 to 11,2,24,18
+2006,Eritrea,12 to 17,3,14,25
+2006,Eritrea,18 to 59,4,187,450
+2006,Eritrea,60 and over,5,0,14
+2006,Ethiopia,0 to 4,1,670,762
+2006,Ethiopia,5 to 11,2,1034,1214
+2006,Ethiopia,12 to 17,3,735,1090
+2006,Ethiopia,18 to 59,4,4633,11193
+2006,Ethiopia,60 and over,5,49,260
+2006,Other,0 to 4,1,0,0
+2006,Other,5 to 11,2,0,11
+2006,Other,12 to 17,3,5,0
+2006,Other,18 to 59,4,27,54
+2006,Other,60 and over,5,0,0
+2006,Rwanda,0 to 4,1,56,60
+2006,Rwanda,5 to 11,2,202,177
+2006,Rwanda,12 to 17,3,233,159
+2006,Rwanda,18 to 59,4,955,631
+2006,Rwanda,60 and over,5,0,0
+2006,Somalia,0 to 4,1,11977,12876
+2006,Somalia,5 to 11,2,17028,18528
+2006,Somalia,12 to 17,3,12313,14534
+2006,Somalia,18 to 59,4,46301,46270
+2006,Somalia,60 and over,5,2429,3245
+2006,Sudan,0 to 4,1,4283,4635
+2006,Sudan,5 to 11,2,6701,8145
+2006,Sudan,12 to 17,3,4362,7730
+2006,Sudan,18 to 59,4,13782,22324
+2006,Sudan,60 and over,5,678,487
+2006,Uganda,0 to 4,1,58,137
+2006,Uganda,5 to 11,2,334,525
+2006,Uganda,12 to 17,3,124,252
+2006,Uganda,18 to 59,4,722,852
+2006,Uganda,60 and over,5,130,202
+2007,Burundi,0 to 4,1,82,14
+2007,Burundi,5 to 11,2,91,75
+2007,Burundi,12 to 17,3,57,69
+2007,Burundi,18 to 59,4,461,501
+2007,Burundi,60 and over,5,0,0
+2007,DR Congo,0 to 4,1,76,80
+2007,DR Congo,5 to 11,2,142,192
+2007,DR Congo,12 to 17,3,127,117
+2007,DR Congo,18 to 59,4,848,1164
+2007,DR Congo,60 and over,5,10,18
+2007,Eritrea,0 to 4,1,0,23
+2007,Eritrea,5 to 11,2,30,21
+2007,Eritrea,12 to 17,3,24,17
+2007,Eritrea,18 to 59,4,219,409
+2007,Eritrea,60 and over,5,0,14
+2007,Ethiopia,0 to 4,1,725,769
+2007,Ethiopia,5 to 11,2,999,1204
+2007,Ethiopia,12 to 17,3,809,998
+2007,Ethiopia,18 to 59,4,4964,10821
+2007,Ethiopia,60 and over,5,67,241
+2007,Other,0 to 4,1,0,0
+2007,Other,5 to 11,2,0,0
+2007,Other,12 to 17,3,5,5
+2007,Other,18 to 59,4,10,55
+2007,Other,60 and over,5,0,6
+2007,Rwanda,0 to 4,1,57,56
+2007,Rwanda,5 to 11,2,212,189
+2007,Rwanda,12 to 17,3,227,169
+2007,Rwanda,18 to 59,4,988,679
+2007,Rwanda,60 and over,5,0,0
+2007,Somalia,0 to 4,1,12935,13817
+2007,Somalia,5 to 11,2,17636,19104
+2007,Somalia,12 to 17,3,12156,14371
+2007,Somalia,18 to 59,4,47838,49274
+2007,Somalia,60 and over,5,2671,3328
+2007,Sudan,0 to 4,1,2554,2644
+2007,Sudan,5 to 11,2,4188,4876
+2007,Sudan,12 to 17,3,2814,4528
+2007,Sudan,18 to 59,4,9324,14636
+2007,Sudan,60 and over,5,404,248
+2007,Uganda,0 to 4,1,37,106
+2007,Uganda,5 to 11,2,301,471
+2007,Uganda,12 to 17,3,110,218
+2007,Uganda,18 to 59,4,662,804
+2007,Uganda,60 and over,5,117,183
+2008,Burundi,0 to 4,1,46,33
+2008,Burundi,5 to 11,2,107,94
+2008,Burundi,12 to 17,3,86,95
+2008,Burundi,18 to 59,4,454,507
+2008,Burundi,60 and over,5,5,15
+2008,DR Congo,0 to 4,1,163,129
+2008,DR Congo,5 to 11,2,323,321
+2008,DR Congo,12 to 17,3,307,288
+2008,DR Congo,18 to 59,4,768,1113
+2008,DR Congo,60 and over,5,27,19
+2008,Eritrea,0 to 4,1,16,13
+2008,Eritrea,5 to 11,2,48,21
+2008,Eritrea,12 to 17,3,37,37
+2008,Eritrea,18 to 59,4,279,435
+2008,Eritrea,60 and over,5,0,7
+2008,Ethiopia,0 to 4,1,1492,1600
+2008,Ethiopia,5 to 11,2,1891,2091
+2008,Ethiopia,12 to 17,3,1258,1548
+2008,Ethiopia,18 to 59,4,6670,12193
+2008,Ethiopia,60 and over,5,206,254
+2008,Other,0 to 4,1,0,0
+2008,Other,5 to 11,2,5,0
+2008,Other,12 to 17,3,0,0
+2008,Other,18 to 59,4,0,16
+2008,Other,60 and over,5,0,0
+2008,Rwanda,0 to 4,1,71,81
+2008,Rwanda,5 to 11,2,189,203
+2008,Rwanda,12 to 17,3,269,233
+2008,Rwanda,18 to 59,4,784,764
+2008,Rwanda,60 and over,5,12,28
+2008,Somalia,0 to 4,1,17856,18916
+2008,Somalia,5 to 11,2,26427,28941
+2008,Somalia,12 to 17,3,16291,19613
+2008,Somalia,18 to 59,4,62506,61692
+2008,Somalia,60 and over,5,3722,3851
+2008,Sudan,0 to 4,1,1619,1663
+2008,Sudan,5 to 11,2,2465,2776
+2008,Sudan,12 to 17,3,1823,2661
+2008,Sudan,18 to 59,4,5702,9930
+2008,Sudan,60 and over,5,197,99
+2008,Uganda,0 to 4,1,192,34
+2008,Uganda,5 to 11,2,218,171
+2008,Uganda,12 to 17,3,107,211
+2008,Uganda,18 to 59,4,638,1178
+2008,Uganda,60 and over,5,0,210
+2009,Burundi,0 to 4,1,62,50
+2009,Burundi,5 to 11,2,112,93
+2009,Burundi,12 to 17,3,105,74
+2009,Burundi,18 to 59,4,488,591
+2009,Burundi,60 and over,5,10,7
+2009,DR Congo,0 to 4,1,290,282
+2009,DR Congo,5 to 11,2,518,479
+2009,DR Congo,12 to 17,3,480,462
+2009,DR Congo,18 to 59,4,1423,2031
+2009,DR Congo,60 and over,5,40,22
+2009,Eritrea,0 to 4,1,29,36
+2009,Eritrea,5 to 11,2,68,39
+2009,Eritrea,12 to 17,3,49,53
+2009,Eritrea,18 to 59,4,457,595
+2009,Eritrea,60 and over,5,0,5
+2009,Ethiopia,0 to 4,1,1619,1647
+2009,Ethiopia,5 to 11,2,2165,2330
+2009,Ethiopia,12 to 17,3,1463,1765
+2009,Ethiopia,18 to 59,4,8054,11908
+2009,Ethiopia,60 and over,5,315,332
+2009,Other,0 to 4,1,0,0
+2009,Other,5 to 11,2,5,12
+2009,Other,12 to 17,3,0,6
+2009,Other,18 to 59,4,14,40
+2009,Other,60 and over,5,0,0
+2009,Rwanda,0 to 4,1,57,57
+2009,Rwanda,5 to 11,2,168,183
+2009,Rwanda,12 to 17,3,243,236
+2009,Rwanda,18 to 59,4,857,768
+2009,Rwanda,60 and over,5,16,45
+2009,Somalia,0 to 4,1,23100,24285
+2009,Somalia,5 to 11,2,34623,37011
+2009,Somalia,12 to 17,3,18885,22462
+2009,Somalia,18 to 59,4,72134,68215
+2009,Somalia,60 and over,5,4904,4839
+2009,Sudan,0 to 4,1,1326,1373
+2009,Sudan,5 to 11,2,1941,2136
+2009,Sudan,12 to 17,3,1537,2035
+2009,Sudan,18 to 59,4,4422,6200
+2009,Sudan,60 and over,5,173,80
+2009,Uganda,0 to 4,1,100,32
+2009,Uganda,5 to 11,2,148,82
+2009,Uganda,12 to 17,3,115,111
+2009,Uganda,18 to 59,4,888,1304
+2009,Uganda,60 and over,5,0,161
+2010,Burundi,0 to 4,1,93,84
+2010,Burundi,5 to 11,2,118,112
+2010,Burundi,12 to 17,3,84,82
+2010,Burundi,18 to 59,4,387,526
+2010,Burundi,60 and over,5,10,0
+2010,DR Congo,0 to 4,1,574,582
+2010,DR Congo,5 to 11,2,828,793
+2010,DR Congo,12 to 17,3,599,628
+2010,DR Congo,18 to 59,4,2023,3018
+2010,DR Congo,60 and over,5,58,30
+2010,Eritrea,0 to 4,1,43,48
+2010,Eritrea,5 to 11,2,83,53
+2010,Eritrea,12 to 17,3,57,74
+2010,Eritrea,18 to 59,4,593,713
+2010,Eritrea,60 and over,5,5,17
+2010,Ethiopia,0 to 4,1,1825,1839
+2010,Ethiopia,5 to 11,2,2480,2715
+2010,Ethiopia,12 to 17,3,1657,2055
+2010,Ethiopia,18 to 59,4,9027,12958
+2010,Ethiopia,60 and over,5,356,397
+2010,Other,0 to 4,1,15,13
+2010,Other,5 to 11,2,12,12
+2010,Other,12 to 17,3,5,29
+2010,Other,18 to 59,4,11,41
+2010,Other,60 and over,5,0,0
+2010,Rwanda,0 to 4,1,60,59
+2010,Rwanda,5 to 11,2,107,144
+2010,Rwanda,12 to 17,3,137,128
+2010,Rwanda,18 to 59,4,598,681
+2010,Rwanda,60 and over,5,12,20
+2010,Somalia,0 to 4,1,26410,27525
+2010,Somalia,5 to 11,2,40247,43000
+2010,Somalia,12 to 17,3,22349,26511
+2010,Somalia,18 to 59,4,81454,74261
+2010,Somalia,60 and over,5,5840,5611
+2010,Sudan,0 to 4,1,1784,1912
+2010,Sudan,5 to 11,2,2544,2920
+2010,Sudan,12 to 17,3,2128,2781
+2010,Sudan,18 to 59,4,5416,7175
+2010,Sudan,60 and over,5,246,92
+2010,Uganda,0 to 4,1,47,39
+2010,Uganda,5 to 11,2,68,74
+2010,Uganda,12 to 17,3,73,60
+2010,Uganda,18 to 59,4,216,338
+2010,Uganda,60 and over,5,5,14
+2011,Burundi,0 to 4,1,175,171
+2011,Burundi,5 to 11,2,218,205
+2011,Burundi,12 to 17,3,135,152
+2011,Burundi,18 to 59,4,606,1027
+2011,Burundi,60 and over,5,6,5
+2011,DR Congo,0 to 4,1,751,714
+2011,DR Congo,5 to 11,2,1040,1040
+2011,DR Congo,12 to 17,3,763,822
+2011,DR Congo,18 to 59,4,2518,3666
+2011,DR Congo,60 and over,5,66,36
+2011,Eritrea,0 to 4,1,46,56
+2011,Eritrea,5 to 11,2,80,69
+2011,Eritrea,12 to 17,3,73,81
+2011,Eritrea,18 to 59,4,645,751
+2011,Eritrea,60 and over,5,5,14
+2011,Ethiopia,0 to 4,1,1916,2037
+2011,Ethiopia,5 to 11,2,2625,2857
+2011,Ethiopia,12 to 17,3,1760,2180
+2011,Ethiopia,18 to 59,4,8803,12181
+2011,Ethiopia,60 and over,5,386,375
+2011,Other,0 to 4,1,0,7
+2011,Other,5 to 11,2,23,19
+2011,Other,12 to 17,3,5,13
+2011,Other,18 to 59,4,33,66
+2011,Other,60 and over,5,0,0
+2011,Rwanda,0 to 4,1,58,70
+2011,Rwanda,5 to 11,2,123,134
+2011,Rwanda,12 to 17,3,124,124
+2011,Rwanda,18 to 59,4,577,610
+2011,Rwanda,60 and over,5,19,28
+2011,Somalia,0 to 4,1,41386,42656
+2011,Somalia,5 to 11,2,64138,68228
+2011,Somalia,12 to 17,3,31171,36858
+2011,Somalia,18 to 59,4,115707,101434
+2011,Somalia,60 and over,5,9272,8561
+2011,Sudan,0 to 4,1,1906,2035
+2011,Sudan,5 to 11,2,2799,3308
+2011,Sudan,12 to 17,3,2378,3298
+2011,Sudan,18 to 59,4,5536,6740
+2011,Sudan,60 and over,5,260,80
+2011,Uganda,0 to 4,1,55,47
+2011,Uganda,5 to 11,2,72,80
+2011,Uganda,12 to 17,3,76,62
+2011,Uganda,18 to 59,4,202,300
+2011,Uganda,60 and over,5,5,11
+2012,Burundi,0 to 4,1,364,328
+2012,Burundi,5 to 11,2,367,376
+2012,Burundi,12 to 17,3,194,249
+2012,Burundi,18 to 59,4,823,1522
+2012,Burundi,60 and over,5,18,5
+2012,DR Congo,0 to 4,1,924,913
+2012,DR Congo,5 to 11,2,1219,1205
+2012,DR Congo,12 to 17,3,890,976
+2012,DR Congo,18 to 59,4,2705,3817
+2012,DR Congo,60 and over,5,73,46
+2012,Eritrea,0 to 4,1,51,65
+2012,Eritrea,5 to 11,2,100,104
+2012,Eritrea,12 to 17,3,79,78
+2012,Eritrea,18 to 59,4,656,719
+2012,Eritrea,60 and over,5,6,22
+2012,Ethiopia,0 to 4,1,2135,2229
+2012,Ethiopia,5 to 11,2,2474,2624
+2012,Ethiopia,12 to 17,3,2316,2719
+2012,Ethiopia,18 to 59,4,7100,9430
+2012,Ethiopia,60 and over,5,333,283
+2012,Other,0 to 4,1,0,0
+2012,Other,5 to 11,2,8,5
+2012,Other,12 to 17,3,21,13
+2012,Other,18 to 59,4,27,65
+2012,Other,60 and over,5,0,0
+2012,Rwanda,0 to 4,1,50,71
+2012,Rwanda,5 to 11,2,110,103
+2012,Rwanda,12 to 17,3,119,111
+2012,Rwanda,18 to 59,4,450,475
+2012,Rwanda,60 and over,5,27,29
+2012,Somalia,0 to 4,1,43793,45320
+2012,Somalia,5 to 11,2,64270,68500
+2012,Somalia,12 to 17,3,31387,36967
+2012,Somalia,18 to 59,4,112478,94198
+2012,Somalia,60 and over,5,8633,7746
+2012,South Sudan,0 to 4,1,2651,2916
+2012,South Sudan,5 to 11,2,3979,5087
+2012,South Sudan,12 to 17,3,2788,4723
+2012,South Sudan,18 to 59,4,6336,5700
+2012,South Sudan,60 and over,5,316,98
+2012,Sudan,0 to 4,1,209,276
+2012,Sudan,5 to 11,2,374,558
+2012,Sudan,12 to 17,3,419,870
+2012,Sudan,18 to 59,4,667,2351
+2012,Sudan,60 and over,5,13,10
+2012,Uganda,0 to 4,1,71,68
+2012,Uganda,5 to 11,2,78,86
+2012,Uganda,12 to 17,3,93,76
+2012,Uganda,18 to 59,4,206,290
+2012,Uganda,60 and over,5,15,14
+2013,Burundi,0 to 4,1,430,432
+2013,Burundi,5 to 11,2,540,526
+2013,Burundi,12 to 17,3,268,306
+2013,Burundi,18 to 59,4,1112,1802
+2013,Burundi,60 and over,5,26,11
+2013,DR Congo,0 to 4,1,1016,988
+2013,DR Congo,5 to 11,2,1444,1403
+2013,DR Congo,12 to 17,3,984,1095
+2013,DR Congo,18 to 59,4,3113,4339
+2013,DR Congo,60 and over,5,78,50
+2013,Eritrea,0 to 4,1,49,65
+2013,Eritrea,5 to 11,2,102,106
+2013,Eritrea,12 to 17,3,68,64
+2013,Eritrea,18 to 59,4,613,658
+2013,Eritrea,60 and over,5,7,16
+2013,Ethiopia,0 to 4,1,2167,2331
+2013,Ethiopia,5 to 11,2,2711,2920
+2013,Ethiopia,12 to 17,3,1698,2074
+2013,Ethiopia,18 to 59,4,7413,9380
+2013,Ethiopia,60 and over,5,286,229
+2013,Other,0 to 4,1,6,6
+2013,Other,5 to 11,2,5,10
+2013,Other,12 to 17,3,28,7
+2013,Other,18 to 59,4,21,90
+2013,Other,60 and over,5,0,0
+2013,Rwanda,0 to 4,1,64,66
+2013,Rwanda,5 to 11,2,93,108
+2013,Rwanda,12 to 17,3,93,90
+2013,Rwanda,18 to 59,4,427,445
+2013,Rwanda,60 and over,5,17,27
+2013,Somalia,0 to 4,1,37849,39237
+2013,Somalia,5 to 11,2,61960,65634
+2013,Somalia,12 to 17,3,31975,37013
+2013,Somalia,18 to 59,4,104896,84935
+2013,Somalia,60 and over,5,7264,6661
+2013,South Sudan,0 to 4,1,2970,3233
+2013,South Sudan,5 to 11,2,5269,6525
+2013,South Sudan,12 to 17,3,3770,6723
+2013,South Sudan,18 to 59,4,8447,8664
+2013,South Sudan,60 and over,5,439,136
+2013,Sudan,0 to 4,1,253,323
+2013,Sudan,5 to 11,2,517,735
+2013,Sudan,12 to 17,3,517,1262
+2013,Sudan,18 to 59,4,935,3389
+2013,Sudan,60 and over,5,21,10
+2013,Uganda,0 to 4,1,79,76
+2013,Uganda,5 to 11,2,78,81
+2013,Uganda,12 to 17,3,85,92
+2013,Uganda,18 to 59,4,252,362
+2013,Uganda,60 and over,5,5,11
+2014,Burundi,0 to 4,1,518,541
+2014,Burundi,5 to 11,2,681,660
+2014,Burundi,12 to 17,3,351,369
+2014,Burundi,18 to 59,4,1322,2071
+2014,Burundi,60 and over,5,38,16
+2014,DR Congo,0 to 4,1,1154,1184
+2014,DR Congo,5 to 11,2,1692,1627
+2014,DR Congo,12 to 17,3,1235,1374
+2014,DR Congo,18 to 59,4,3712,5153
+2014,DR Congo,60 and over,5,107,65
+2014,Eritrea,0 to 4,1,33,47
+2014,Eritrea,5 to 11,2,93,101
+2014,Eritrea,12 to 17,3,64,62
+2014,Eritrea,18 to 59,4,549,597
+2014,Eritrea,60 and over,5,6,14
+2014,Ethiopia,0 to 4,1,2112,2266
+2014,Ethiopia,5 to 11,2,2642,2788
+2014,Ethiopia,12 to 17,3,1710,2107
+2014,Ethiopia,18 to 59,4,7159,9140
+2014,Ethiopia,60 and over,5,306,248
+2014,Other,0 to 4,1,0,0
+2014,Other,5 to 11,2,18,18
+2014,Other,12 to 17,3,17,0
+2014,Other,18 to 59,4,33,86
+2014,Other,60 and over,5,0,0
+2014,Rwanda,0 to 4,1,65,68
+2014,Rwanda,5 to 11,2,95,103
+2014,Rwanda,12 to 17,3,94,94
+2014,Rwanda,18 to 59,4,437,447
+2014,Rwanda,60 and over,5,15,25
+2014,Somalia,0 to 4,1,32400,33768
+2014,Somalia,5 to 11,2,52962,56668
+2014,Somalia,12 to 17,3,30900,35709
+2014,Somalia,18 to 59,4,92257,79283
+2014,Somalia,60 and over,5,6933,6432
+2014,South Sudan,0 to 4,1,6460,6871
+2014,South Sudan,5 to 11,2,10990,12839
+2014,South Sudan,12 to 17,3,7271,11372
+2014,South Sudan,18 to 59,4,16974,15300
+2014,South Sudan,60 and over,5,1038,359
+2014,Sudan,0 to 4,1,296,379
+2014,Sudan,5 to 11,2,617,839
+2014,Sudan,12 to 17,3,628,1435
+2014,Sudan,18 to 59,4,1221,4178
+2014,Sudan,60 and over,5,23,15
+2014,Uganda,0 to 4,1,82,88
+2014,Uganda,5 to 11,2,94,91
+2014,Uganda,12 to 17,3,99,85
+2014,Uganda,18 to 59,4,314,526
+2014,Uganda,60 and over,5,5,15
+2015,Burundi,0 to 4,1,597,651
+2015,Burundi,5 to 11,2,819,785
+2015,Burundi,12 to 17,3,471,507
+2015,Burundi,18 to 59,4,1684,2715
+2015,Burundi,60 and over,5,51,32
+2015,DR Congo,0 to 4,1,1547,1629
+2015,DR Congo,5 to 11,2,2231,2266
+2015,DR Congo,12 to 17,3,1941,2030
+2015,DR Congo,18 to 59,4,5330,7497
+2015,DR Congo,60 and over,5,166,101
+2015,Eritrea,0 to 4,1,38,57
+2015,Eritrea,5 to 11,2,96,114
+2015,Eritrea,12 to 17,3,73,61
+2015,Eritrea,18 to 59,4,547,615
+2015,Eritrea,60 and over,5,6,18
+2015,Ethiopia,0 to 4,1,2114,2245
+2015,Ethiopia,5 to 11,2,2638,2818
+2015,Ethiopia,12 to 17,3,1844,2094
+2015,Ethiopia,18 to 59,4,7104,9055
+2015,Ethiopia,60 and over,5,304,257
+2015,Other,0 to 4,1,6,0
+2015,Other,5 to 11,2,12,10
+2015,Other,12 to 17,3,17,42
+2015,Other,18 to 59,4,39,126
+2015,Other,60 and over,5,0,0
+2015,Rwanda,0 to 4,1,65,67
+2015,Rwanda,5 to 11,2,87,115
+2015,Rwanda,12 to 17,3,115,116
+2015,Rwanda,18 to 59,4,459,541
+2015,Rwanda,60 and over,5,16,28
+2015,Somalia,0 to 4,1,30817,32081
+2015,Somalia,5 to 11,2,50718,53967
+2015,Somalia,12 to 17,3,32798,37013
+2015,Somalia,18 to 59,4,89554,78385
+2015,Somalia,60 and over,5,7071,6509
+2015,South Sudan,0 to 4,1,6171,6389
+2015,South Sudan,5 to 11,2,11853,13739
+2015,South Sudan,12 to 17,3,8266,12544
+2015,South Sudan,18 to 59,4,17373,17973
+2015,South Sudan,60 and over,5,1086,371
+2015,Sudan,0 to 4,1,317,384
+2015,Sudan,5 to 11,2,652,899
+2015,Sudan,12 to 17,3,637,1416
+2015,Sudan,18 to 59,4,1361,4566
+2015,Sudan,60 and over,5,22,12
+2015,Uganda,0 to 4,1,102,97
+2015,Uganda,5 to 11,2,118,101
+2015,Uganda,12 to 17,3,113,110
+2015,Uganda,18 to 59,4,453,793
+2015,Uganda,60 and over,5,5,15
+2016,Burundi,0 to 4,1,682,730
+2016,Burundi,5 to 11,2,825,803
+2016,Burundi,12 to 17,3,478,475
+2016,Burundi,18 to 59,4,1723,2668
+2016,Burundi,60 and over,5,50,27
+2016,DR Congo,0 to 4,1,1882,1998
+2016,DR Congo,5 to 11,2,2554,2579
+2016,DR Congo,12 to 17,3,2348,2402
+2016,DR Congo,18 to 59,4,6539,8708
+2016,DR Congo,60 and over,5,213,94
+2016,Eritrea,0 to 4,1,32,62
+2016,Eritrea,5 to 11,2,81,94
+2016,Eritrea,12 to 17,3,76,54
+2016,Eritrea,18 to 59,4,548,604
+2016,Eritrea,60 and over,5,14,25
+2016,Ethiopia,0 to 4,1,2019,2108
+2016,Ethiopia,5 to 11,2,2453,2609
+2016,Ethiopia,12 to 17,3,1647,1836
+2016,Ethiopia,18 to 59,4,6493,7540
+2016,Ethiopia,60 and over,5,265,267
+2016,Other,0 to 4,1,0,5
+2016,Other,5 to 11,2,26,15
+2016,Other,12 to 17,3,21,30
+2016,Other,18 to 59,4,65,214
+2016,Other,60 and over,5,5,0
+2016,Rwanda,0 to 4,1,57,74
+2016,Rwanda,5 to 11,2,108,126
+2016,Rwanda,12 to 17,3,99,131
+2016,Rwanda,18 to 59,4,477,502
+2016,Rwanda,60 and over,5,20,36
+2016,Somalia,0 to 4,1,25093,26284
+2016,Somalia,5 to 11,2,39441,41847
+2016,Somalia,12 to 17,3,26036,29204
+2016,Somalia,18 to 59,4,70579,57771
+2016,Somalia,60 and over,5,5361,4946
+2016,South Sudan,0 to 4,1,7068,7339
+2016,South Sudan,5 to 11,2,11501,13417
+2016,South Sudan,12 to 17,3,7759,12634
+2016,South Sudan,18 to 59,4,14947,12746
+2016,South Sudan,60 and over,5,749,231
+2016,Sudan,0 to 4,1,326,411
+2016,Sudan,5 to 11,2,664,984
+2016,Sudan,12 to 17,3,668,1522
+2016,Sudan,18 to 59,4,1269,3431
+2016,Sudan,60 and over,5,25,6
+2016,Uganda,0 to 4,1,101,111
+2016,Uganda,5 to 11,2,154,132
+2016,Uganda,12 to 17,3,107,126
+2016,Uganda,18 to 59,4,442,760
+2016,Uganda,60 and over,5,10,27
+2017,Burundi,0 to 4,1,1156,1157
+2017,Burundi,5 to 11,2,1246,1255
+2017,Burundi,12 to 17,3,728,713
+2017,Burundi,18 to 59,4,2536,3903
+2017,Burundi,60 and over,5,80,54
+2017,DR Congo,0 to 4,1,2311,2478
+2017,DR Congo,5 to 11,2,2981,3087
+2017,DR Congo,12 to 17,3,2852,2872
+2017,DR Congo,18 to 59,4,7927,10789
+2017,DR Congo,60 and over,5,246,167
+2017,Eritrea,0 to 4,1,33,54
+2017,Eritrea,5 to 11,2,69,79
+2017,Eritrea,12 to 17,3,62,58
+2017,Eritrea,18 to 59,4,460,502
+2017,Eritrea,60 and over,5,8,16
+2017,Ethiopia,0 to 4,1,2008,2059
+2017,Ethiopia,5 to 11,2,2391,2537
+2017,Ethiopia,12 to 17,3,1846,2088
+2017,Ethiopia,18 to 59,4,6550,7902
+2017,Ethiopia,60 and over,5,255,244
+2017,Other,0 to 4,1,15,29
+2017,Other,5 to 11,2,39,22
+2017,Other,12 to 17,3,34,41
+2017,Other,18 to 59,4,90,270
+2017,Other,60 and over,5,5,0
+2017,Rwanda,0 to 4,1,72,72
+2017,Rwanda,5 to 11,2,118,113
+2017,Rwanda,12 to 17,3,94,120
+2017,Rwanda,18 to 59,4,463,547
+2017,Rwanda,60 and over,5,14,29
+2017,Somalia,0 to 4,1,20295,21369
+2017,Somalia,5 to 11,2,31960,33258
+2017,Somalia,12 to 17,3,24429,26859
+2017,Somalia,18 to 59,4,63392,53030
+2017,Somalia,60 and over,5,5035,4719
+2017,South Sudan,0 to 4,1,8578,8949
+2017,South Sudan,5 to 11,2,13985,16232
+2017,South Sudan,12 to 17,3,9717,15041
+2017,South Sudan,18 to 59,4,19707,18162
+2017,South Sudan,60 and over,5,924,317
+2017,Sudan,0 to 4,1,338,402
+2017,Sudan,5 to 11,2,677,950
+2017,Sudan,12 to 17,3,719,1491
+2017,Sudan,18 to 59,4,1490,3913
+2017,Sudan,60 and over,5,21,7
+2017,Uganda,0 to 4,1,122,140
+2017,Uganda,5 to 11,2,228,179
+2017,Uganda,12 to 17,3,178,180
+2017,Uganda,18 to 59,4,518,897
+2017,Uganda,60 and over,5,10,30
+2018,Burundi,0 to 4,1,1155,1113
+2018,Burundi,5 to 11,2,1192,1245
+2018,Burundi,12 to 17,3,739,731
+2018,Burundi,18 to 59,4,2635,4379
+2018,Burundi,60 and over,5,79,52
+2018,DR Congo,0 to 4,1,2517,2681
+2018,DR Congo,5 to 11,2,3182,3382
+2018,DR Congo,12 to 17,3,3257,3300
+2018,DR Congo,18 to 59,4,9552,12904
+2018,DR Congo,60 and over,5,314,216
+2018,Eritrea,0 to 4,1,44,69
+2018,Eritrea,5 to 11,2,100,111
+2018,Eritrea,12 to 17,3,80,77
+2018,Eritrea,18 to 59,4,652,632
+2018,Eritrea,60 and over,5,13,23
+2018,Ethiopia,0 to 4,1,1878,1961
+2018,Ethiopia,5 to 11,2,2465,2568
+2018,Ethiopia,12 to 17,3,1748,1931
+2018,Ethiopia,18 to 59,4,6701,7957
+2018,Ethiopia,60 and over,5,242,248
+2018,Other,0 to 4,1,30,39
+2018,Other,5 to 11,2,40,32
+2018,Other,12 to 17,3,37,32
+2018,Other,18 to 59,4,119,369
+2018,Other,60 and over,5,5,5
+2018,Rwanda,0 to 4,1,77,73
+2018,Rwanda,5 to 11,2,119,126
+2018,Rwanda,12 to 17,3,95,113
+2018,Rwanda,18 to 59,4,491,586
+2018,Rwanda,60 and over,5,18,42
+2018,Somalia,0 to 4,1,17565,18342
+2018,Somalia,5 to 11,2,30475,31517
+2018,Somalia,12 to 17,3,21481,23342
+2018,Somalia,18 to 59,4,58776,47018
+2018,Somalia,60 and over,5,4539,4265
+2018,South Sudan,0 to 4,1,7976,8310
+2018,South Sudan,5 to 11,2,14205,16473
+2018,South Sudan,12 to 17,3,10168,15325
+2018,South Sudan,18 to 59,4,21048,20411
+2018,South Sudan,60 and over,5,998,371
+2018,Sudan,0 to 4,1,344,394
+2018,Sudan,5 to 11,2,655,902
+2018,Sudan,12 to 17,3,721,1434
+2018,Sudan,18 to 59,4,1565,3940
+2018,Sudan,60 and over,5,24,13
+2018,Uganda,0 to 4,1,128,139
+2018,Uganda,5 to 11,2,215,175
+2018,Uganda,12 to 17,3,152,160
+2018,Uganda,18 to 59,4,533,858
+2018,Uganda,60 and over,5,13,39
+2019,Burundi,0 to 4,1,1322,1292
+2019,Burundi,5 to 11,2,1297,1314
+2019,Burundi,12 to 17,3,798,825
+2019,Burundi,18 to 59,4,2935,5181
+2019,Burundi,60 and over,5,77,57
+2019,DR Congo,0 to 4,1,2739,2876
+2019,DR Congo,5 to 11,2,3295,3579
+2019,DR Congo,12 to 17,3,3459,3361
+2019,DR Congo,18 to 59,4,10171,13462
+2019,DR Congo,60 and over,5,368,267
+2019,Eritrea,0 to 4,1,37,63
+2019,Eritrea,5 to 11,2,98,112
+2019,Eritrea,12 to 17,3,81,76
+2019,Eritrea,18 to 59,4,673,636
+2019,Eritrea,60 and over,5,15,41
+2019,Ethiopia,0 to 4,1,1882,2064
+2019,Ethiopia,5 to 11,2,2630,2703
+2019,Ethiopia,12 to 17,3,1790,1937
+2019,Ethiopia,18 to 59,4,6903,7959
+2019,Ethiopia,60 and over,5,268,280
+2019,Other,0 to 4,1,19,52
+2019,Other,5 to 11,2,57,32
+2019,Other,12 to 17,3,23,35
+2019,Other,18 to 59,4,155,401
+2019,Other,60 and over,5,0,0
+2019,Rwanda,0 to 4,1,77,78
+2019,Rwanda,5 to 11,2,125,128
+2019,Rwanda,12 to 17,3,93,107
+2019,Rwanda,18 to 59,4,486,617
+2019,Rwanda,60 and over,5,25,52
+2019,Somalia,0 to 4,1,18986,19963
+2019,Somalia,5 to 11,2,31142,32158
+2019,Somalia,12 to 17,3,22279,23933
+2019,Somalia,18 to 59,4,58759,47468
+2019,Somalia,60 and over,5,4932,4645
+2019,South Sudan,0 to 4,1,7705,7989
+2019,South Sudan,5 to 11,2,14456,16388
+2019,South Sudan,12 to 17,3,10940,15910
+2019,South Sudan,18 to 59,4,23193,23356
+2019,South Sudan,60 and over,5,1202,414
+2019,Sudan,0 to 4,1,320,358
+2019,Sudan,5 to 11,2,605,774
+2019,Sudan,12 to 17,3,725,1310
+2019,Sudan,18 to 59,4,1697,4093
+2019,Sudan,60 and over,5,28,16
+2019,Uganda,0 to 4,1,132,124
+2019,Uganda,5 to 11,2,203,186
+2019,Uganda,12 to 17,3,149,137
+2019,Uganda,18 to 59,4,566,940
+2019,Uganda,60 and over,5,19,43
+2020,Burundi,0 to 4,1,1299,1301
+2020,Burundi,5 to 11,2,1442,1458
+2020,Burundi,12 to 17,3,873,922
+2020,Burundi,18 to 59,4,3202,5862
+2020,Burundi,60 and over,5,87,74
+2020,DR Congo,0 to 4,1,2583,2693
+2020,DR Congo,5 to 11,2,3553,3816
+2020,DR Congo,12 to 17,3,3351,3290
+2020,DR Congo,18 to 59,4,10938,14325
+2020,DR Congo,60 and over,5,410,307
+2020,Eritrea,0 to 4,1,28,36
+2020,Eritrea,5 to 11,2,95,133
+2020,Eritrea,12 to 17,3,90,66
+2020,Eritrea,18 to 59,4,709,675
+2020,Eritrea,60 and over,5,22,41
+2020,Ethiopia,0 to 4,1,1682,1838
+2020,Ethiopia,5 to 11,2,2794,2885
+2020,Ethiopia,12 to 17,3,1905,2009
+2020,Ethiopia,18 to 59,4,7183,8333
+2020,Ethiopia,60 and over,5,283,292
+2020,Other,0 to 4,1,24,22
+2020,Other,5 to 11,2,60,75
+2020,Other,12 to 17,3,41,43
+2020,Other,18 to 59,4,192,426
+2020,Other,60 and over,5,0,0
+2020,Rwanda,0 to 4,1,64,77
+2020,Rwanda,5 to 11,2,142,132
+2020,Rwanda,12 to 17,3,93,108
+2020,Rwanda,18 to 59,4,525,640
+2020,Rwanda,60 and over,5,25,65
+2020,Somalia,0 to 4,1,18177,19094
+2020,Somalia,5 to 11,2,31812,33003
+2020,Somalia,12 to 17,3,23739,25286
+2020,Somalia,18 to 59,4,61022,50001
+2020,Somalia,60 and over,5,5336,5020
+2020,South Sudan,0 to 4,1,6752,7076
+2020,South Sudan,5 to 11,2,14843,16579
+2020,South Sudan,12 to 17,3,11418,16387
+2020,South Sudan,18 to 59,4,24139,25144
+2020,South Sudan,60 and over,5,1223,407
+2020,Sudan,0 to 4,1,300,309
+2020,Sudan,5 to 11,2,595,781
+2020,Sudan,12 to 17,3,764,1306
+2020,Sudan,18 to 59,4,1765,4236
+2020,Sudan,60 and over,5,33,20
+2020,Uganda,0 to 4,1,123,121
+2020,Uganda,5 to 11,2,231,187
+2020,Uganda,12 to 17,3,155,151
+2020,Uganda,18 to 59,4,592,1002
+2020,Uganda,60 and over,5,19,45
+2021,Burundi,0 to 4,1,1750,1707
+2021,Burundi,5 to 11,2,1626,1756
+2021,Burundi,12 to 17,3,1027,1028
+2021,Burundi,18 to 59,4,3710,6371
+2021,Burundi,60 and over,5,98,80
+2021,DR Congo,0 to 4,1,2844,2987
+2021,DR Congo,5 to 11,2,3846,4160
+2021,DR Congo,12 to 17,3,3328,3283
+2021,DR Congo,18 to 59,4,11858,15206
+2021,DR Congo,60 and over,5,446,326
+2021,Eritrea,0 to 4,1,29,48
+2021,Eritrea,5 to 11,2,92,143
+2021,Eritrea,12 to 17,3,112,94
+2021,Eritrea,18 to 59,4,845,768
+2021,Eritrea,60 and over,5,23,46
+2021,Ethiopia,0 to 4,1,1708,1877
+2021,Ethiopia,5 to 11,2,2812,2940
+2021,Ethiopia,12 to 17,3,1888,1969
+2021,Ethiopia,18 to 59,4,7670,8912
+2021,Ethiopia,60 and over,5,289,302
+2021,Other,0 to 4,1,18,10
+2021,Other,5 to 11,2,58,96
+2021,Other,12 to 17,3,69,61
+2021,Other,18 to 59,4,212,461
+2021,Other,60 and over,5,0,0
+2021,Rwanda,0 to 4,1,82,78
+2021,Rwanda,5 to 11,2,148,146
+2021,Rwanda,12 to 17,3,106,125
+2021,Rwanda,18 to 59,4,556,655
+2021,Rwanda,60 and over,5,32,61
+2021,Somalia,0 to 4,1,22035,23134
+2021,Somalia,5 to 11,2,31805,33096
+2021,Somalia,12 to 17,3,24245,25731
+2021,Somalia,18 to 59,4,64296,53387
+2021,Somalia,60 and over,5,5653,5273
+2021,South Sudan,0 to 4,1,7892,8396
+2021,South Sudan,5 to 11,2,15450,17136
+2021,South Sudan,12 to 17,3,12309,17693
+2021,South Sudan,18 to 59,4,26542,28152
+2021,South Sudan,60 and over,5,1327,454
+2021,Sudan,0 to 4,1,338,326
+2021,Sudan,5 to 11,2,575,736
+2021,Sudan,12 to 17,3,722,1206
+2021,Sudan,18 to 59,4,1885,4136
+2021,Sudan,60 and over,5,31,24
+2021,Uganda,0 to 4,1,143,169
+2021,Uganda,5 to 11,2,245,220
+2021,Uganda,12 to 17,3,211,205
+2021,Uganda,18 to 59,4,714,1115
+2021,Uganda,60 and over,5,16,48
+2022,Burundi,0 to 4,1,2245,2268
+2022,Burundi,5 to 11,2,2101,2227
+2022,Burundi,12 to 17,3,1286,1250
+2022,Burundi,18 to 59,4,4759,8224
+2022,Burundi,60 and over,5,128,103
+2022,DR Congo,0 to 4,1,3352,3587
+2022,DR Congo,5 to 11,2,4468,4678
+2022,DR Congo,12 to 17,3,3546,3548
+2022,DR Congo,18 to 59,4,13201,16664
+2022,DR Congo,60 and over,5,527,409
+2022,Eritrea,0 to 4,1,51,64
+2022,Eritrea,5 to 11,2,117,134
+2022,Eritrea,12 to 17,3,105,122
+2022,Eritrea,18 to 59,4,1017,901
+2022,Eritrea,60 and over,5,32,56
+2022,Ethiopia,0 to 4,1,1624,1768
+2022,Ethiopia,5 to 11,2,2955,3110
+2022,Ethiopia,12 to 17,3,2057,2161
+2022,Ethiopia,18 to 59,4,8469,9960
+2022,Ethiopia,60 and over,5,297,336
+2022,Other,0 to 4,1,28,20
+2022,Other,5 to 11,2,61,83
+2022,Other,12 to 17,3,47,55
+2022,Other,18 to 59,4,246,483
+2022,Other,60 and over,5,10,10
+2022,Rwanda,0 to 4,1,90,88
+2022,Rwanda,5 to 11,2,175,169
+2022,Rwanda,12 to 17,3,133,146
+2022,Rwanda,18 to 59,4,653,742
+2022,Rwanda,60 and over,5,36,72
+2022,Somalia,0 to 4,1,18088,18967
+2022,Somalia,5 to 11,2,32108,33484
+2022,Somalia,12 to 17,3,25134,26511
+2022,Somalia,18 to 59,4,67029,56056
+2022,Somalia,60 and over,5,5894,5377
+2022,South Sudan,0 to 4,1,9219,9843
+2022,South Sudan,5 to 11,2,16779,18987
+2022,South Sudan,12 to 17,3,13636,19725
+2022,South Sudan,18 to 59,4,30079,33056
+2022,South Sudan,60 and over,5,1535,524
+2022,Sudan,0 to 4,1,338,353
+2022,Sudan,5 to 11,2,564,708
+2022,Sudan,12 to 17,3,695,1157
+2022,Sudan,18 to 59,4,2088,4473
+2022,Sudan,60 and over,5,34,30
+2022,Uganda,0 to 4,1,211,227
+2022,Uganda,5 to 11,2,299,279
+2022,Uganda,12 to 17,3,257,231
+2022,Uganda,18 to 59,4,845,1340
+2022,Uganda,60 and over,5,17,53
+2023,Burundi,0 to 4,1,2792,2869
+2023,Burundi,5 to 11,2,2838,2873
+2023,Burundi,12 to 17,3,1643,1630
+2023,Burundi,18 to 59,4,6030,10150
+2023,Burundi,60 and over,5,207,167
+2023,DR Congo,0 to 4,1,3790,3962
+2023,DR Congo,5 to 11,2,4797,5003
+2023,DR Congo,12 to 17,3,3785,3763
+2023,DR Congo,18 to 59,4,14204,17535
+2023,DR Congo,60 and over,5,902,835
+2023,Eritrea,0 to 4,1,76,89
+2023,Eritrea,5 to 11,2,111,164
+2023,Eritrea,12 to 17,3,134,161
+2023,Eritrea,18 to 59,4,1290,1113
+2023,Eritrea,60 and over,5,41,80
+2023,Ethiopia,0 to 4,1,1620,1734
+2023,Ethiopia,5 to 11,2,3142,3404
+2023,Ethiopia,12 to 17,3,2302,2356
+2023,Ethiopia,18 to 59,4,9880,11592
+2023,Ethiopia,60 and over,5,505,549
+2023,Other,0 to 4,1,61,12
+2023,Other,5 to 11,2,79,86
+2023,Other,12 to 17,3,49,82
+2023,Other,18 to 59,4,289,514
+2023,Other,60 and over,5,10,11
+2023,Rwanda,0 to 4,1,130,132
+2023,Rwanda,5 to 11,2,210,206
+2023,Rwanda,12 to 17,3,176,174
+2023,Rwanda,18 to 59,4,780,854
+2023,Rwanda,60 and over,5,57,123
+2023,Somalia,0 to 4,1,21824,22540
+2023,Somalia,5 to 11,2,43367,45770
+2023,Somalia,12 to 17,3,30278,32309
+2023,Somalia,18 to 59,4,87412,72831
+2023,Somalia,60 and over,5,8262,7326
+2023,South Sudan,0 to 4,1,10679,11270
+2023,South Sudan,5 to 11,2,18869,21528
+2023,South Sudan,12 to 17,3,14884,21839
+2023,South Sudan,18 to 59,4,33631,36205
+2023,South Sudan,60 and over,5,1803,693
+2023,Sudan,0 to 4,1,352,352
+2023,Sudan,5 to 11,2,568,725
+2023,Sudan,12 to 17,3,734,1156
+2023,Sudan,18 to 59,4,2233,4379
+2023,Sudan,60 and over,5,42,38
+2023,Uganda,0 to 4,1,179,208
+2023,Uganda,5 to 11,2,327,318
+2023,Uganda,12 to 17,3,255,254
+2023,Uganda,18 to 59,4,860,1305
+2023,Uganda,60 and over,5,26,57
+2024,Burundi,0 to 4,1,2649,2750
+2024,Burundi,5 to 11,2,2913,2915
+2024,Burundi,12 to 17,3,1653,1657
+2024,Burundi,18 to 59,4,6321,11189
+2024,Burundi,60 and over,5,184,149
+2024,DR Congo,0 to 4,1,3686,3882
+2024,DR Congo,5 to 11,2,5777,5934
+2024,DR Congo,12 to 17,3,3906,3900
+2024,DR Congo,18 to 59,4,15685,19079
+2024,DR Congo,60 and over,5,735,619
+2024,Eritrea,0 to 4,1,67,81
+2024,Eritrea,5 to 11,2,155,229
+2024,Eritrea,12 to 17,3,164,183
+2024,Eritrea,18 to 59,4,1554,1371
+2024,Eritrea,60 and over,5,41,78
+2024,Ethiopia,0 to 4,1,1663,1780
+2024,Ethiopia,5 to 11,2,3446,3787
+2024,Ethiopia,12 to 17,3,2601,2746
+2024,Ethiopia,18 to 59,4,11419,13877
+2024,Ethiopia,60 and over,5,441,467
+2024,Other,0 to 4,1,35,20
+2024,Other,5 to 11,2,88,121
+2024,Other,12 to 17,3,102,71
+2024,Other,18 to 59,4,373,685
+2024,Other,60 and over,5,10,21
+2024,Rwanda,0 to 4,1,126,113
+2024,Rwanda,5 to 11,2,243,229
+2024,Rwanda,12 to 17,3,177,188
+2024,Rwanda,18 to 59,4,830,933
+2024,Rwanda,60 and over,5,58,127
+2024,Somalia,0 to 4,1,36271,37069
+2024,Somalia,5 to 11,2,52833,56315
+2024,Somalia,12 to 17,3,37699,40513
+2024,Somalia,18 to 59,4,104214,86597
+2024,Somalia,60 and over,5,9146,7850
+2024,South Sudan,0 to 4,1,11654,12403
+2024,South Sudan,5 to 11,2,21190,24180
+2024,South Sudan,12 to 17,3,16703,24107
+2024,South Sudan,18 to 59,4,38099,41975
+2024,South Sudan,60 and over,5,1958,641
+2024,Sudan,0 to 4,1,402,472
+2024,Sudan,5 to 11,2,689,836
+2024,Sudan,12 to 17,3,827,1246
+2024,Sudan,18 to 59,4,2575,4979
+2024,Sudan,60 and over,5,82,61
+2024,Uganda,0 to 4,1,182,212
+2024,Uganda,5 to 11,2,368,359
+2024,Uganda,12 to 17,3,265,269
+2024,Uganda,18 to 59,4,930,1372
+2024,Uganda,60 and over,5,21,57
+2025,Burundi,0 to 4,1,2597,2663
+2025,Burundi,5 to 11,2,3069,3058
+2025,Burundi,12 to 17,3,1664,1743
+2025,Burundi,18 to 59,4,6896,12544
+2025,Burundi,60 and over,5,191,160
+2025,DR Congo,0 to 4,1,4020,4191
+2025,DR Congo,5 to 11,2,5957,6179
+2025,DR Congo,12 to 17,3,4124,4026
+2025,DR Congo,18 to 59,4,16243,19907
+2025,DR Congo,60 and over,5,761,635
+2025,Eritrea,0 to 4,1,174,207
+2025,Eritrea,5 to 11,2,271,381
+2025,Eritrea,12 to 17,3,459,603
+2025,Eritrea,18 to 59,4,3072,2544
+2025,Eritrea,60 and over,5,33,95
+2025,Ethiopia,0 to 4,1,1610,1667
+2025,Ethiopia,5 to 11,2,3343,3643
+2025,Ethiopia,12 to 17,3,2524,2685
+2025,Ethiopia,18 to 59,4,11844,14650
+2025,Ethiopia,60 and over,5,460,471
+2025,Other,0 to 4,1,40,17
+2025,Other,5 to 11,2,96,116
+2025,Other,12 to 17,3,98,107
+2025,Other,18 to 59,4,409,757
+2025,Other,60 and over,5,20,26
+2025,Rwanda,0 to 4,1,111,104
+2025,Rwanda,5 to 11,2,239,222
+2025,Rwanda,12 to 17,3,195,203
+2025,Rwanda,18 to 59,4,850,974
+2025,Rwanda,60 and over,5,54,119
+2025,Somalia,0 to 4,1,30427,31281
+2025,Somalia,5 to 11,2,54200,56626
+2025,Somalia,12 to 17,3,34795,37665
+2025,Somalia,18 to 59,4,105786,89537
+2025,Somalia,60 and over,5,10208,8606
+2025,South Sudan,0 to 4,1,10896,11459
+2025,South Sudan,5 to 11,2,21962,24836
+2025,South Sudan,12 to 17,3,18106,24847
+2025,South Sudan,18 to 59,4,41188,46677
+2025,South Sudan,60 and over,5,2167,725
+2025,Sudan,0 to 4,1,429,546
+2025,Sudan,5 to 11,2,826,954
+2025,Sudan,12 to 17,3,869,1351
+2025,Sudan,18 to 59,4,2833,5366
+2025,Sudan,60 and over,5,111,64
+2025,Uganda,0 to 4,1,154,207
+2025,Uganda,5 to 11,2,398,378
+2025,Uganda,12 to 17,3,279,278
+2025,Uganda,18 to 59,4,1025,1503
+2025,Uganda,60 and over,5,21,64

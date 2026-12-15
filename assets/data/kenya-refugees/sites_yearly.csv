@@ -1,0 +1,290 @@
+year,operation,site,people,children,asylum_seekers
+2001,Dadaab,Dagahaley,36438,18935,
+2001,Dadaab,Hagadera,48290,24385,
+2001,Dadaab,Ifo,49268,23998,
+2001,Kakuma,Kakuma camp,84551,43679,
+2001,Not located,Dispersed in the country,12596,0,12596
+2001,Urban and elsewhere,Nairobi,20674,8820,
+2002,Dadaab,Dagahaley,33922,17871,
+2002,Dadaab,Hagadera,51809,26731,
+2002,Dadaab,Ifo,50716,25489,
+2002,Kakuma,Kakuma camp,82214,42396,
+2002,Not located,Dispersed in the country,2433,0,2418
+2002,Urban and elsewhere,Nairobi,14995,6244,
+2003,Dadaab,Dagahaley,33115,17042,
+2003,Dadaab,Hagadera,50286,24941,
+2003,Dadaab,Ifo,50734,24607,33
+2003,Kakuma,Kakuma camp,88918,44279,200
+2003,Not located,Dispersed in the country,568,0,568
+2003,Urban and elsewhere,Nairobi,17903,6958,3214
+2004,Dadaab,"Dadaab, camp not given",4705,2276,4705
+2004,Dadaab,Dagahaley,34504,17269,
+2004,Dadaab,Hagadera,51928,25172,
+2004,Dadaab,Ifo,52186,24783,
+2004,Kakuma,Kakuma camp,87678,43879,1462
+2004,Not located,Dispersed in the country,797,0,797
+2004,Urban and elsewhere,Nairobi,17504,13338,2505
+2005,Dadaab,"Dadaab, camp not given",12543,6015,12543
+2005,Dadaab,Dagahaley,32626,16281,
+2005,Dadaab,Hagadera,46304,21027,
+2005,Dadaab,Ifo,48452,23288,
+2005,Kakuma,Kakuma camp,94666,46097,2783
+2005,Not located,Dispersed in the country,79,0,79
+2005,Urban and elsewhere,Nairobi,33044,10282,1041
+2006,Dadaab,"Dadaab, camp not given",12715,5899,12715
+2006,Dadaab,Dagahaley,39524,19561,
+2006,Dadaab,Hagadera,59185,27123,
+2006,Dadaab,Ifo,54157,25649,
+2006,Kakuma,Kakuma camp,90460,43216,2796
+2006,Urban and elsewhere,Nairobi,34996,10737,2997
+2007,Dadaab,"Dadaab, camp not given",2043,821,2043
+2007,Dadaab,Dagahaley,39625,19614,
+2007,Dadaab,Hagadera,70412,32232,
+2007,Dadaab,Ifo,61831,28644,
+2007,Kakuma,Kakuma camp,62503,28193,1950
+2007,Urban and elsewhere,Nairobi,35077,11023,1769
+2008,Dadaab,"Dadaab, camp not given",4325,2105,4325
+2008,Dadaab,Dagahaley,65579,34857,
+2008,Dadaab,Hagadera,90400,43817,
+2008,Dadaab,Ifo,79468,38523,
+2008,Kakuma,Kakuma camp,53066,23956,2164
+2008,Urban and elsewhere,Nairobi,36522,11821,2273
+2009,Dadaab,"Dadaab, camp not given",10658,5019,10658
+2009,Dadaab,Dagahaley,93181,51666,
+2009,Dadaab,Hagadera,83518,41237,
+2009,Dadaab,Ifo,79425,41434,
+2009,Kakuma,Kakuma camp,64788,32355,3491
+2009,Urban and elsewhere,Nairobi,46307,14828,4812
+2010,Dadaab,"Dadaab, camp not given",10472,5105,10472
+2010,Dadaab,Dagahaley,93472,54360,
+2010,Dadaab,Hagadera,101507,52801,
+2010,Dadaab,Ifo,97610,51913,
+2010,Kakuma,Kakuma camp,81202,41002,11384
+2010,Urban and elsewhere,Nairobi,46585,13518,6101
+2011,Dadaab,"Dadaab, camp not given",8932,4388,8932
+2011,Dadaab,Dagahaley,122214,71186,
+2011,Dadaab,Hagadera,137528,72426,
+2011,Dadaab,Ifo,118971,62796,
+2011,Dadaab,Ifo 2,64945,41733,
+2011,Dadaab,Kambioos,10833,7222,
+2011,Kakuma,Kakuma camp,85860,45216,17912
+2011,Urban and elsewhere,Nairobi,52467,16252,8424
+2012,Dadaab,Dagahaley,121127,71970,1111
+2012,Dadaab,Hagadera,139482,74617,1381
+2012,Dadaab,Ifo,98291,57059,1921
+2012,Dadaab,Ifo 2,69269,45366,370
+2012,Dadaab,Kambioos,18126,11991,85
+2012,Kakuma,Kakuma camp,107192,60012,30235
+2012,Not located,Dispersed in the country,10,0,10
+2012,Urban and elsewhere,Nairobi,53364,18134,6827
+2013,Dadaab,Dagahaley,105152,64571,590
+2013,Dadaab,Hagadera,115370,64187,644
+2013,Dadaab,Ifo,101262,57686,1503
+2013,Dadaab,Ifo 2,66014,44001,321
+2013,Dadaab,Kambioos,20482,13880,47
+2013,Kakuma,Kakuma camp,128544,69353,44526
+2013,Urban and elsewhere,Nairobi,50382,16941,4640
+2014,Dadaab,Dagahaley,89149,54105,661
+2014,Dadaab,Hagadera,107678,60980,713
+2014,Dadaab,Ifo,85443,48850,1695
+2014,Dadaab,Ifo 2,52648,34976,339
+2014,Dadaab,Kambioos,21092,14267,57
+2014,Kakuma,Kakuma camp,178082,98852,24122
+2014,Urban and elsewhere,Nairobi,51253,16896,6407
+2015,Dadaab,Dagahaley,87225,52900,591
+2015,Dadaab,Hagadera,106000,59814,633
+2015,Dadaab,Ifo,84086,47923,1409
+2015,Dadaab,Ifo 2,50625,33871,155
+2015,Dadaab,Kambioos,20041,13439,255
+2015,Kakuma,Kakuma camp,184545,101469,22819
+2015,Urban and elsewhere,Nairobi,61338,22204,14091
+2016,Dadaab,Dagahaley,71647,43345,486
+2016,Dadaab,Hagadera,84717,48833,630
+2016,Dadaab,Ifo,70086,40309,1194
+2016,Dadaab,Ifo 2,35043,23434,159
+2016,Dadaab,Kambioos,11258,7525,94
+2016,Kakuma,Kakuma camp,154949,96211,17165
+2016,Urban and elsewhere,Nairobi,67145,24791,24020
+2017,Dadaab,Dagahaley,68334,39729,377
+2017,Dadaab,Hagadera,83352,45589,381
+2017,Dadaab,Ifo,64184,35396,663
+2017,Dadaab,Ifo 2,22262,14294,167
+2017,Kakuma,Kakuma camp,185164,112075,25833
+2017,Urban and elsewhere,Nairobi,65098,26082,29078
+2018,Dadaab,Dagahaley,69288,40758,375
+2018,Dadaab,Hagadera,73849,41259,319
+2018,Dadaab,Ifo,65491,37362,593
+2018,Kakuma,Kakuma camp,187242,111113,21517
+2018,Not located,Dispersed in the country,119,0,
+2018,Urban and elsewhere,Nairobi,75712,28445,27654
+2019,Dadaab,Dagahaley,72420,43067,534
+2019,Dadaab,Hagadera,76187,42739,374
+2019,Dadaab,Ifo,68544,39818,747
+2019,Kakuma,Kakuma camp,191780,110175,23118
+2019,Not located,Dispersed in the country,3015,951,646
+2019,Not located,"Rift Valley, Central and Western provinces",4510,2548,79
+2019,Urban and elsewhere,Nairobi,73272,28030,25331
+2020,Dadaab,Dagahaley,74502,43718,538
+2020,Dadaab,Hagadera,78766,43751,380
+2020,Dadaab,Ifo,70148,40241,712
+2020,Kakuma,Kakuma camp,198446,111788,23560
+2020,Not located,Dispersed in the country,32304,11424,22184
+2020,Not located,"Rift Valley, Central and Western provinces",8028,3553,337
+2020,Urban and elsewhere,Nairobi,42638,15737,4205
+2021,Dadaab,Dagahaley,79429,46728,487
+2021,Dadaab,Hagadera,83481,47016,364
+2021,Dadaab,Ifo,73342,41872,659
+2021,Kakuma,Kakuma camp,173741,93901,24619
+2021,Kakuma,Kalobeyei settlement,43470,28164,4234
+2021,Not located,Dispersed in the country,13969,6034,6837
+2021,Out of camp in Garissa and Turkana,"Garissa county, out of camp",26815,7730,17607
+2021,Out of camp in Garissa and Turkana,"Turkana county, out of camp",2665,1309,156
+2021,Urban and elsewhere,Nairobi,43137,15315,4038
+2022,Dadaab,Dagahaley,78452,44710,432
+2022,Dadaab,Hagadera,82681,44950,365
+2022,Dadaab,Ifo,72522,40086,629
+2022,Kakuma,Kakuma camp,197475,105237,30560
+2022,Kakuma,Kalobeyei settlement,48795,31254,4315
+2022,Not located,Dispersed in the country,3566,2214,1076
+2022,Out of camp in Garissa and Turkana,"Garissa county, out of camp",5431,2464,5268
+2022,Out of camp in Garissa and Turkana,"Turkana county, out of camp",25122,6097,20970
+2022,Urban and elsewhere,Bungoma county,199,124,5
+2022,Urban and elsewhere,Kajiado county,3573,1273,217
+2022,Urban and elsewhere,Kakamega county,17,17,
+2022,Urban and elsewhere,Kiambu county,333,97,81
+2022,Urban and elsewhere,Kilifi county,348,38,56
+2022,Urban and elsewhere,Kirinyaga county,15,5,5
+2022,Urban and elsewhere,Kisii county,5,0,
+2022,Urban and elsewhere,Kisumu county,11,0,
+2022,Urban and elsewhere,Kitui county,5,0,
+2022,Urban and elsewhere,Kwale county,34,18,
+2022,Urban and elsewhere,Laikipia county,6,6,
+2022,Urban and elsewhere,Lamu county,28,0,
+2022,Urban and elsewhere,Machakos county,103,41,25
+2022,Urban and elsewhere,Meru county,5,0,
+2022,Urban and elsewhere,Mombasa county,5263,1472,744
+2022,Urban and elsewhere,Murang'a county,80,35,
+2022,Urban and elsewhere,Nairobi,44728,15502,4096
+2022,Urban and elsewhere,Nakuru county,2138,955,8
+2022,Urban and elsewhere,Nandi county,6,6,
+2022,Urban and elsewhere,Narok county,5,0,
+2022,Urban and elsewhere,Nyandarua county,5,5,
+2022,Urban and elsewhere,Nyeri county,14,5,
+2022,Urban and elsewhere,Taita Taveta county,5,0,
+2022,Urban and elsewhere,Tana River county,14,9,9
+2022,Urban and elsewhere,Trans Nzoia county,257,127,5
+2022,Urban and elsewhere,Uasin Gishu county,2211,950,145
+2022,Urban and elsewhere,Wajir county,5,5,
+2022,Urban and elsewhere,West Pokot county,27,17,
+2023,Dadaab,Dagahaley,84587,44398,2660
+2023,Dadaab,Hagadera,86549,42808,1664
+2023,Dadaab,Ifo,82378,41265,4036
+2023,Dadaab,Ifo 2,67059,46260,64942
+2023,Kakuma,Kakuma camp,203876,108918,29939
+2023,Kakuma,Kalobeyei settlement,66034,42667,11932
+2023,Not located,Dispersed in the country,3927,2401,1232
+2023,Out of camp in Garissa and Turkana,"Garissa county, out of camp",5443,2094,5267
+2023,Out of camp in Garissa and Turkana,"Turkana county, out of camp",30282,6503,25234
+2023,Urban and elsewhere,Bungoma county,92,42,5
+2023,Urban and elsewhere,Elgeyo-Marakwet county,5,5,5
+2023,Urban and elsewhere,Kajiado county,3895,1400,248
+2023,Urban and elsewhere,Kiambu county,371,102,80
+2023,Urban and elsewhere,Kilifi county,373,29,56
+2023,Urban and elsewhere,Kirinyaga county,15,5,5
+2023,Urban and elsewhere,Kisii county,5,0,
+2023,Urban and elsewhere,Kisumu county,12,5,
+2023,Urban and elsewhere,Kitui county,10,0,
+2023,Urban and elsewhere,Kwale county,36,18,
+2023,Urban and elsewhere,Laikipia county,6,0,
+2023,Urban and elsewhere,Lamu county,69,6,6
+2023,Urban and elsewhere,Machakos county,122,48,30
+2023,Urban and elsewhere,Marsabit county,5,0,
+2023,Urban and elsewhere,Meru county,5,0,
+2023,Urban and elsewhere,Mombasa county,5508,1348,774
+2023,Urban and elsewhere,Murang'a county,84,23,5
+2023,Urban and elsewhere,Nairobi,47010,15120,4624
+2023,Urban and elsewhere,Nakuru county,1999,721,8
+2023,Urban and elsewhere,Nandi county,5,5,
+2023,Urban and elsewhere,Narok county,5,0,
+2023,Urban and elsewhere,Nyandarua county,5,5,
+2023,Urban and elsewhere,Nyeri county,18,10,5
+2023,Urban and elsewhere,Taita Taveta county,10,0,
+2023,Urban and elsewhere,Tana River county,14,9,9
+2023,Urban and elsewhere,Trans Nzoia county,200,89,5
+2023,Urban and elsewhere,Uasin Gishu county,1817,711,171
+2023,Urban and elsewhere,Wajir county,5,5,
+2023,Urban and elsewhere,West Pokot county,5,0,
+2024,Dadaab,Dagahaley,104046,56815,13627
+2024,Dadaab,Hagadera,138787,78979,43992
+2024,Dadaab,Ifo,92697,48135,7156
+2024,Dadaab,Ifo 2,80880,56993,73541
+2024,Kakuma,Kakuma camp,218667,114344,26114
+2024,Kakuma,Kalobeyei settlement,77206,49373,13308
+2024,Not located,Dispersed in the country,4362,2838,1451
+2024,Out of camp in Garissa and Turkana,"Garissa county, out of camp",5403,1867,5201
+2024,Out of camp in Garissa and Turkana,"Turkana county, out of camp",32068,6412,26994
+2024,Urban and elsewhere,Bungoma county,122,66,
+2024,Urban and elsewhere,Elgeyo-Marakwet county,5,5,5
+2024,Urban and elsewhere,Kajiado county,4437,1607,469
+2024,Urban and elsewhere,Kakamega county,6,6,
+2024,Urban and elsewhere,Kiambu county,464,138,92
+2024,Urban and elsewhere,Kilifi county,425,34,50
+2024,Urban and elsewhere,Kirinyaga county,15,0,5
+2024,Urban and elsewhere,Kisii county,5,0,
+2024,Urban and elsewhere,Kisumu county,17,5,
+2024,Urban and elsewhere,Kitui county,10,0,
+2024,Urban and elsewhere,Kwale county,59,21,5
+2024,Urban and elsewhere,Laikipia county,6,0,
+2024,Urban and elsewhere,Lamu county,225,0,5
+2024,Urban and elsewhere,Machakos county,139,51,36
+2024,Urban and elsewhere,Meru county,5,0,
+2024,Urban and elsewhere,Mombasa county,5872,1330,730
+2024,Urban and elsewhere,Murang'a county,78,24,5
+2024,Urban and elsewhere,Nairobi,53840,16631,6706
+2024,Urban and elsewhere,Nakuru county,1927,596,10
+2024,Urban and elsewhere,Nyandarua county,5,5,
+2024,Urban and elsewhere,Nyeri county,18,10,5
+2024,Urban and elsewhere,Taita Taveta county,13,0,
+2024,Urban and elsewhere,Tana River county,14,9,9
+2024,Urban and elsewhere,Trans Nzoia county,218,89,5
+2024,Urban and elsewhere,Uasin Gishu county,1842,707,126
+2024,Urban and elsewhere,Wajir county,5,0,
+2024,Urban and elsewhere,West Pokot county,16,11,
+2025,Dadaab,Dagahaley,102048,52983,14457
+2025,Dadaab,Hagadera,134940,72961,42734
+2025,Dadaab,Ifo,90048,44593,7921
+2025,Dadaab,Ifo 2,79695,54587,68761
+2025,Kakuma,Kakuma camp,225702,113768,24656
+2025,Kakuma,Kalobeyei settlement,82632,51816,12648
+2025,Not located,Dispersed in the country,3192,1893,1058
+2025,Out of camp in Garissa and Turkana,"Garissa county, out of camp",5360,1857,5136
+2025,Out of camp in Garissa and Turkana,"Turkana county, out of camp",39504,8766,33367
+2025,Urban and elsewhere,Bungoma county,152,88,5
+2025,Urban and elsewhere,Elgeyo-Marakwet county,5,5,5
+2025,Urban and elsewhere,Kajiado county,4695,1808,463
+2025,Urban and elsewhere,Kakamega county,6,6,
+2025,Urban and elsewhere,Kiambu county,528,141,101
+2025,Urban and elsewhere,Kilifi county,434,36,38
+2025,Urban and elsewhere,Kirinyaga county,10,0,
+2025,Urban and elsewhere,Kisii county,5,0,
+2025,Urban and elsewhere,Kisumu county,12,5,
+2025,Urban and elsewhere,Kitui county,10,0,
+2025,Urban and elsewhere,Kwale county,59,21,5
+2025,Urban and elsewhere,Laikipia county,6,0,
+2025,Urban and elsewhere,Lamu county,228,0,5
+2025,Urban and elsewhere,Machakos county,128,48,29
+2025,Urban and elsewhere,Marsabit county,5,0,
+2025,Urban and elsewhere,Meru county,10,5,5
+2025,Urban and elsewhere,Mombasa county,5999,1382,639
+2025,Urban and elsewhere,Murang'a county,75,30,5
+2025,Urban and elsewhere,Nairobi,55982,17863,6259
+2025,Urban and elsewhere,Nakuru county,1791,529,10
+2025,Urban and elsewhere,Nandi county,23,18,
+2025,Urban and elsewhere,Nyandarua county,5,5,
+2025,Urban and elsewhere,Nyeri county,19,10,
+2025,Urban and elsewhere,Taita Taveta county,24,5,10
+2025,Urban and elsewhere,Tana River county,5,0,
+2025,Urban and elsewhere,Trans Nzoia county,413,173,173
+2025,Urban and elsewhere,Uasin Gishu county,1987,754,156
+2025,Urban and elsewhere,Wajir county,5,0,
+2025,Urban and elsewhere,West Pokot county,29,19,

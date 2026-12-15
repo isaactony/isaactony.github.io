@@ -1,0 +1,361 @@
+month,operation,origin,people
+2026-01-01,Dadaab,Burundi,0
+2026-01-01,Dadaab,DR Congo,0
+2026-01-01,Dadaab,Eritrea,0
+2026-01-01,Dadaab,Ethiopia,0
+2026-01-01,Dadaab,Other,0
+2026-01-01,Dadaab,Rwanda,0
+2026-01-01,Dadaab,Somalia,0
+2026-01-01,Dadaab,South Sudan,0
+2026-01-01,Dadaab,Sudan,0
+2026-01-01,Dadaab,Uganda,0
+2026-01-01,Kakuma,Burundi,13
+2026-01-01,Kakuma,DR Congo,36
+2026-01-01,Kakuma,Eritrea,0
+2026-01-01,Kakuma,Ethiopia,0
+2026-01-01,Kakuma,Other,0
+2026-01-01,Kakuma,Rwanda,0
+2026-01-01,Kakuma,Somalia,19
+2026-01-01,Kakuma,South Sudan,151
+2026-01-01,Kakuma,Sudan,16
+2026-01-01,Kakuma,Uganda,7
+2026-01-01,Urban,Burundi,0
+2026-01-01,Urban,DR Congo,0
+2026-01-01,Urban,Eritrea,0
+2026-01-01,Urban,Ethiopia,0
+2026-01-01,Urban,Other,0
+2026-01-01,Urban,Rwanda,0
+2026-01-01,Urban,Somalia,0
+2026-01-01,Urban,South Sudan,0
+2026-01-01,Urban,Sudan,0
+2026-01-01,Urban,Uganda,0
+2026-02-01,Dadaab,Burundi,0
+2026-02-01,Dadaab,DR Congo,0
+2026-02-01,Dadaab,Eritrea,0
+2026-02-01,Dadaab,Ethiopia,0
+2026-02-01,Dadaab,Other,0
+2026-02-01,Dadaab,Rwanda,0
+2026-02-01,Dadaab,Somalia,9
+2026-02-01,Dadaab,South Sudan,0
+2026-02-01,Dadaab,Sudan,0
+2026-02-01,Dadaab,Uganda,0
+2026-02-01,Kakuma,Burundi,53
+2026-02-01,Kakuma,DR Congo,61
+2026-02-01,Kakuma,Eritrea,0
+2026-02-01,Kakuma,Ethiopia,3
+2026-02-01,Kakuma,Other,0
+2026-02-01,Kakuma,Rwanda,1
+2026-02-01,Kakuma,Somalia,29
+2026-02-01,Kakuma,South Sudan,419
+2026-02-01,Kakuma,Sudan,62
+2026-02-01,Kakuma,Uganda,2
+2026-02-01,Urban,Burundi,0
+2026-02-01,Urban,DR Congo,2
+2026-02-01,Urban,Eritrea,0
+2026-02-01,Urban,Ethiopia,1
+2026-02-01,Urban,Other,0
+2026-02-01,Urban,Rwanda,0
+2026-02-01,Urban,Somalia,0
+2026-02-01,Urban,South Sudan,0
+2026-02-01,Urban,Sudan,0
+2026-02-01,Urban,Uganda,0
+2026-03-01,Dadaab,Burundi,0
+2026-03-01,Dadaab,DR Congo,0
+2026-03-01,Dadaab,Eritrea,0
+2026-03-01,Dadaab,Ethiopia,16
+2026-03-01,Dadaab,Other,0
+2026-03-01,Dadaab,Rwanda,0
+2026-03-01,Dadaab,Somalia,1145
+2026-03-01,Dadaab,South Sudan,1
+2026-03-01,Dadaab,Sudan,0
+2026-03-01,Dadaab,Uganda,0
+2026-03-01,Kakuma,Burundi,118
+2026-03-01,Kakuma,DR Congo,187
+2026-03-01,Kakuma,Eritrea,0
+2026-03-01,Kakuma,Ethiopia,24
+2026-03-01,Kakuma,Other,11
+2026-03-01,Kakuma,Rwanda,5
+2026-03-01,Kakuma,Somalia,96
+2026-03-01,Kakuma,South Sudan,1238
+2026-03-01,Kakuma,Sudan,107
+2026-03-01,Kakuma,Uganda,43
+2026-03-01,Urban,Burundi,2
+2026-03-01,Urban,DR Congo,0
+2026-03-01,Urban,Eritrea,0
+2026-03-01,Urban,Ethiopia,0
+2026-03-01,Urban,Other,0
+2026-03-01,Urban,Rwanda,0
+2026-03-01,Urban,Somalia,0
+2026-03-01,Urban,South Sudan,0
+2026-03-01,Urban,Sudan,0
+2026-03-01,Urban,Uganda,0
+2026-04-01,Dadaab,Burundi,0
+2026-04-01,Dadaab,DR Congo,4
+2026-04-01,Dadaab,Eritrea,0
+2026-04-01,Dadaab,Ethiopia,58
+2026-04-01,Dadaab,Other,0
+2026-04-01,Dadaab,Rwanda,0
+2026-04-01,Dadaab,Somalia,2518
+2026-04-01,Dadaab,South Sudan,4
+2026-04-01,Dadaab,Sudan,0
+2026-04-01,Dadaab,Uganda,0
+2026-04-01,Kakuma,Burundi,168
+2026-04-01,Kakuma,DR Congo,132
+2026-04-01,Kakuma,Eritrea,0
+2026-04-01,Kakuma,Ethiopia,39
+2026-04-01,Kakuma,Other,1
+2026-04-01,Kakuma,Rwanda,2
+2026-04-01,Kakuma,Somalia,135
+2026-04-01,Kakuma,South Sudan,1128
+2026-04-01,Kakuma,Sudan,67
+2026-04-01,Kakuma,Uganda,31
+2026-04-01,Urban,Burundi,0
+2026-04-01,Urban,DR Congo,12
+2026-04-01,Urban,Eritrea,0
+2026-04-01,Urban,Ethiopia,1
+2026-04-01,Urban,Other,0
+2026-04-01,Urban,Rwanda,2
+2026-04-01,Urban,Somalia,0
+2026-04-01,Urban,South Sudan,2
+2026-04-01,Urban,Sudan,0
+2026-04-01,Urban,Uganda,0
+2026-05-01,Dadaab,Burundi,1
+2026-05-01,Dadaab,DR Congo,1
+2026-05-01,Dadaab,Eritrea,0
+2026-05-01,Dadaab,Ethiopia,42
+2026-05-01,Dadaab,Other,1
+2026-05-01,Dadaab,Rwanda,0
+2026-05-01,Dadaab,Somalia,2245
+2026-05-01,Dadaab,South Sudan,17
+2026-05-01,Dadaab,Sudan,0
+2026-05-01,Dadaab,Uganda,0
+2026-05-01,Kakuma,Burundi,93
+2026-05-01,Kakuma,DR Congo,162
+2026-05-01,Kakuma,Eritrea,0
+2026-05-01,Kakuma,Ethiopia,19
+2026-05-01,Kakuma,Other,0
+2026-05-01,Kakuma,Rwanda,3
+2026-05-01,Kakuma,Somalia,76
+2026-05-01,Kakuma,South Sudan,1241
+2026-05-01,Kakuma,Sudan,46
+2026-05-01,Kakuma,Uganda,15
+2026-05-01,Urban,Burundi,0
+2026-05-01,Urban,DR Congo,18
+2026-05-01,Urban,Eritrea,0
+2026-05-01,Urban,Ethiopia,0
+2026-05-01,Urban,Other,2
+2026-05-01,Urban,Rwanda,0
+2026-05-01,Urban,Somalia,1
+2026-05-01,Urban,South Sudan,5
+2026-05-01,Urban,Sudan,0
+2026-05-01,Urban,Uganda,0
+2026-06-01,Dadaab,Burundi,1
+2026-06-01,Dadaab,DR Congo,2
+2026-06-01,Dadaab,Eritrea,0
+2026-06-01,Dadaab,Ethiopia,31
+2026-06-01,Dadaab,Other,0
+2026-06-01,Dadaab,Rwanda,0
+2026-06-01,Dadaab,Somalia,2151
+2026-06-01,Dadaab,South Sudan,10
+2026-06-01,Dadaab,Sudan,0
+2026-06-01,Dadaab,Uganda,0
+2026-06-01,Kakuma,Burundi,97
+2026-06-01,Kakuma,DR Congo,111
+2026-06-01,Kakuma,Eritrea,0
+2026-06-01,Kakuma,Ethiopia,10
+2026-06-01,Kakuma,Other,0
+2026-06-01,Kakuma,Rwanda,3
+2026-06-01,Kakuma,Somalia,96
+2026-06-01,Kakuma,South Sudan,2037
+2026-06-01,Kakuma,Sudan,78
+2026-06-01,Kakuma,Uganda,10
+2026-06-01,Urban,Burundi,1
+2026-06-01,Urban,DR Congo,38
+2026-06-01,Urban,Eritrea,47
+2026-06-01,Urban,Ethiopia,13
+2026-06-01,Urban,Other,2
+2026-06-01,Urban,Rwanda,1
+2026-06-01,Urban,Somalia,8
+2026-06-01,Urban,South Sudan,4
+2026-06-01,Urban,Sudan,0
+2026-06-01,Urban,Uganda,0
+2026-07-01,Dadaab,Burundi,1
+2026-07-01,Dadaab,DR Congo,7
+2026-07-01,Dadaab,Eritrea,0
+2026-07-01,Dadaab,Ethiopia,105
+2026-07-01,Dadaab,Other,2
+2026-07-01,Dadaab,Rwanda,0
+2026-07-01,Dadaab,Somalia,4082
+2026-07-01,Dadaab,South Sudan,44
+2026-07-01,Dadaab,Sudan,0
+2026-07-01,Dadaab,Uganda,0
+2026-07-01,Kakuma,Burundi,87
+2026-07-01,Kakuma,DR Congo,126
+2026-07-01,Kakuma,Eritrea,0
+2026-07-01,Kakuma,Ethiopia,24
+2026-07-01,Kakuma,Other,0
+2026-07-01,Kakuma,Rwanda,3
+2026-07-01,Kakuma,Somalia,124
+2026-07-01,Kakuma,South Sudan,1625
+2026-07-01,Kakuma,Sudan,59
+2026-07-01,Kakuma,Uganda,12
+2026-07-01,Urban,Burundi,14
+2026-07-01,Urban,DR Congo,274
+2026-07-01,Urban,Eritrea,32
+2026-07-01,Urban,Ethiopia,39
+2026-07-01,Urban,Other,2
+2026-07-01,Urban,Rwanda,9
+2026-07-01,Urban,Somalia,26
+2026-07-01,Urban,South Sudan,13
+2026-07-01,Urban,Sudan,9
+2026-07-01,Urban,Uganda,0
+2026-08-01,Dadaab,Burundi,1
+2026-08-01,Dadaab,DR Congo,1
+2026-08-01,Dadaab,Eritrea,0
+2026-08-01,Dadaab,Ethiopia,38
+2026-08-01,Dadaab,Other,0
+2026-08-01,Dadaab,Rwanda,0
+2026-08-01,Dadaab,Somalia,2881
+2026-08-01,Dadaab,South Sudan,6
+2026-08-01,Dadaab,Sudan,0
+2026-08-01,Dadaab,Uganda,0
+2026-08-01,Kakuma,Burundi,93
+2026-08-01,Kakuma,DR Congo,83
+2026-08-01,Kakuma,Eritrea,0
+2026-08-01,Kakuma,Ethiopia,19
+2026-08-01,Kakuma,Other,2
+2026-08-01,Kakuma,Rwanda,4
+2026-08-01,Kakuma,Somalia,92
+2026-08-01,Kakuma,South Sudan,2475
+2026-08-01,Kakuma,Sudan,92
+2026-08-01,Kakuma,Uganda,19
+2026-08-01,Urban,Burundi,16
+2026-08-01,Urban,DR Congo,206
+2026-08-01,Urban,Eritrea,7
+2026-08-01,Urban,Ethiopia,18
+2026-08-01,Urban,Other,0
+2026-08-01,Urban,Rwanda,0
+2026-08-01,Urban,Somalia,11
+2026-08-01,Urban,South Sudan,83
+2026-08-01,Urban,Sudan,6
+2026-08-01,Urban,Uganda,0
+2026-09-01,Dadaab,Burundi,0
+2026-09-01,Dadaab,DR Congo,1
+2026-09-01,Dadaab,Eritrea,0
+2026-09-01,Dadaab,Ethiopia,64
+2026-09-01,Dadaab,Other,1
+2026-09-01,Dadaab,Rwanda,0
+2026-09-01,Dadaab,Somalia,4746
+2026-09-01,Dadaab,South Sudan,27
+2026-09-01,Dadaab,Sudan,0
+2026-09-01,Dadaab,Uganda,0
+2026-09-01,Kakuma,Burundi,88
+2026-09-01,Kakuma,DR Congo,162
+2026-09-01,Kakuma,Eritrea,0
+2026-09-01,Kakuma,Ethiopia,18
+2026-09-01,Kakuma,Other,1
+2026-09-01,Kakuma,Rwanda,2
+2026-09-01,Kakuma,Somalia,94
+2026-09-01,Kakuma,South Sudan,1790
+2026-09-01,Kakuma,Sudan,56
+2026-09-01,Kakuma,Uganda,14
+2026-09-01,Urban,Burundi,31
+2026-09-01,Urban,DR Congo,197
+2026-09-01,Urban,Eritrea,12
+2026-09-01,Urban,Ethiopia,31
+2026-09-01,Urban,Other,4
+2026-09-01,Urban,Rwanda,4
+2026-09-01,Urban,Somalia,9
+2026-09-01,Urban,South Sudan,9
+2026-09-01,Urban,Sudan,17
+2026-09-01,Urban,Uganda,0
+2026-10-01,Dadaab,Burundi,0
+2026-10-01,Dadaab,DR Congo,4
+2026-10-01,Dadaab,Eritrea,0
+2026-10-01,Dadaab,Ethiopia,54
+2026-10-01,Dadaab,Other,0
+2026-10-01,Dadaab,Rwanda,0
+2026-10-01,Dadaab,Somalia,3603
+2026-10-01,Dadaab,South Sudan,71
+2026-10-01,Dadaab,Sudan,0
+2026-10-01,Dadaab,Uganda,0
+2026-10-01,Kakuma,Burundi,120
+2026-10-01,Kakuma,DR Congo,187
+2026-10-01,Kakuma,Eritrea,0
+2026-10-01,Kakuma,Ethiopia,17
+2026-10-01,Kakuma,Other,0
+2026-10-01,Kakuma,Rwanda,2
+2026-10-01,Kakuma,Somalia,106
+2026-10-01,Kakuma,South Sudan,3362
+2026-10-01,Kakuma,Sudan,66
+2026-10-01,Kakuma,Uganda,4
+2026-10-01,Urban,Burundi,27
+2026-10-01,Urban,DR Congo,209
+2026-10-01,Urban,Eritrea,10
+2026-10-01,Urban,Ethiopia,18
+2026-10-01,Urban,Other,4
+2026-10-01,Urban,Rwanda,3
+2026-10-01,Urban,Somalia,18
+2026-10-01,Urban,South Sudan,9
+2026-10-01,Urban,Sudan,5
+2026-10-01,Urban,Uganda,0
+2026-11-01,Dadaab,Burundi,0
+2026-11-01,Dadaab,DR Congo,0
+2026-11-01,Dadaab,Eritrea,0
+2026-11-01,Dadaab,Ethiopia,0
+2026-11-01,Dadaab,Other,0
+2026-11-01,Dadaab,Rwanda,0
+2026-11-01,Dadaab,Somalia,0
+2026-11-01,Dadaab,South Sudan,0
+2026-11-01,Dadaab,Sudan,0
+2026-11-01,Dadaab,Uganda,0
+2026-11-01,Kakuma,Burundi,0
+2026-11-01,Kakuma,DR Congo,0
+2026-11-01,Kakuma,Eritrea,0
+2026-11-01,Kakuma,Ethiopia,0
+2026-11-01,Kakuma,Other,0
+2026-11-01,Kakuma,Rwanda,0
+2026-11-01,Kakuma,Somalia,0
+2026-11-01,Kakuma,South Sudan,0
+2026-11-01,Kakuma,Sudan,0
+2026-11-01,Kakuma,Uganda,0
+2026-11-01,Urban,Burundi,0
+2026-11-01,Urban,DR Congo,0
+2026-11-01,Urban,Eritrea,0
+2026-11-01,Urban,Ethiopia,0
+2026-11-01,Urban,Other,0
+2026-11-01,Urban,Rwanda,0
+2026-11-01,Urban,Somalia,0
+2026-11-01,Urban,South Sudan,0
+2026-11-01,Urban,Sudan,0
+2026-11-01,Urban,Uganda,0
+2026-12-01,Dadaab,Burundi,0
+2026-12-01,Dadaab,DR Congo,0
+2026-12-01,Dadaab,Eritrea,0
+2026-12-01,Dadaab,Ethiopia,0
+2026-12-01,Dadaab,Other,0
+2026-12-01,Dadaab,Rwanda,0
+2026-12-01,Dadaab,Somalia,0
+2026-12-01,Dadaab,South Sudan,0
+2026-12-01,Dadaab,Sudan,0
+2026-12-01,Dadaab,Uganda,0
+2026-12-01,Kakuma,Burundi,0
+2026-12-01,Kakuma,DR Congo,0
+2026-12-01,Kakuma,Eritrea,0
+2026-12-01,Kakuma,Ethiopia,0
+2026-12-01,Kakuma,Other,0
+2026-12-01,Kakuma,Rwanda,0
+2026-12-01,Kakuma,Somalia,0
+2026-12-01,Kakuma,South Sudan,0
+2026-12-01,Kakuma,Sudan,0
+2026-12-01,Kakuma,Uganda,0
+2026-12-01,Urban,Burundi,0
+2026-12-01,Urban,DR Congo,0
+2026-12-01,Urban,Eritrea,0
+2026-12-01,Urban,Ethiopia,0
+2026-12-01,Urban,Other,0
+2026-12-01,Urban,Rwanda,0
+2026-12-01,Urban,Somalia,0
+2026-12-01,Urban,South Sudan,0
+2026-12-01,Urban,Sudan,0
+2026-12-01,Urban,Uganda,0

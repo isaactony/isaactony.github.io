@@ -1,0 +1,260 @@
+year,is_mid_year,host,host_iso,people,host_rank
+2000,f,United Rep. of Tanzania,TZA,702280,1
+2000,f,Sudan,SDN,418131,2
+2000,f,Dem. Rep. of the Congo,COD,332652,3
+2000,f,Uganda,UGA,239088,4
+2000,f,Kenya,KEN,214816,5
+2000,f,Ethiopia,ETH,197993,6
+2000,f,Burundi,BDI,33147,7
+2000,f,Rwanda,RWA,30114,8
+2000,f,Somalia,SOM,555,9
+2001,f,United Rep. of Tanzania,TZA,668226,1
+2001,f,Dem. Rep. of the Congo,COD,362313,2
+2001,f,Sudan,SDN,349214,3
+2001,f,Kenya,KEN,251817,4
+2001,f,Uganda,UGA,200364,5
+2001,f,Ethiopia,ETH,152554,6
+2001,f,Rwanda,RWA,36508,7
+2001,f,Burundi,BDI,35885,8
+2001,f,Somalia,SOM,647,9
+2002,f,United Rep. of Tanzania,TZA,689538,1
+2002,f,Sudan,SDN,351626,2
+2002,f,Dem. Rep. of the Congo,COD,333369,3
+2002,f,Kenya,KEN,236089,4
+2002,f,Uganda,UGA,217845,5
+2002,f,Ethiopia,ETH,132951,6
+2002,f,Burundi,BDI,49302,7
+2002,f,Rwanda,RWA,32435,8
+2002,f,Somalia,SOM,407,9
+2003,f,United Rep. of Tanzania,TZA,649931,1
+2003,f,Kenya,KEN,241524,2
+2003,f,Dem. Rep. of the Congo,COD,234474,3
+2003,f,Uganda,UGA,231627,4
+2003,f,Sudan,SDN,138639,5
+2003,f,Ethiopia,ETH,130279,6
+2003,f,Burundi,BDI,51535,7
+2003,f,Rwanda,RWA,39627,8
+2003,f,Somalia,SOM,556,9
+2004,f,United Rep. of Tanzania,TZA,602249,1
+2004,f,Uganda,UGA,252283,2
+2004,f,Kenya,KEN,249302,3
+2004,f,Dem. Rep. of the Congo,COD,199671,4
+2004,f,Sudan,SDN,145852,5
+2004,f,Ethiopia,ETH,116021,6
+2004,f,Burundi,BDI,59512,7
+2004,f,Rwanda,RWA,53461,8
+2004,f,Somalia,SOM,693,9
+2005,f,United Rep. of Tanzania,TZA,549125,1
+2005,f,Kenya,KEN,267714,2
+2005,f,Uganda,UGA,259058,3
+2005,f,Dem. Rep. of the Congo,COD,204480,4
+2005,f,Sudan,SDN,151675,5
+2005,f,Ethiopia,ETH,101021,6
+2005,f,Rwanda,RWA,49501,7
+2005,f,Burundi,BDI,40577,8
+2005,f,Somalia,SOM,595,9
+2006,f,United Rep. of Tanzania,TZA,485671,1
+2006,f,Kenya,KEN,291037,2
+2006,f,Uganda,UGA,277815,3
+2006,f,Dem. Rep. of the Congo,COD,208464,4
+2006,f,Sudan,SDN,200656,5
+2006,f,Ethiopia,ETH,97287,6
+2006,f,Rwanda,RWA,53136,7
+2006,f,Burundi,BDI,20313,8
+2006,f,Somalia,SOM,1884,9
+2007,f,United Rep. of Tanzania,TZA,435939,1
+2007,f,Kenya,KEN,271491,2
+2007,f,Uganda,UGA,234732,3
+2007,f,Sudan,SDN,230042,4
+2007,f,Dem. Rep. of the Congo,COD,177486,5
+2007,f,Ethiopia,ETH,85357,6
+2007,f,Rwanda,RWA,54299,7
+2007,f,Burundi,BDI,32010,8
+2007,f,Somalia,SOM,9608,9
+2008,f,Kenya,KEN,329360,1
+2008,f,United Rep. of Tanzania,TZA,322163,2
+2008,f,Sudan,SDN,187467,3
+2008,f,Uganda,UGA,171380,4
+2008,f,Dem. Rep. of the Congo,COD,155167,5
+2008,f,Ethiopia,ETH,85229,6
+2008,f,Rwanda,RWA,55414,7
+2008,f,Burundi,BDI,26361,8
+2008,f,Somalia,SOM,11085,9
+2009,f,Kenya,KEN,377877,1
+2009,f,Sudan,SDN,192228,2
+2009,f,Dem. Rep. of the Congo,COD,186446,3
+2009,f,Uganda,UGA,138891,4
+2009,f,Ethiopia,ETH,124321,5
+2009,f,United Rep. of Tanzania,TZA,119574,6
+2009,f,Rwanda,RWA,54294,7
+2009,f,Burundi,BDI,31302,8
+2009,f,Somalia,SOM,26485,9
+2010,f,Kenya,KEN,430848,1
+2010,f,Sudan,SDN,184343,2
+2010,f,Dem. Rep. of the Congo,COD,167253,3
+2010,f,Uganda,UGA,156602,4
+2010,f,Ethiopia,ETH,155302,5
+2010,f,United Rep. of Tanzania,TZA,110532,6
+2010,f,Rwanda,RWA,55682,7
+2010,f,Burundi,BDI,41423,8
+2010,f,Somalia,SOM,26045,9
+2011,f,Kenya,KEN,601750,1
+2011,f,Ethiopia,ETH,290179,2
+2011,f,Uganda,UGA,162891,3
+2011,f,Dem. Rep. of the Congo,COD,153879,4
+2011,f,Sudan,SDN,146303,5
+2011,f,United Rep. of Tanzania,TZA,131950,6
+2011,f,South Sudan,SSD,105113,7
+2011,f,Rwanda,RWA,55616,8
+2011,f,Burundi,BDI,45712,9
+2011,f,Somalia,SOM,8118,10
+2012,f,Kenya,KEN,606861,1
+2012,f,Ethiopia,ETH,377225,2
+2012,f,Uganda,UGA,225933,3
+2012,f,South Sudan,SSD,202613,4
+2012,f,Sudan,SDN,159853,5
+2012,f,United Rep. of Tanzania,TZA,101542,6
+2012,f,Dem. Rep. of the Congo,COD,66927,7
+2012,f,Rwanda,RWA,59690,8
+2012,f,Burundi,BDI,47940,9
+2012,f,Somalia,SOM,10768,10
+2013,f,Kenya,KEN,587206,1
+2013,f,Ethiopia,ETH,434863,2
+2013,f,Uganda,UGA,244764,3
+2013,f,South Sudan,SSD,229623,4
+2013,f,Sudan,SDN,170640,5
+2013,f,Dem. Rep. of the Congo,COD,114810,6
+2013,f,United Rep. of Tanzania,TZA,102506,7
+2013,f,Rwanda,RWA,73562,8
+2013,f,Burundi,BDI,51533,9
+2013,f,Somalia,SOM,12303,10
+2014,f,Ethiopia,ETH,663640,1
+2014,f,Kenya,KEN,585345,2
+2014,f,Uganda,UGA,420971,3
+2014,f,Sudan,SDN,288012,4
+2014,f,South Sudan,SSD,248280,5
+2014,f,Dem. Rep. of the Congo,COD,120934,6
+2014,f,United Rep. of Tanzania,TZA,89375,7
+2014,f,Rwanda,RWA,74040,8
+2014,f,Burundi,BDI,55977,9
+2014,f,Somalia,SOM,11994,10
+2015,f,Ethiopia,ETH,738207,1
+2015,f,Kenya,KEN,593860,2
+2015,f,Uganda,UGA,512955,3
+2015,f,Dem. Rep. of the Congo,COD,384073,4
+2015,f,Sudan,SDN,322214,5
+2015,f,South Sudan,SSD,263847,6
+2015,f,United Rep. of Tanzania,TZA,213995,7
+2015,f,Rwanda,RWA,145145,8
+2015,f,Burundi,BDI,56286,9
+2015,f,Somalia,SOM,18196,10
+2016,f,Uganda,UGA,982697,1
+2016,f,Ethiopia,ETH,793579,2
+2016,f,Kenya,KEN,494845,3
+2016,f,Dem. Rep. of the Congo,COD,453281,4
+2016,f,Sudan,SDN,437515,5
+2016,f,United Rep. of Tanzania,TZA,290037,6
+2016,f,South Sudan,SSD,264348,7
+2016,f,Rwanda,RWA,156521,8
+2016,f,Burundi,BDI,61070,9
+2016,f,Somalia,SOM,24371,10
+2017,f,Uganda,UGA,1395130,1
+2017,f,Sudan,SDN,924802,2
+2017,f,Ethiopia,ETH,892005,3
+2017,f,Dem. Rep. of the Congo,COD,537896,4
+2017,f,Kenya,KEN,488394,5
+2017,f,United Rep. of Tanzania,TZA,352700,6
+2017,f,South Sudan,SSD,285300,7
+2017,f,Rwanda,RWA,171429,8
+2017,f,Burundi,BDI,65904,9
+2017,f,Somalia,SOM,29271,10
+2018,f,Uganda,UGA,1190915,1
+2018,f,Sudan,SDN,1095899,2
+2018,f,Ethiopia,ETH,905362,3
+2018,f,Dem. Rep. of the Congo,COD,534835,4
+2018,f,Kenya,KEN,471701,5
+2018,f,United Rep. of Tanzania,TZA,317981,6
+2018,f,South Sudan,SSD,294373,7
+2018,f,Rwanda,RWA,145782,8
+2018,f,Burundi,BDI,77159,9
+2018,f,Somalia,SOM,33099,10
+2019,f,Uganda,UGA,1381116,1
+2019,f,Sudan,SDN,1071030,2
+2019,f,Ethiopia,ETH,734800,3
+2019,f,Dem. Rep. of the Congo,COD,526925,4
+2019,f,Kenya,KEN,489728,5
+2019,f,South Sudan,SSD,301986,6
+2019,f,United Rep. of Tanzania,TZA,271725,7
+2019,f,Rwanda,RWA,145547,8
+2019,f,Burundi,BDI,87460,9
+2019,f,Somalia,SOM,35671,10
+2020,f,Uganda,UGA,1446369,1
+2020,f,Sudan,SDN,1056311,2
+2020,f,Ethiopia,ETH,802355,3
+2020,f,Kenya,KEN,504832,4
+2020,f,Dem. Rep. of the Congo,COD,491723,5
+2020,f,South Sudan,SSD,318201,6
+2020,f,United Rep. of Tanzania,TZA,263393,7
+2020,f,Rwanda,RWA,139956,8
+2020,f,Burundi,BDI,80375,9
+2020,f,Somalia,SOM,24449,10
+2021,f,Uganda,UGA,1573291,1
+2021,f,Sudan,SDN,1130537,2
+2021,f,Ethiopia,ETH,823534,3
+2021,f,Kenya,KEN,540049,4
+2021,f,Dem. Rep. of the Congo,COD,526366,5
+2021,f,South Sudan,SSD,337987,6
+2021,f,United Rep. of Tanzania,TZA,234870,7
+2021,f,Rwanda,RWA,122289,8
+2021,f,Burundi,BDI,85788,9
+2021,f,Somalia,SOM,30062,10
+2022,f,Uganda,UGA,1495689,1
+2022,f,Sudan,SDN,1128958,2
+2022,f,Ethiopia,ETH,881812,3
+2022,f,Kenya,KEN,573484,4
+2022,f,Dem. Rep. of the Congo,COD,522691,5
+2022,f,South Sudan,SSD,310506,6
+2022,f,United Rep. of Tanzania,TZA,234974,7
+2022,f,Rwanda,RWA,121231,8
+2022,f,Burundi,BDI,88586,9
+2022,f,Somalia,SOM,34601,10
+2023,f,Uganda,UGA,1615155,1
+2023,f,Ethiopia,ETH,1043593,2
+2023,f,Sudan,SDN,961984,3
+2023,f,Kenya,KEN,691841,4
+2023,f,Dem. Rep. of the Congo,COD,526498,5
+2023,f,South Sudan,SSD,386107,6
+2023,f,United Rep. of Tanzania,TZA,229096,7
+2023,f,Rwanda,RWA,128303,8
+2023,f,Burundi,BDI,87499,9
+2023,f,Somalia,SOM,38270,10
+2024,f,Uganda,UGA,1796597,1
+2024,f,Ethiopia,ETH,1071881,2
+2024,f,Sudan,SDN,837988,3
+2024,f,Kenya,KEN,823904,4
+2024,f,Dem. Rep. of the Congo,COD,518445,5
+2024,f,South Sudan,SSD,517471,6
+2024,f,United Rep. of Tanzania,TZA,218123,7
+2024,f,Rwanda,RWA,128561,8
+2024,f,Burundi,BDI,91164,9
+2024,f,Somalia,SOM,41763,10
+2025,f,Uganda,UGA,1971968,1
+2025,f,Ethiopia,ETH,1123453,2
+2025,f,Sudan,SDN,859963,3
+2025,f,Kenya,KEN,835771,4
+2025,f,South Sudan,SSD,605064,5
+2025,f,Dem. Rep. of the Congo,COD,603844,6
+2025,f,United Rep. of Tanzania,TZA,214404,7
+2025,f,Rwanda,RWA,131045,8
+2025,f,Burundi,BDI,112266,9
+2025,f,Somalia,SOM,46669,10
+2026,t,Uganda,UGA,2031676,1
+2026,t,Ethiopia,ETH,1125531,2
+2026,t,Sudan,SDN,885688,3
+2026,t,Kenya,KEN,857045,4
+2026,t,South Sudan,SSD,654034,5
+2026,t,Dem. Rep. of the Congo,COD,603502,6
+2026,t,Burundi,BDI,159387,7
+2026,t,Rwanda,RWA,133202,8
+2026,t,United Rep. of Tanzania,TZA,130802,9
+2026,t,Somalia,SOM,32962,10

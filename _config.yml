@@ -6,7 +6,7 @@ github: https://github.com/isaactony
 # Paste the LinkedIn profile URL here. The links stay hidden while it is empty.
 linkedin: https://www.linkedin.com/in/isaactonyloi/
 image: /assets/img/kenya-special-funds/special_share.png
-topics: [Finance, Telecom, Public finance, Food and environment, Health]
+topics: [Finance, Telecom, Public finance, Food and environment, Health, Humanitarian]
 
 markdown: kramdown
 kramdown:
