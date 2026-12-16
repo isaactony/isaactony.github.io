@@ -104,7 +104,7 @@ Because the satellite carries most of the city comparison, I checked it against 
 
 ## The app
 
-This is the first of my projects with a Streamlit app instead of a Metabase dashboard. The app reads Parquet exports of the marts with DuckDB, so it needs no database server and can run on Streamlit Community Cloud straight from the repository. You can pick any of the four cities and switch the rush hour chart between reference monitors and low-cost sensors. There are also tabs for the seasons, the satellite series, the list of sensors with how many complete months each has, and the data checks.
+This is the first of my projects with a Streamlit app instead of a Metabase dashboard, and [you can use it here](https://east-africa-air-quality-73ebwyfc2dpwq7s4unjc9k.streamlit.app/). The app reads Parquet exports of the marts with DuckDB, so it needs no database server and runs on Streamlit Community Cloud straight from the repository. You can pick any of the four cities and switch the rush hour chart between reference monitors and low-cost sensors. There are also tabs for the seasons, the satellite series, the list of sensors with how many complete months each has, and the data checks.
 
 <figure>
   <img src="/assets/img/east-africa-air-quality/app_rush_hour.png" alt="Streamlit app with a city picker, four metrics showing satellite mean PM2.5 from 2019 to 2024 and the multiple of the WHO guideline, and a line chart of median PM2.5 by hour for weekdays and weekends with a table of morning, midday and evening averages below">
