@@ -1,0 +1,852 @@
+city,location_id,location_name,provider,instrument,month,days_in_month,pm25,complete_days,is_complete
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2016-08-01,31,35.486257309941514,10,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2016-09-01,30,32.83426767676767,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2016-10-01,31,20.231729309727204,31,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2016-11-01,30,20.724839591567854,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2016-12-01,31,17.150972222222222,10,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-01-01,31,17.386297117107446,31,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-02-01,28,19.513481475427703,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-03-01,31,17.43902170552015,28,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-04-01,30,20.305949646844386,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-05-01,31,24.170234363337812,29,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-06-01,30,35.93211005775308,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-07-01,31,38.85470608533268,17,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-08-01,31,25.041569495964133,11,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-09-01,30,38.175739744618454,19,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-10-01,31,21.807502706315635,24,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-11-01,30,20.616283110537417,23,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2017-12-01,31,21.84626148705096,7,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-01-01,31,29.771829307706025,24,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-02-01,28,19.771641224272802,7,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-03-01,31,24.53843168527379,5,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-04-01,30,23.23308355586878,21,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-05-01,31,26.92456330219488,19,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-06-01,30,42.43071511742136,24,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-07-01,31,34.04645555203335,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-08-01,31,30.180712357309602,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-09-01,30,23.251702584854762,20,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-10-01,31,13.533455674760022,9,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-11-01,30,15.372948776934285,27,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2018-12-01,31,17.973266381651474,28,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-01-01,31,19.304924242424242,8,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-02-01,28,15.409755176173942,26,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-03-01,31,17.65334485202906,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-04-01,30,20.54357863697452,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-05-01,31,18.011309317430594,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-06-01,30,33.470996501367345,17,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-08-01,31,26.511823035850494,19,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-09-01,30,30.762862318840575,20,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-10-01,31,14.275563607085347,27,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-11-01,30,16.830833333333334,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2019-12-01,31,19.99868777056277,8,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-01-01,31,23.582458770614693,29,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-02-01,29,21.445402298850578,29,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-03-01,31,26.201489533011273,27,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-04-01,30,19.74237130623,28,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-05-01,31,24.585905560876956,26,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-06-01,30,36.360527876407254,21,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-07-01,31,30.12916112981494,28,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-08-01,31,25.3383152173913,28,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-09-01,30,31.93893298059965,27,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-10-01,31,19.998655913978496,31,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-11-01,30,18.340862036514213,22,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2020-12-01,31,17.764346362172454,27,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-01-01,31,21.512931034482758,29,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-02-01,28,25.835897435897433,13,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-03-01,31,16.926328502415462,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-04-01,30,21.967111801242233,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-05-01,31,22.16559829059829,26,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-06-01,30,32.812000000000005,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-07-01,31,31.99940217391304,20,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-08-01,31,29.915637860082303,27,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-09-01,30,31.14305555555556,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-10-01,31,18.997056159420286,24,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-11-01,30,17.919444444444444,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2021-12-01,31,15.400862068965518,29,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2022-01-01,31,17.09362648221344,22,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2022-02-01,28,21.07504391743522,24,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2022-03-01,31,22.961956521739136,23,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2022-04-01,30,22.293181818181814,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2022-05-01,31,28.766612481086163,13,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-01-01,31,24.476414249910494,14,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-02-01,28,,0,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-04-01,30,,0,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-05-01,31,22.043304977945812,23,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-06-01,30,30.982945346851036,28,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-07-01,31,31.667139389059678,18,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-08-01,31,25.705573584818424,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-09-01,30,30.013131940523248,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-10-01,31,15.785167730819905,26,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-11-01,30,14.273086248229271,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2023-12-01,31,18.372159155485726,31,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-01-01,31,21.46431394692264,20,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-02-01,29,13.307732122949515,13,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-03-01,31,13.745784369933396,24,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-04-01,30,18.88030434477803,26,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-05-01,31,24.250457563426078,29,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-06-01,30,33.42302587207478,24,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-07-01,31,23.253830698287217,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-08-01,31,19.507351804338835,27,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-09-01,30,22.60140041118302,26,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-10-01,31,16.889123128968667,10,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-11-01,30,17.008928571428573,28,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2024-12-01,31,19.753772362040998,28,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-01-01,31,23.00350786386255,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-02-01,28,18.15067902142152,19,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-03-01,31,18.948396283350515,13,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-04-01,30,19.642975634378796,22,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-05-01,31,24.36319776714514,19,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-07-01,31,28.227457873933847,15,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-08-01,31,25.979079616036138,25,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-09-01,30,32.894690635451504,26,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-11-01,30,20.65632602770284,27,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2025-12-01,31,21.616762107667963,29,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2026-01-01,31,21.571164021164023,18,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2026-02-01,28,23.892857142857142,11,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2026-03-01,31,19.34428273923365,31,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2026-04-01,30,15.891325613110508,30,true
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2026-05-01,31,23.031563415880182,21,false
+Addis Ababa,9714,Addis Ababa Central,AirNow,reference,2026-09-01,30,23.164466873706,14,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2016-11-01,30,28.1,1,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2016-12-01,31,38.86666666666667,3,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-01-01,31,34.20039682539682,2,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-02-01,28,25.866666666666664,1,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-03-01,31,24.25,1,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-04-01,30,25.666111300979722,6,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-05-01,31,,0,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-06-01,30,70.38888888888889,1,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-09-01,30,33.84070972886763,3,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-10-01,31,28.240510366826157,3,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-11-01,30,,0,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2017-12-01,31,42.77777777777778,1,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-01-01,31,36.492470760233914,4,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-02-01,28,,0,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-03-01,31,,0,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-04-01,30,28.677568922305763,6,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-05-01,31,,0,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-07-01,31,36.81481481481482,3,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-08-01,31,71.71428571428571,1,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-09-01,30,,0,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-10-01,31,27.132505175983436,2,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2018-11-01,30,,0,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2020-12-01,31,,0,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2021-01-01,31,,0,false
+Addis Ababa,9765,US Diplomatic Post: Addis Ababa School,StateAir Addis Ababa School,reference,2021-09-01,30,,0,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2022-09-01,30,29.00190694126621,7,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2022-10-01,31,27.75,3,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2022-11-01,30,21.90909090909091,1,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2022-12-01,31,23.8,3,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-03-01,31,28.083333333333332,3,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-04-01,30,20.64275855269644,21,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-05-01,31,33.90866545893719,24,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-06-01,30,47.13095238095238,24,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-07-01,31,40.387284168920324,15,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-08-01,31,42.24826086956522,25,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-09-01,30,44.94570158102768,30,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-10-01,31,26.040906965871894,31,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-11-01,30,25.11942405420666,22,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2023-12-01,31,27.814170692431563,30,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-01-01,31,29.17125562855244,31,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-02-01,29,26.185770750988137,11,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-03-01,31,26.439903381642512,25,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-04-01,30,30.654249639249635,25,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-05-01,31,40.34693526170799,22,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-06-01,30,49.51178728070176,24,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-07-01,31,40.752471139971135,30,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-08-01,31,34.010000000000005,25,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-09-01,30,41.45833333333333,19,false
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-10-01,31,21.758882655446467,31,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-11-01,30,20.330072463768115,30,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2024-12-01,31,24.979291709364176,27,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2025-01-01,31,25.592314118629908,28,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2025-02-01,28,24.319940476190474,28,true
+Addis Ababa,235169,Addis Ababa Jacros,AirNow,reference,2025-03-01,31,25.21950875211745,23,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-03-01,31,,0,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-04-01,30,32.052492753623184,25,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-05-01,31,39.746428571428574,28,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-06-01,30,52.78392857142857,30,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-07-01,31,50.14395938792965,30,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-08-01,31,43.58880968065751,30,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-09-01,30,50.19468207372479,27,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-10-01,31,34.35116121165891,30,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-11-01,30,35.26947304340396,16,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2017-12-01,31,47.22725952277388,22,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-01-01,31,41.00557040998217,17,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-02-01,28,32.36183022774328,25,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-03-01,31,34.56874340053458,31,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-04-01,30,36.246672716273444,29,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-05-01,31,41.61891164807206,29,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-06-01,30,57.581441970727674,21,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-07-01,31,49.749006987164876,30,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-08-01,31,46.44520515716169,23,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-09-01,30,39.73579545454546,24,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-10-01,31,30.932421000899264,18,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-11-01,30,32.474726954332226,26,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2018-12-01,31,37.014129208302144,21,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-01-01,31,42.732134207572805,18,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-02-01,28,27.400498642439434,16,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-03-01,31,44.05263157894737,1,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-05-01,31,34.978803339517626,28,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-06-01,30,59.76292794275249,27,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-07-01,31,56.491974872953115,30,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-08-01,31,45.322365358655674,31,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-09-01,30,54.51284428132255,30,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-10-01,31,27.538787721939894,30,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-11-01,30,27.20225340136054,28,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2019-12-01,31,30.974838041808578,31,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2020-01-01,31,29.79715242486981,30,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2020-02-01,29,25.858017889551466,29,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2020-03-01,31,31.542097799357332,29,true
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2023-07-01,31,,0,false
+Addis Ababa,6136582,"Addis Ababa, Tikur Anbessa Specialized Hospital (TASH), GEOHealth",GeoHealth,reference,2023-08-01,31,41.60579710144928,15,false
+Dar es Salaam,6551524,"Morroco, Dar es Salaam",AirGradient,low-cost,2026-10-01,31,10.00279374907858,17,false
+Dar es Salaam,6551524,"Morroco, Dar es Salaam",AirGradient,low-cost,2026-11-01,30,8.44605031218558,27,true
+Dar es Salaam,6551524,"Morroco, Dar es Salaam",AirGradient,low-cost,2026-12-01,31,9.470688405797102,10,false
+Kampala,8645,Kampala,AirNow,reference,2017-02-01,28,42.6167205439488,10,false
+Kampala,8645,Kampala,AirNow,reference,2017-03-01,31,39.10662769112222,28,true
+Kampala,8645,Kampala,AirNow,reference,2017-04-01,30,35.01979617604619,24,true
+Kampala,8645,Kampala,AirNow,reference,2017-05-01,31,32.899935468258455,21,false
+Kampala,8645,Kampala,AirNow,reference,2017-06-01,30,57.375768032289784,24,true
+Kampala,8645,Kampala,AirNow,reference,2017-07-01,31,67.49595391022021,16,false
+Kampala,8645,Kampala,AirNow,reference,2017-08-01,31,55.153303023934775,14,false
+Kampala,8645,Kampala,AirNow,reference,2017-09-01,30,60.99324796262725,16,false
+Kampala,8645,Kampala,AirNow,reference,2017-10-01,31,53.10210118117931,21,false
+Kampala,8645,Kampala,AirNow,reference,2017-11-01,30,65.02123895597578,15,false
+Kampala,8645,Kampala,AirNow,reference,2017-12-01,31,66.96181500083101,9,false
+Kampala,8645,Kampala,AirNow,reference,2018-01-01,31,90.45841319165834,24,true
+Kampala,8645,Kampala,AirNow,reference,2018-02-01,28,65.10946801736276,13,false
+Kampala,8645,Kampala,AirNow,reference,2018-03-01,31,50.57877962363088,10,false
+Kampala,8645,Kampala,AirNow,reference,2018-04-01,30,41.36211409326229,17,false
+Kampala,8645,Kampala,AirNow,reference,2018-05-01,31,35.71850034584252,17,false
+Kampala,8645,Kampala,AirNow,reference,2018-06-01,30,52.443006390592195,15,false
+Kampala,8645,Kampala,AirNow,reference,2018-07-01,31,62.058388572563494,27,true
+Kampala,8645,Kampala,AirNow,reference,2018-08-01,31,69.31583857046607,27,true
+Kampala,8645,Kampala,AirNow,reference,2018-09-01,30,61.781277326445824,22,false
+Kampala,8645,Kampala,AirNow,reference,2018-10-01,31,58.075757575757585,3,false
+Kampala,8645,Kampala,AirNow,reference,2018-11-01,30,55.28773386034254,30,true
+Kampala,8645,Kampala,AirNow,reference,2018-12-01,31,60.009948519006485,27,true
+Kampala,8645,Kampala,AirNow,reference,2019-01-01,31,62.35445832594956,27,true
+Kampala,8645,Kampala,AirNow,reference,2019-02-01,28,62.021550741402,26,true
+Kampala,8645,Kampala,AirNow,reference,2019-03-01,31,54.01626260602418,31,true
+Kampala,8645,Kampala,AirNow,reference,2019-04-01,30,43.64865374524465,22,false
+Kampala,8645,Kampala,AirNow,reference,2019-05-01,31,41.84258763475405,29,true
+Kampala,8645,Kampala,AirNow,reference,2019-06-01,30,72.05441908310121,22,false
+Kampala,8645,Kampala,AirNow,reference,2019-07-01,31,76.87712016244625,26,true
+Kampala,8645,Kampala,AirNow,reference,2019-08-01,31,69.45103815937149,27,true
+Kampala,8645,Kampala,AirNow,reference,2019-09-01,30,65.79356060606061,22,false
+Kampala,8645,Kampala,AirNow,reference,2019-10-01,31,49.09034792368125,27,true
+Kampala,8645,Kampala,AirNow,reference,2019-11-01,30,56.74546630905328,30,true
+Kampala,8645,Kampala,AirNow,reference,2019-12-01,31,73.95700187969926,28,true
+Kampala,8645,Kampala,AirNow,reference,2020-01-01,31,83.86473429951691,24,true
+Kampala,8645,Kampala,AirNow,reference,2020-02-01,29,67.11833333333334,25,true
+Kampala,8645,Kampala,AirNow,reference,2020-03-01,31,53.15961270871984,28,true
+Kampala,8645,Kampala,AirNow,reference,2020-04-01,30,34.25188405797101,25,true
+Kampala,8645,Kampala,AirNow,reference,2020-05-01,31,38.30601639969489,26,true
+Kampala,8645,Kampala,AirNow,reference,2020-06-01,30,54.65313689430536,24,true
+Kampala,8645,Kampala,AirNow,reference,2020-07-01,31,70.97454575703799,28,true
+Kampala,8645,Kampala,AirNow,reference,2020-08-01,31,65.437822671156,27,true
+Kampala,8645,Kampala,AirNow,reference,2020-09-01,30,59.92528962791332,29,true
+Kampala,8645,Kampala,AirNow,reference,2020-10-01,31,52.76788638262323,15,false
+Kampala,8645,Kampala,AirNow,reference,2020-11-01,30,46.83796296296296,9,false
+Kampala,8645,Kampala,AirNow,reference,2021-01-01,31,66.54166666666667,1,false
+Kampala,8645,Kampala,AirNow,reference,2021-02-01,28,94.78171636477558,16,false
+Kampala,8645,Kampala,AirNow,reference,2021-03-01,31,50.27150537634408,31,true
+Kampala,8645,Kampala,AirNow,reference,2021-04-01,30,37.32833333333333,25,true
+Kampala,8645,Kampala,AirNow,reference,2021-05-01,31,48.8959842995169,24,true
+Kampala,8645,Kampala,AirNow,reference,2021-06-01,30,50.547135899814464,28,true
+Kampala,8645,Kampala,AirNow,reference,2021-07-01,31,59.0784272710162,22,false
+Kampala,8645,Kampala,AirNow,reference,2021-08-01,31,60.3207221019721,24,true
+Kampala,8645,Kampala,AirNow,reference,2021-09-01,30,49.502904040404026,30,true
+Kampala,8645,Kampala,AirNow,reference,2021-10-01,31,50.84523809523811,28,true
+Kampala,8645,Kampala,AirNow,reference,2021-11-01,30,55.25,28,true
+Kampala,8645,Kampala,AirNow,reference,2021-12-01,31,51.955121491411816,31,true
+Kampala,8645,Kampala,AirNow,reference,2022-01-01,31,68.34762833008448,27,true
+Kampala,8645,Kampala,AirNow,reference,2022-02-01,28,57.072916666666664,24,true
+Kampala,8645,Kampala,AirNow,reference,2022-03-01,31,49.958839406207844,26,true
+Kampala,8645,Kampala,AirNow,reference,2022-04-01,30,38.454071969696976,24,true
+Kampala,8645,Kampala,AirNow,reference,2022-05-01,31,43.050607981993856,24,true
+Kampala,8645,Kampala,AirNow,reference,2022-06-01,30,36.076569264069256,6,false
+Kampala,8645,Kampala,AirNow,reference,2022-09-01,30,49.805,5,false
+Kampala,8645,Kampala,AirNow,reference,2022-10-01,31,49.25460103754942,16,false
+Kampala,8645,Kampala,AirNow,reference,2022-11-01,30,47.08529667383214,15,false
+Kampala,8645,Kampala,AirNow,reference,2022-12-01,31,56.96252565584864,21,false
+Kampala,8645,Kampala,AirNow,reference,2023-01-01,31,55.35519017714742,16,false
+Kampala,8645,Kampala,AirNow,reference,2023-02-01,28,53.52173913043478,1,false
+Kampala,8645,Kampala,AirNow,reference,2023-03-01,31,36.53713768115942,4,false
+Kampala,8645,Kampala,AirNow,reference,2023-04-01,30,30.257129329004332,8,false
+Kampala,8645,Kampala,AirNow,reference,2023-05-01,31,32.37416659603921,9,false
+Kampala,8645,Kampala,AirNow,reference,2023-07-01,31,61.29166666666667,2,false
+Kampala,8645,Kampala,AirNow,reference,2023-08-01,31,47.93522408963585,17,false
+Kampala,8645,Kampala,AirNow,reference,2023-09-01,30,40.16456761288777,22,false
+Kampala,8645,Kampala,AirNow,reference,2023-10-01,31,29.8498317805383,28,true
+Kampala,8645,Kampala,AirNow,reference,2023-11-01,30,21.400362318840582,8,false
+Kampala,8645,Kampala,AirNow,reference,2023-12-01,31,56.78041968599033,24,true
+Kampala,8645,Kampala,AirNow,reference,2024-01-01,31,68.12775677378703,23,false
+Kampala,8645,Kampala,AirNow,reference,2024-02-01,29,40.573474317263134,21,false
+Kampala,8645,Kampala,AirNow,reference,2024-03-01,31,20.735777024907456,15,false
+Kampala,8645,Kampala,AirNow,reference,2024-04-01,30,15.111909298939048,25,true
+Kampala,8645,Kampala,AirNow,reference,2024-05-01,31,20.22045219672923,31,true
+Kampala,8645,Kampala,AirNow,reference,2024-06-01,30,41.38754180602007,26,true
+Kampala,8645,Kampala,AirNow,reference,2024-07-01,31,49.06600952687723,31,true
+Kampala,8645,Kampala,AirNow,reference,2024-08-01,31,43.85692894062459,26,true
+Kampala,8645,Kampala,AirNow,reference,2024-09-01,30,69.27683503884877,21,false
+Kampala,8645,Kampala,AirNow,reference,2024-10-01,31,95.50221783047867,30,true
+Kampala,8645,Kampala,AirNow,reference,2024-11-01,30,86.7598235098235,26,true
+Kampala,8645,Kampala,AirNow,reference,2024-12-01,31,107.68387096774192,31,true
+Kampala,8645,Kampala,AirNow,reference,2025-01-01,31,138.07130744993063,27,true
+Kampala,8645,Kampala,AirNow,reference,2025-02-01,28,120.5194318891011,22,true
+Kampala,8645,Kampala,AirNow,reference,2025-03-01,31,102.23131838231083,23,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2025-09-01,30,51.86261398737088,22,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2025-10-01,31,53.99005099846667,21,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2025-11-01,30,44.80405056436438,12,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2025-12-01,31,46.31146530218155,18,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-01-01,31,54.653953349827376,19,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-02-01,28,48.9693167771333,16,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-03-01,31,46.23354828224984,29,true
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-04-01,30,30.73189539688777,27,true
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-05-01,31,36.387171302990566,29,true
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-06-01,30,43.844371914359904,30,true
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-07-01,31,57.65995521907537,30,true
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-08-01,31,56.30328216044063,30,true
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-09-01,30,45.7264702359564,22,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-10-01,31,38.4133299512987,16,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-11-01,30,48.22001735130811,16,false
+Kampala,5714432,Makerere University Weather Station,AirGradient,low-cost,2026-12-01,31,46.06191025158417,12,false
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2025-10-01,31,62.983291697754815,30,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2025-11-01,30,72.40998999889926,29,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2025-12-01,31,75.72356898237014,31,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-01-01,31,79.3623356429356,22,false
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-02-01,28,66.19333287515848,28,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-03-01,31,65.05015362900428,31,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-04-01,30,48.75960706838383,28,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-05-01,31,54.781893913711215,27,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-06-01,30,73.64142114807694,21,false
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-07-01,31,83.95892572100273,31,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-08-01,31,79.97219504677798,31,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-09-01,30,62.93734683794467,30,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-10-01,31,54.585127395979434,31,true
+Kampala,5976204,Kyebando ,AirGradient,low-cost,2026-11-01,30,56.6904761904762,7,false
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2025-10-01,31,93.07422121563724,29,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2025-11-01,30,96.54474032442175,29,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2025-12-01,31,101.89453662364525,31,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-01-01,31,101.43902421233324,22,false
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-02-01,28,82.39866335761927,28,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-03-01,31,83.07916666666664,31,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-04-01,30,68.6398786780852,30,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-05-01,31,83.07336531514302,31,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-06-01,30,90.93333333333334,30,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-07-01,31,102.36317204301076,31,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-08-01,31,98.08306117678487,31,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-09-01,30,79.82166666666666,30,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-10-01,31,71.98541580400276,30,true
+Kampala,5987684,Sir Apollo Kagwa Road,AirGradient,low-cost,2026-11-01,30,75.61798036758562,7,false
+Kampala,5987686,Salama Road,AirGradient,low-cost,2025-10-01,31,59.785667643849884,29,true
+Kampala,5987686,Salama Road,AirGradient,low-cost,2025-11-01,30,68.83101179798052,29,true
+Kampala,5987686,Salama Road,AirGradient,low-cost,2025-12-01,31,70.8246336783434,31,true
+Kampala,5987686,Salama Road,AirGradient,low-cost,2026-01-01,31,74.63097565198912,20,false
+Kampala,5987686,Salama Road,AirGradient,low-cost,2026-02-01,28,60.15432014030191,28,true
+Kampala,5987686,Salama Road,AirGradient,low-cost,2026-03-01,31,54.344758064516114,31,true
+Kampala,5987686,Salama Road,AirGradient,low-cost,2026-04-01,30,41.53031510759772,30,true
+Kampala,5987686,Salama Road,AirGradient,low-cost,2026-05-01,31,47.25960357431255,31,true
+Kampala,5987686,Salama Road,AirGradient,low-cost,2026-06-01,30,58.61666666666668,25,true
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2025-10-01,31,54.29318855541811,4,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2025-11-01,30,,0,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2025-12-01,31,81.12736269040555,16,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-01-01,31,96.1716166051345,16,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-02-01,28,67.94031836449446,25,true
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-03-01,31,69.83103287987758,20,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-04-01,30,55.00559043937248,20,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-05-01,31,,0,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-06-01,30,,0,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-07-01,31,,0,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-08-01,31,,0,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-09-01,30,,0,false
+Kampala,5988718,Mpelerwe ,AirGradient,low-cost,2026-10-01,31,70.41578947368421,1,false
+Kampala,6094926,Nansana Municipal Council offices,AirGradient,low-cost,2025-10-01,31,40.909809068679635,3,false
+Kampala,6094926,Nansana Municipal Council offices,AirGradient,low-cost,2025-11-01,30,66.81455626329398,21,false
+Kampala,6094926,Nansana Municipal Council offices,AirGradient,low-cost,2025-12-01,31,70.67745396210753,24,true
+Kampala,6094926,Nansana Municipal Council offices,AirGradient,low-cost,2026-01-01,31,76.77017735192844,24,true
+Kampala,6094926,Nansana Municipal Council offices,AirGradient,low-cost,2026-02-01,28,68.09660950387854,22,true
+Kampala,6094926,Nansana Municipal Council offices,AirGradient,low-cost,2026-03-01,31,66.23136904257422,27,true
+Kampala,6094926,Nansana Municipal Council offices,AirGradient,low-cost,2026-04-01,30,52.26571474759032,20,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2025-11-01,30,54.77139444444452,1,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6112501,aq_g5_53,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2025-11-01,30,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6112502,aq_g5_48,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2025-11-01,30,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6112503,aq_g5_46,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6112504,aq_g5_97,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6112504,aq_g5_97,AirQo,low-cost,2025-11-01,30,,0,false
+Kampala,6112504,aq_g5_97,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6112504,aq_g5_97,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6112504,aq_g5_97,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6112504,aq_g5_97,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6112504,aq_g5_97,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6112504,aq_g5_97,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2025-11-01,30,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6112506,aq_g5_43,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2025-11-01,30,63.29086349206354,1,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6112507,aq_g520,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6112508,aq_43,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6112508,aq_43,AirQo,low-cost,2025-11-01,30,62.87313888888895,1,false
+Kampala,6112508,aq_43,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6112508,aq_43,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2025-11-01,30,81.71886111111124,1,false
+Kampala,6112510,aq_72,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6112510,aq_72,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2025-11-01,30,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6113133,airqo_g5567,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2025-11-01,30,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6113134,airqo_g5563,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2025-10-01,31,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2025-11-01,30,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2025-12-01,31,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-01-01,31,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-02-01,28,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-03-01,31,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-04-01,30,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-05-01,31,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-06-01,30,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-07-01,31,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-08-01,31,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-09-01,30,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-10-01,31,,0,false
+Kampala,6113203,Kabumbi Nansana,AirGradient,low-cost,2026-11-01,30,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2025-11-01,30,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6113240,airqo_g5446,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2025-11-01,30,27.579233333333377,1,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2025-12-01,31,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-01-01,31,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-03-01,31,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-04-01,30,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6113241,airqo_g5548,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6113252,airqo_g5449,AirQo,low-cost,2025-10-01,31,,0,false
+Kampala,6113252,airqo_g5449,AirQo,low-cost,2025-11-01,30,,0,false
+Kampala,6113252,airqo_g5449,AirQo,low-cost,2026-02-01,28,,0,false
+Kampala,6113252,airqo_g5449,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6113252,airqo_g5449,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6114036,Ntinda,AirGradient,low-cost,2025-10-01,31,33.330879649004814,1,false
+Kampala,6114036,Ntinda,AirGradient,low-cost,2025-11-01,30,55.00572330642047,29,true
+Kampala,6114036,Ntinda,AirGradient,low-cost,2025-12-01,31,58.91555501095954,31,true
+Kampala,6114036,Ntinda,AirGradient,low-cost,2026-01-01,31,65.32950538686254,14,false
+Kampala,6114036,Ntinda,AirGradient,low-cost,2026-06-01,30,48.854187569676704,26,true
+Kampala,6114036,Ntinda,AirGradient,low-cost,2026-07-01,31,61.440936185133225,31,true
+Kampala,6114036,Ntinda,AirGradient,low-cost,2026-08-01,31,56.65495558672278,31,true
+Kampala,6114036,Ntinda,AirGradient,low-cost,2026-09-01,30,44.72777777777777,30,true
+Kampala,6114036,Ntinda,AirGradient,low-cost,2026-10-01,31,37.709811827957,31,true
+Kampala,6114036,Ntinda,AirGradient,low-cost,2026-11-01,30,44.35402777777776,30,true
+Kampala,6114036,Ntinda,AirGradient,low-cost,2026-12-01,31,45.50034722222222,12,false
+Kampala,6336502,airqo_g5433,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6336502,airqo_g5433,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6336502,airqo_g5433,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6336502,airqo_g5433,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6336502,airqo_g5433,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6336502,airqo_g5433,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6336502,airqo_g5433,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6336502,airqo_g5433,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6336503,airqo_g5546,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6336503,airqo_g5546,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6336503,airqo_g5546,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6336503,airqo_g5546,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6336503,airqo_g5546,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6336503,airqo_g5546,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6336503,airqo_g5546,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6336503,airqo_g5546,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6336505,airqo_g5513,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6336505,airqo_g5513,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6336505,airqo_g5513,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6336505,airqo_g5513,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6336505,airqo_g5513,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6336505,airqo_g5513,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6336505,airqo_g5513,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6336505,airqo_g5513,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6336506,airqo_g5555,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6336506,airqo_g5555,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6336506,airqo_g5555,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6336506,airqo_g5555,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6336506,airqo_g5555,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6336506,airqo_g5555,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6336506,airqo_g5555,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6336506,airqo_g5555,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6336507,airqo_g5558,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6336507,airqo_g5558,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6336507,airqo_g5558,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6336507,airqo_g5558,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6336507,airqo_g5558,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6336507,airqo_g5558,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6336507,airqo_g5558,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6336507,airqo_g5558,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6336508,airqo_g5566,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6336508,airqo_g5566,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6336508,airqo_g5566,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6336508,airqo_g5566,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6336508,airqo_g5566,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6336508,airqo_g5566,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6336508,airqo_g5566,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6336508,airqo_g5566,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6336509,airqo_g5549,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6336509,airqo_g5549,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6336509,airqo_g5549,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6336509,airqo_g5549,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6336509,airqo_g5549,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6336509,airqo_g5549,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6336509,airqo_g5549,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6336509,airqo_g5549,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6336510,airqo_g5551,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6336510,airqo_g5551,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6336510,airqo_g5551,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6336510,airqo_g5551,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6336510,airqo_g5551,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6336510,airqo_g5551,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6336510,airqo_g5551,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6336510,airqo_g5551,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6336512,airqo_g5518,AirQo,low-cost,2026-05-01,31,,0,false
+Kampala,6336512,airqo_g5518,AirQo,low-cost,2026-06-01,30,,0,false
+Kampala,6336512,airqo_g5518,AirQo,low-cost,2026-07-01,31,,0,false
+Kampala,6336512,airqo_g5518,AirQo,low-cost,2026-08-01,31,,0,false
+Kampala,6336512,airqo_g5518,AirQo,low-cost,2026-09-01,30,,0,false
+Kampala,6336512,airqo_g5518,AirQo,low-cost,2026-10-01,31,,0,false
+Kampala,6336512,airqo_g5518,AirQo,low-cost,2026-11-01,30,,0,false
+Kampala,6336512,airqo_g5518,AirQo,low-cost,2026-12-01,31,,0,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2017-09-01,30,,0,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2017-10-01,31,37.43476888449714,24,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2017-11-01,30,44.51530534174699,30,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2017-12-01,31,51.66249466716858,30,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-01-01,31,71.87518126726992,31,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-02-01,28,48.988300892002016,23,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-03-01,31,37.974982650411704,24,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-04-01,30,26.068251161500587,19,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-05-01,31,24.66646003649785,23,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-06-01,30,38.437226678868356,29,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-07-01,31,39.2102243318276,24,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-08-01,31,40.61681547619047,24,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-09-01,30,38.089069346620846,21,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-10-01,31,32.778197022275975,26,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-11-01,30,34.71085313027657,23,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2018-12-01,31,40.8001640832286,31,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-01-01,31,42.71416546416547,6,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-02-01,28,44.827719155844164,24,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-03-01,31,37.23333333333333,30,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-04-01,30,24.212765465211117,28,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-05-01,31,19.705242181540804,20,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-06-01,30,,0,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-07-01,31,48.948484848484846,15,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-08-01,31,42.75694444444445,6,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-09-01,30,40.17447916666667,16,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-10-01,31,27.89352766798419,22,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-11-01,30,34.252083333333324,20,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2019-12-01,31,49.13949275362319,23,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-01-01,31,55.142045454545446,22,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-02-01,29,42.12808641975309,27,true
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-03-01,31,27.509259259259256,9,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-04-01,30,11.6875,2,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-05-01,31,10.430555555555555,6,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-06-01,30,11.745370370370372,9,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-09-01,30,40.5078125,16,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-10-01,31,35.715277777777786,18,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-11-01,30,33.897222222222226,15,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2020-12-01,31,46.66346153846154,13,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-01-01,31,41.245370370370374,9,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-02-01,28,60.06944444444444,9,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-03-01,31,34.938405797101446,23,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-04-01,30,21.095588235294116,17,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-05-01,31,31.125,5,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-06-01,30,30.639705882352942,17,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-07-01,31,42.56249999999999,22,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-08-01,31,46.63333333333334,15,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-09-01,30,40.013020833333336,16,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-10-01,31,39.00555555555556,15,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-11-01,30,42.471590909090914,22,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2021-12-01,31,35.62731481481482,18,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2022-01-01,31,40.44583333333333,10,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2022-05-01,31,21.75,1,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2022-06-01,30,17.166666666666668,1,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2022-07-01,31,27.0,1,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2022-08-01,31,27.5,2,false
+Kampala,6384166,"Kampala, Mulago National Referral Hospital, GEOHealth",GeoHealth,reference,2022-12-01,31,58.77083333333333,2,false
+Kampala,6456797,Makerere University College of computing,AirGradient,low-cost,2026-07-01,31,23.84791666666667,2,false
+Kampala,6456797,Makerere University College of computing,AirGradient,low-cost,2026-08-01,31,28.420773524720893,11,false
+Kampala,6466947,AirQo testing LAB,AirGradient,low-cost,2026-07-01,31,24.858333333333334,1,false
+Kampala,6466947,AirQo testing LAB,AirGradient,low-cost,2026-08-01,31,27.859848484848477,11,false
+Kampala,6466947,AirQo testing LAB,AirGradient,low-cost,2026-09-01,30,,0,false
+Kampala,6466947,AirQo testing LAB,AirGradient,low-cost,2026-10-01,31,,0,false
+Kampala,6552389,Islamic University in Uganda,AirGradient,low-cost,2026-12-01,31,34.185,5,false
+Nairobi,5994,Nairobi CBD,AirNow Kenya,reference,2018-04-01,30,3.3157894736842106,1,false
+Nairobi,5994,Nairobi CBD,AirNow Kenya,reference,2018-05-01,31,3.32046783625731,3,false
+Nairobi,5994,Nairobi CBD,AirNow Kenya,reference,2018-06-01,30,1.2857416267942585,5,false
+Nairobi,5994,Nairobi CBD,AirNow Kenya,reference,2018-07-01,31,0.11136363636363637,2,false
+Nairobi,5994,Nairobi CBD,AirNow Kenya,reference,2018-08-01,31,0.0,3,false
+Nairobi,5994,Nairobi CBD,AirNow Kenya,reference,2018-09-01,30,0.03333333333333333,3,false
+Nairobi,6317,Alliance Girls High,AirNow Kenya,reference,2018-04-01,30,10.599749373433584,2,false
+Nairobi,6317,Alliance Girls High,AirNow Kenya,reference,2018-05-01,31,6.920992063492063,4,false
+Nairobi,6317,Alliance Girls High,AirNow Kenya,reference,2018-06-01,30,19.890610047846888,4,false
+Nairobi,6317,Alliance Girls High,AirNow Kenya,reference,2018-07-01,31,13.0555232778917,6,false
+Nairobi,6317,Alliance Girls High,AirNow Kenya,reference,2018-08-01,31,11.198426423200859,7,false
+Nairobi,6317,Alliance Girls High,AirNow Kenya,reference,2018-09-01,30,10.31522727272727,2,false
+Nairobi,6317,Alliance Girls High,AirNow Kenya,reference,2018-10-01,31,7.509469696969697,4,false
+Nairobi,6317,Alliance Girls High,AirNow Kenya,reference,2018-11-01,30,6.775768967874231,4,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2022-09-01,30,17.120882330048723,7,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2022-10-01,31,13.460733695652173,4,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2022-11-01,30,9.163492063492063,3,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2022-12-01,31,11.151388888888889,3,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2023-01-01,31,18.00102604997342,15,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2023-02-01,28,20.884457671957673,3,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2023-06-01,30,26.35053030303031,25,true
+Nairobi,352507,Nairobi RR,AirNow,reference,2023-07-01,31,33.705,5,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2023-08-01,31,25.039694041867957,27,true
+Nairobi,352507,Nairobi RR,AirNow,reference,2023-09-01,30,27.398146135265698,30,true
+Nairobi,352507,Nairobi RR,AirNow,reference,2023-10-01,31,17.47954021784667,31,true
+Nairobi,352507,Nairobi RR,AirNow,reference,2023-11-01,30,11.27644927536232,24,true
+Nairobi,352507,Nairobi RR,AirNow,reference,2024-03-01,31,,0,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2025-01-01,31,0.6930555555555555,3,false
+Nairobi,352507,Nairobi RR,AirNow,reference,2025-02-01,28,1.219642857142857,7,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-01-01,31,,0,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-02-01,29,12.74892554347826,25,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-03-01,31,8.917511200716843,31,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-04-01,30,27.364965557980167,24,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-05-01,31,146.948881686701,26,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-06-01,30,56.55934055482562,26,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-07-01,31,19.42246867687307,24,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-08-01,31,15.643865753889171,23,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-09-01,30,11.989761214123886,19,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-10-01,31,11.834446012052897,30,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-11-01,30,10.062230053580095,30,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2024-12-01,31,12.47489902576077,30,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-01-01,31,13.778208581104133,16,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-02-01,28,14.199168397109437,17,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-03-01,31,10.128782912904738,21,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-04-01,30,9.294786693941125,19,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-05-01,31,9.14505096073517,5,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-06-01,30,14.712816672417759,5,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-07-01,31,14.131565489102915,20,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-08-01,31,14.301792170260724,21,false
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-09-01,30,13.702520185908886,25,true
+Nairobi,2156118,Nairobi,Clarity,low-cost,2025-10-01,31,12.433684210526316,1,false
+Nairobi,2388059,"Nyayo Embakasi, Nairobi",AirGradient,low-cost,2024-02-01,29,22.679709669643593,15,false
+Nairobi,2388059,"Nyayo Embakasi, Nairobi",AirGradient,low-cost,2024-03-01,31,17.024574474358438,17,false
+Nairobi,2388059,"Nyayo Embakasi, Nairobi",AirGradient,low-cost,2024-04-01,30,13.65009808251634,7,false
+Nairobi,2388059,"Nyayo Embakasi, Nairobi",AirGradient,low-cost,2024-05-01,31,19.693014015654505,8,false
+Nairobi,3394396,Nairobi CMR,AirNow,reference,2025-02-01,28,20.467803030303028,22,true
+Nairobi,3394396,Nairobi CMR,AirNow,reference,2025-03-01,31,21.38981481481482,27,true
+Nairobi,3394396,Nairobi CMR,AirNow,reference,2025-04-01,30,16.610736714975847,30,true
+Nairobi,3394396,Nairobi CMR,AirNow,reference,2025-05-01,31,17.199731182795695,31,true
+Nairobi,3394396,Nairobi CMR,AirNow,reference,2025-06-01,30,25.527666666666665,25,true
+Nairobi,3394397,Nairobi CMR,AirNow,reference,2025-02-01,28,,0,false
+Nairobi,3399524,Nairobi RR,AirNow,reference,2025-02-01,28,0.6778508771929824,5,false
+Nairobi,5119477,Kitisuru,AirGradient,low-cost,2025-07-01,31,,0,false
+Nairobi,5119477,Kitisuru,AirGradient,low-cost,2025-09-01,30,28.528684905529037,10,false
+Nairobi,5119477,Kitisuru,AirGradient,low-cost,2025-10-01,31,21.67373188047312,26,true
+Nairobi,5119477,Kitisuru,AirGradient,low-cost,2025-11-01,30,18.501883658639724,28,true
+Nairobi,5119477,Kitisuru,AirGradient,low-cost,2025-12-01,31,21.41980022419084,8,false
+Nairobi,5119477,Kitisuru,AirGradient,low-cost,2026-10-01,31,,0,false
+Nairobi,5119477,Kitisuru,AirGradient,low-cost,2026-11-01,30,17.022995169082126,30,true
+Nairobi,5119477,Kitisuru,AirGradient,low-cost,2026-12-01,31,,0,false
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2025-07-01,31,37.65025985075368,6,false
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2025-08-01,31,33.46756180880487,31,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2025-09-01,30,28.33378256091395,28,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2025-10-01,31,23.38942849184685,27,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2025-11-01,30,16.761835260992825,26,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2025-12-01,31,16.026535348214846,26,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-01-01,31,16.174432227120395,25,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-02-01,28,20.071259201728687,23,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-03-01,31,14.4231698180549,23,false
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-04-01,30,11.527015398550724,24,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-05-01,31,16.499447208214075,29,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-06-01,30,22.535909063012358,29,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-07-01,31,32.476672877846795,30,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-08-01,31,32.61678848586495,23,false
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-09-01,30,20.98906867588933,16,false
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-10-01,31,15.34828722002635,22,false
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-11-01,30,18.629499999999997,25,true
+Nairobi,5199863,Kihumo Village || Antenna Array,AirGradient,low-cost,2026-12-01,31,11.201546717171716,12,false
+Nairobi,5672958,KENBIFS01,Clean Air Catalyst,reference,2024-09-01,30,40.78029778827833,8,false
+Nairobi,5672958,KENBIFS01,Clean Air Catalyst,reference,2024-10-01,31,37.55256798844113,16,false
+Nairobi,5672958,KENBIFS01,Clean Air Catalyst,reference,2024-11-01,30,35.30863625452473,23,true
+Nairobi,5672958,KENBIFS01,Clean Air Catalyst,reference,2024-12-01,31,37.50980920361594,31,true
+Nairobi,5672958,KENBIFS01,Clean Air Catalyst,reference,2025-01-01,31,47.012221398770315,24,true
+Nairobi,5672958,KENBIFS01,Clean Air Catalyst,reference,2025-02-01,28,51.742868085067734,20,false
+Nairobi,5672958,KENBIFS01,Clean Air Catalyst,reference,2025-03-01,31,36.89864772273239,19,false
+Nairobi,5672958,KENBIFS01,Clean Air Catalyst,reference,2025-04-01,30,32.94403141142271,27,true
+Nairobi,5672958,KENBIFS01,Clean Air Catalyst,reference,2025-05-01,31,32.59935412728418,23,false
+Nairobi,5672959,KENBIMLK01,Clean Air Catalyst,reference,2024-09-01,30,21.557263372116058,24,true
+Nairobi,5672959,KENBIMLK01,Clean Air Catalyst,reference,2024-10-01,31,20.251810123753057,16,false
+Nairobi,5672959,KENBIMLK01,Clean Air Catalyst,reference,2024-11-01,30,18.33893746704816,24,true
+Nairobi,5672959,KENBIMLK01,Clean Air Catalyst,reference,2024-12-01,31,19.28324113746271,29,true
+Nairobi,5672959,KENBIMLK01,Clean Air Catalyst,reference,2025-01-01,31,28.851776739494376,23,false
+Nairobi,5672959,KENBIMLK01,Clean Air Catalyst,reference,2025-02-01,28,29.486816071800053,25,true
+Nairobi,5672959,KENBIMLK01,Clean Air Catalyst,reference,2025-03-01,31,25.62751495126863,14,false
+Nairobi,5672959,KENBIMLK01,Clean Air Catalyst,reference,2025-04-01,30,17.413916678749214,11,false
+Nairobi,6216058,Mukuru- Pipeline,AirGradient,low-cost,2026-01-01,31,30.741894570014097,5,false
+Nairobi,6216058,Mukuru- Pipeline,AirGradient,low-cost,2026-02-01,28,23.702741980768412,5,false
+Nairobi,6236592,Marurui,AirGradient,low-cost,2026-02-01,28,45.58825141920636,12,false
+Nairobi,6237507,Providence Academy ,AirGradient,low-cost,2026-02-01,28,23.440027436089984,8,false
+Nairobi,6237507,Providence Academy ,AirGradient,low-cost,2026-03-01,31,20.748042929292932,6,false
+Nairobi,6237507,Providence Academy ,AirGradient,low-cost,2026-04-01,30,8.690152691511388,14,false
+Nairobi,6237507,Providence Academy ,AirGradient,low-cost,2026-06-01,30,,0,false
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2019-08-01,31,23.271103896103895,11,false
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2019-09-01,30,22.591111111111108,30,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2019-10-01,31,14.124762422274847,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2019-11-01,30,15.356506427237509,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2019-12-01,31,14.589444444444444,30,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-01-01,31,15.891731745769857,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-02-01,29,16.917456154502574,28,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-03-01,31,17.662931492786303,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-04-01,30,12.678210868079288,30,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-05-01,31,14.103722880433404,30,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-06-01,30,21.136310700169396,28,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-07-01,31,25.8667015779919,31,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-08-01,31,25.562457892041934,31,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-09-01,30,23.311921850079745,30,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-10-01,31,18.56392968001627,31,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-11-01,30,14.399254468516482,30,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2020-12-01,31,13.32172322929444,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-01-01,31,16.4995180719234,31,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-02-01,28,18.82785266384482,28,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-03-01,31,18.230359147025812,27,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-04-01,30,12.801612180922524,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-05-01,31,18.309711617192082,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-06-01,30,22.076950425305686,24,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-07-01,31,24.469044434154792,31,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-08-01,31,25.476474911619224,31,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-09-01,30,22.34701895372254,28,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-10-01,31,18.889342395258833,31,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-11-01,30,16.25854647231459,27,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2021-12-01,31,14.111341244961933,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-01-01,31,16.849161944450568,31,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-02-01,28,20.78697047000619,28,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-03-01,31,18.35959314430276,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-04-01,30,15.89088321099191,28,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-05-01,31,18.552243879493457,31,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-06-01,30,18.888125420657186,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-07-01,31,22.848958333333332,8,false
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-08-01,31,21.97707800646397,18,false
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-09-01,30,22.724054454317614,19,false
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-10-01,31,17.599637983848517,15,false
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-11-01,30,14.76419794761005,23,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2022-12-01,31,15.68943741164034,28,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2023-01-01,31,17.05046020222971,29,true
+Nairobi,6326576,"Nairobi, University of Nairobi, Parklands Campus, GEOHealth",GeoHealth,reference,2023-02-01,28,21.805534038309382,23,true

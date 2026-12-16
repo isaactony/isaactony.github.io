@@ -1,0 +1,27 @@
+check_name,subject,observed,expected,status,note
+dry months in the calendar,Addis Ababa,4,4,pass,
+dry months in the calendar,Dar es Salaam,4,4,pass,
+dry months in the calendar,Kampala,4,4,pass,
+dry months in the calendar,Nairobi,4,4,pass,
+duplicate location hours,all,0,0,pass,
+rainfall months 1991 to 2020,Addis Ababa,360,360,pass,
+rainfall months 1991 to 2020,Dar es Salaam,360,360,pass,
+rainfall months 1991 to 2020,Kampala,360,360,pass,
+rainfall months 1991 to 2020,Nairobi,360,360,pass,
+satellite months 2019 to 2024,Addis Ababa,72,72,pass,
+satellite months 2019 to 2024,Dar es Salaam,72,72,pass,
+satellite months 2019 to 2024,Kampala,72,72,pass,
+satellite months 2019 to 2024,Nairobi,72,72,pass,
+satellite months with missing cells,Addis Ababa,0,0,pass,
+satellite months with missing cells,Dar es Salaam,0,0,pass,
+satellite months with missing cells,Kampala,0,0,pass,
+satellite months with missing cells,Nairobi,0,0,pass,
+unparsable values,all,0,0,pass,
+wet months in the calendar,Addis Ababa,4,4,pass,
+wet months in the calendar,Dar es Salaam,4,4,pass,
+wet months in the calendar,Kampala,4,4,pass,
+wet months in the calendar,Nairobi,4,4,pass,
+archive locations not found by the API,all,1,0,explained,"Location 352517 sits inside the Nairobi US Embassy files, all of it stamped UTC-01:00. Left out."
+hours coded -999 (missing),all,56712,0,explained,The US Embassy feeds write -999 for an hour with no reading. Dropped.
+other readings outside 0 to 1000,all,260,0,explained,"Small negative values and spikes, mostly at the US Embassy monitors. Dropped."
+readings with an offset other than UTC+3,all,7975,0,explained,"AirNow feeds stamped UTC-01:00: Addis Ababa Jacros (Sep 2021 to Apr 2023) and two Nairobi IDs (Sep 2022 to Jan 2023). The Jacros daily cycle runs about six hours early, so all are left out."
