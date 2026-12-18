@@ -228,3 +228,7 @@ body.wide .intro, body.wide .how { max-width: 44rem; }
   .collaborate { padding: 1.25rem 1.1rem 0.5rem; }
   .intro p.lead { font-size: 1.1rem; }
 }
+.facts { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+.facts strong { font-size: 1.15rem; }
+.theme-tag { margin: 0 0 0.3rem; font-size: 0.72rem !important; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent) !important; }
+.applications { color: var(--muted); max-width: 50rem; font-size: 0.98rem; border-top: 1px solid var(--rule); padding-top: 1rem; margin-top: 0.5rem; }

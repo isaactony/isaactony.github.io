@@ -5,42 +5,48 @@ wide: true
 <section class="intro">
   <p class="kicker">Postgraduate researcher · Jomo Kenyatta University of Agriculture and Technology</p>
   <h1>{{ site.title }}</h1>
-  <p class="lead">I'm a postgraduate student at JKUAT, focusing on database systems and cloud computing. My research interest is how data, cloud and AI systems can be built to support the decisions that shape people's lives and livelihoods, in food security, health, climate, public finance and financial inclusion.</p>
-  <p>I came to this from data and storage engineering. On this site I take open data from Kenya and the region, from government PDFs and humanitarian datasets to satellite rainfall and vegetation, and turn it into tested, reproducible databases that answer a specific question. Every study links to its code and its data.</p>
+  <p class="lead">I'm a postgraduate student at JKUAT researching data infrastructure and AI: how to build the storage, pipelines and models that let institutions in Kenya and East Africa turn scattered public data into evidence for decisions on food security, health, climate and public money.</p>
+  <p>My technical and professional experience is in data and storage engineering, and I hold a BSc in Statistics. That combination shapes how I work. I care about where data lives and how it moves, and about whether the numbers that come out the other end can be trusted. The studies on this site take open data, from government PDFs and humanitarian datasets to satellite rainfall and vegetation, through tested, reproducible pipelines, and every one links to its code and data.</p>
   <p class="actions"><a href="#collaborate">Work with me</a><a href="#research">Research interests</a><a href="#projects">Studies</a>{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}<a href="{{ site.github }}">GitHub</a></p>
 </section>
 
 <section class="facts" aria-label="At a glance">
-  <div><strong>{{ site.projects | size }}</strong><span>data studies, each with its code and data</span></div>
-  <div><strong>Postgraduate</strong><span>database systems and cloud, JKUAT</span></div>
-  <div><strong>Open</strong><span>to research assistantships and collaborations</span></div>
+  <div><strong>Data and storage engineering</strong><span>technical and professional experience</span></div>
+  <div><strong>BSc Statistics</strong><span>undergraduate degree</span></div>
+  <div><strong>Postgraduate, JKUAT</strong><span>database systems and cloud</span></div>
+  <div><strong>{{ site.projects | size }} studies</strong><span>each with its code and data</span></div>
 </section>
 
 <section id="research" class="research">
   <h2>Research interests</h2>
-  <p class="section-lead">I'm interested in four connected areas. Each one starts from a question about people's lives and depends on getting the data systems underneath it right.</p>
+  <p class="section-lead">My research sits where data infrastructure, AI and statistics meet. These are the questions I want to work on, and each one grows out of problems I ran into while building the studies below.</p>
   <div class="themes">
     <article class="theme">
-      <h3>Data infrastructure for public decisions</h3>
-      <p>How should public and humanitarian data be stored, versioned, tested and served so that a budget officer, a county planner or a relief agency can trace every number back to its source? I'm interested in database design, data quality testing and cloud data platforms that a small team in Kenya can run and afford.</p>
-      <p class="related">Related work: <a href="/projects/kenya-county-budgets/">county budgets</a>, <a href="/projects/kenya-aid-flows/">aid flows</a>, <a href="/projects/kenya-money-market-funds/">unit trusts</a></p>
+      <p class="theme-tag">Data infrastructure</p>
+      <h3>AI-ready data platforms for low-resource institutions</h3>
+      <p>Most public and humanitarian data in Kenya sits in PDFs, spreadsheets and portals that no model can use directly. I want to study what storage and pipeline architectures make that data queryable, versioned and fit for machine learning at a cost a county government, a regulator or an NGO can sustain. That means comparing open table formats, object storage and embedded engines such as DuckDB against managed cloud warehouses on cost, performance and how easily a small team can run them, and treating data quality tests as part of the platform rather than an afterthought.</p>
+      <p class="related">Grows out of: <a href="/projects/kenya-county-budgets/">county budgets</a>, <a href="/projects/kenya-aid-flows/">aid flows</a>, <a href="/projects/east-africa-air-quality/">air quality on AWS open data</a></p>
     </article>
     <article class="theme">
-      <h3>Earth observation, AI and early warning</h3>
-      <p>Satellite rainfall and vegetation data are now open and sit in the cloud, but they rarely reach the people who need to act on them in time. I'm interested in how these signals, and machine learning built on them, can warn of drought, crop failure and food crises early enough to matter.</p>
-      <p class="related">Related work: <a href="/projects/kenya-drought-early-warning/">drought early warning</a>, <a href="/projects/kenya-maize-drought/">maize prices and drought</a>, <a href="/projects/kenya-forest-loss/">forest loss</a></p>
+      <p class="theme-tag">AI and documents</p>
+      <h3>Trustworthy AI extraction from public records</h3>
+      <p>Budget reports, market bulletins and statistical releases are published as PDFs, and reading their tables by hand does not scale. Large language models and OCR can extract them, but a wrong figure in a budget or a fund report has real consequences. I want to measure how accurate AI extraction is on Kenyan public documents against hand-verified data, and design checks, such as totals that must reconcile and figures that must match across documents, that catch errors before they reach an analysis.</p>
+      <p class="related">Grows out of: <a href="/projects/kenya-money-market-funds/">unit trust bulletins</a>, <a href="/projects/kenya-special-funds/">special funds</a>, <a href="/projects/kenya-refugees/">refugee statistics packages</a></p>
     </article>
     <article class="theme">
-      <h3>Health and the environment</h3>
-      <p>Where people live decides how far they are from care and what air they breathe. I'm interested in combining facility registries, population grids and sensor networks to measure access and exposure, and in where low-cost sensors and satellite estimates can fill gaps in official monitoring.</p>
-      <p class="related">Related work: <a href="/projects/kenya-health-access/">health facility access</a>, <a href="/projects/east-africa-air-quality/">air quality in four capitals</a></p>
+      <p class="theme-tag">Machine learning and earth observation</p>
+      <h3>Forecasting food crises from satellite and market data</h3>
+      <p>In my drought study, a rainy season with less than 75% of normal rain was followed by a rise in the IPC crisis share in three out of four pastoral county rounds, while IPC's own projections missed by about six points on average. I want to test whether machine learning models built on CHIRPS rainfall, vegetation anomalies and market prices can forecast IPC phase changes at county level better than current projections, how far ahead, and with uncertainty that decision makers can understand. The processing should run on cloud-native geospatial data so it can be repeated every season.</p>
+      <p class="related">Grows out of: <a href="/projects/kenya-drought-early-warning/">drought early warning</a>, <a href="/projects/kenya-maize-drought/">maize prices and drought</a>, <a href="/projects/kenya-forest-loss/">forest loss</a></p>
     </article>
     <article class="theme">
-      <h3>Livelihoods, inclusion and displacement</h3>
-      <p>Mobile money, remittances, savings products and food imports all show how households cope. So do refugee registers. I'm interested in how administrative and market data can be joined up to show who is being reached and who is being left out.</p>
-      <p class="related">Related work: <a href="/projects/kenya-telecom-market/">mobile money</a>, <a href="/projects/kenya-remittances/">remittances</a>, <a href="/projects/kenya-food-balance/">food balance</a>, <a href="/projects/kenya-refugees/">refugees in Kenya</a></p>
+      <p class="theme-tag">Statistics</p>
+      <h3>Measuring well with coarse and conflicting data</h3>
+      <p>Official figures in the region are often rounded, revised, published at different levels or contradicted by another source. IPC reports shares in steps of five points, satellite air quality estimates disagree with ground monitors, and refugee registers change definitions between years. I want to work on statistical methods for these conditions, including calibration of low-cost sensors and satellite products, small-area estimates for counties and sub-counties, and honest uncertainty when the inputs are coarse.</p>
+      <p class="related">Grows out of: <a href="/projects/east-africa-air-quality/">satellite against ground monitors</a>, <a href="/projects/kenya-health-access/">health facility access</a>, <a href="/projects/kenya-food-balance/">food balance sheets</a></p>
     </article>
   </div>
+  <p class="applications">Areas I want this work to serve: food security and drought, health access and air quality, climate and land use, public finance and accountability, and financial inclusion and displacement.</p>
 </section>
 
 <section id="projects">
