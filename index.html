@@ -6,41 +6,46 @@ wide: true
   <p class="kicker">Postgraduate researcher · Jomo Kenyatta University of Agriculture and Technology</p>
   <h1>{{ site.title }}</h1>
   <p class="lead">I'm a postgraduate student at JKUAT interested in AI, data and data infrastructure for Africa: how the continent can build and own the infrastructure that holds its data, keep control of that data, and use it to build AI and data solutions for African problems.</p>
-  <p>My technical and professional experience is in data and storage engineering, and I hold a BSc in Statistics. That combination shapes how I work. I care about where data lives and how it moves, and about whether the numbers that come out the other end can be trusted. The studies on this site are applied examples. They take open data, from government PDFs and humanitarian datasets to satellite rainfall and vegetation, through tested, reproducible pipelines, and every one links to its code and data.</p>
-  <p class="actions"><a href="#collaborate">Work with me</a><a href="#research">Research interests</a><a href="#projects">Studies</a>{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}<a href="{{ site.github }}">GitHub</a></p>
-</section>
-
-<section class="facts" aria-label="At a glance">
-  <div><strong>Data and storage engineering</strong><span>technical and professional experience</span></div>
-  <div><strong>BSc Statistics</strong><span>undergraduate degree</span></div>
-  <div><strong>Postgraduate, JKUAT</strong><span>database systems and cloud</span></div>
-  <div><strong>{{ site.projects | size }} studies</strong><span>each with its code and data</span></div>
+  <p>My experience is in data and storage engineering, and I hold a BSc in Statistics. Below are the questions I want to research and the studies I have built from open African data, each with its code and data.</p>
+  <p class="actions"><a href="#projects">See the studies</a><a href="#collaborate">Work with me</a>{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}<a href="{{ site.github }}">GitHub</a></p>
 </section>
 
 <section id="research" class="research">
   <h2>Research interests</h2>
-  <p class="section-lead">Africa produces more data every year, but most of it is stored, processed and modelled on infrastructure owned and run outside the continent, and most of the AI it meets was trained on data from somewhere else. I want to research how African institutions can own the infrastructure, keep control of their data and build AI from it that solves problems in the African context. My interests fall into four connected areas.</p>
+  <p class="section-lead">How Africa can own the infrastructure that holds its data, keep control of that data, and build AI from it for African problems.</p>
   <div class="themes">
     <article class="theme">
       <p class="theme-tag">Data infrastructure</p>
       <h3>Sovereign data infrastructure for Africa</h3>
-      <p>What would it take for governments, universities and companies on the continent to run their critical data and AI workloads on infrastructure they control? I'm interested in the architecture of local and regional data centres, sovereign and hybrid cloud, and open-source data platforms, and in the engineering trade-offs that are specific to African conditions: unreliable power, expensive bandwidth, latency to distant cloud regions and the cost of skills. My background in storage engineering draws me to the storage and data layer in particular, from how data is replicated and protected to how it is made fast and affordable to query at scale.</p>
+      <p>How governments, universities and companies on the continent could run their data and AI workloads on infrastructure they control, at a cost African conditions allow.</p>
+      <details><summary>Read more</summary>
+        <p>What would it take for governments, universities and companies on the continent to run their critical data and AI workloads on infrastructure they control? I'm interested in the architecture of local and regional data centres, sovereign and hybrid cloud, and open-source data platforms, and in the engineering trade-offs that are specific to African conditions: unreliable power, expensive bandwidth, latency to distant cloud regions and the cost of skills. My background in storage engineering draws me to the storage and data layer in particular, from how data is replicated and protected to how it is made fast and affordable to query at scale.</p>
+      </details>
       <p class="related">First study: <a href="/projects/africa-data-infrastructure/">where Africa's data can live</a></p>
     </article>
     <article class="theme">
       <p class="theme-tag">Data governance and tenancy</p>
       <h3>Who holds the keys to African data</h3>
-      <p>Data residency, tenancy and control are technical questions as much as legal ones. Laws such as Kenya's Data Protection Act set out where personal data may go, but in a shared, multi-tenant cloud it is the system design that decides who can actually reach the data. I want to study the controls that let institutions keep that authority, including locally held encryption keys, residency-aware storage, federated query and privacy-preserving analysis, and how health, agricultural and financial data could be shared across institutions and borders without handing over control.</p>
+      <p>The encryption, storage and federated designs that let African institutions keep authority over their data in a shared cloud.</p>
+      <details><summary>Read more</summary>
+        <p>Data residency, tenancy and control are technical questions as much as legal ones. Laws such as Kenya's Data Protection Act set out where personal data may go, but in a shared, multi-tenant cloud it is the system design that decides who can actually reach the data. I want to study the controls that let institutions keep that authority, including locally held encryption keys, residency-aware storage, federated query and privacy-preserving analysis, and how health, agricultural and financial data could be shared across institutions and borders without handing over control.</p>
+      </details>
     </article>
     <article class="theme">
       <p class="theme-tag">Artificial intelligence</p>
       <h3>AI built from African data</h3>
-      <p>Models trained mostly on data from elsewhere tend to work less well on African languages, records and conditions. I'm interested in how the continent's own data, from public records and administrative systems to satellite imagery and local-language text, can be turned into training and evaluation datasets, and in how smaller, efficient models can be adapted and run on local infrastructure at a cost African institutions can carry. My statistics training makes me care about the evaluation as much as the model, and about knowing how uncertain a prediction is before anyone acts on it.</p>
+      <p>Turning the continent's own records, imagery and languages into training and evaluation data, and running efficient models locally.</p>
+      <details><summary>Read more</summary>
+        <p>Models trained mostly on data from elsewhere tend to work less well on African languages, records and conditions. I'm interested in how the continent's own data, from public records and administrative systems to satellite imagery and local-language text, can be turned into training and evaluation datasets, and in how smaller, efficient models can be adapted and run on local infrastructure at a cost African institutions can carry. My statistics training makes me care about the evaluation as much as the model, and about knowing how uncertain a prediction is before anyone acts on it.</p>
+      </details>
     </article>
     <article class="theme">
       <p class="theme-tag">Applications</p>
       <h3>Data and AI for the problems that shape livelihoods</h3>
-      <p>The point of the infrastructure is what it makes possible. I want to apply data platforms and AI to problems that decide how people live and earn a living here, including early warning for drought and food crises, access to health care, climate and land use, how public money is spent, and financial inclusion. This is where the studies on this site sit. Each one takes open African data from its raw source to a tested answer, and together they show how much of the work is getting the data right.</p>
+      <p>Applying data platforms and AI to drought, food security, health, climate, public money and financial inclusion. The studies below sit here.</p>
+      <details><summary>Read more</summary>
+        <p>The point of the infrastructure is what it makes possible. I want to apply data platforms and AI to problems that decide how people live and earn a living here, including early warning for drought and food crises, access to health care, climate and land use, how public money is spent, and financial inclusion. This is where the studies on this site sit. Each one takes open African data from its raw source to a tested answer, and together they show how much of the work is getting the data right.</p>
+      </details>
       <p class="related">Examples: <a href="/projects/kenya-drought-early-warning/">drought early warning</a>, <a href="/projects/kenya-health-access/">health facility access</a>, <a href="/projects/kenya-county-budgets/">county budgets</a>, <a href="/projects/kenya-telecom-market/">mobile money</a></p>
     </article>
   </div>

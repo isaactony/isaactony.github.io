@@ -206,7 +206,7 @@ body.wide .intro, body.wide .how { max-width: 44rem; }
 .facts span { color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
 
 .research { margin-top: 1rem; }
-.themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr)); gap: 1.25rem; margin: 1.5rem 0 1rem; }
+.themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 1.25rem 0 0.5rem; align-items: start; }
 .theme { border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 6px; padding: 1.1rem 1.25rem 0.4rem; }
 .theme h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
 .theme p { font-size: 0.95rem; color: var(--text); line-height: 1.6; }
@@ -232,3 +232,8 @@ body.wide .intro, body.wide .how { max-width: 44rem; }
 .facts strong { font-size: 1.15rem; }
 .theme-tag { margin: 0 0 0.3rem; font-size: 0.72rem !important; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent) !important; }
 .applications { color: var(--muted); max-width: 50rem; font-size: 0.98rem; border-top: 1px solid var(--rule); padding-top: 1rem; margin-top: 0.5rem; }
+
+.theme details { margin: 0 0 0.6rem; }
+.theme summary { cursor: pointer; color: var(--accent); font-size: 0.85rem; font-weight: 600; }
+.theme details p { margin-top: 0.5rem; }
+.theme .related { margin-top: 0; }
