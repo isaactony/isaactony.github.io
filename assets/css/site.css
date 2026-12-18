@@ -188,3 +188,43 @@ body.wide .intro, body.wide .how { max-width: 44rem; }
   .site-header nav { width: 100%; }
   .site-header nav a { margin-left: 0; margin-right: 1rem; }
 }
+
+/* Research profile on the home page. */
+.intro p.lead { font-size: 1.25rem; color: var(--text); line-height: 1.55; }
+.intro .actions a:nth-child(2) {
+  border: 1px solid var(--accent); text-decoration: none;
+  padding: 0.4rem 0.85rem; border-radius: 4px;
+}
+.section-lead { color: var(--muted); max-width: 44rem; font-size: 1.02rem; }
+
+.facts {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+  margin: 2.5rem 0 0; padding: 1.25rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+}
+.facts div { display: flex; flex-direction: column; gap: 0.15rem; }
+.facts strong { font-size: 1.5rem; font-weight: 650; line-height: 1.2; }
+.facts span { color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
+
+.research { margin-top: 1rem; }
+.themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(30rem, 1fr)); gap: 1.25rem; margin: 1.5rem 0 1rem; }
+.theme { border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 6px; padding: 1.1rem 1.25rem 0.4rem; }
+.theme h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+.theme p { font-size: 0.95rem; color: var(--text); line-height: 1.6; }
+.theme .related { font-size: 0.85rem; color: var(--muted); }
+
+.collaborate {
+  margin-top: 3.5rem; padding: 1.75rem 2rem 1rem; max-width: 50rem;
+  background: #f3f6fb; border-radius: 8px;
+}
+.collaborate h2 { margin-top: 0; }
+.collaborate .actions a:first-child {
+  background: var(--accent); color: #fff; text-decoration: none; padding: 0.45rem 0.9rem; border-radius: 4px;
+}
+.collaborate .actions { align-items: center; }
+
+@media (max-width: 40rem) {
+  .facts { grid-template-columns: 1fr; }
+  .themes { grid-template-columns: 1fr; }
+  .collaborate { padding: 1.25rem 1.1rem 0.5rem; }
+  .intro p.lead { font-size: 1.1rem; }
+}

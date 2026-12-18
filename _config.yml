@@ -1,11 +1,11 @@
 title: isaactonyloi
-description: Data projects on Kenyan public and financial data, from raw sources to tested models and dashboards.
+description: Postgraduate researcher at JKUAT (MSc Computer Information Systems) working on database systems, cloud and AI for food security, health, climate, public finance and livelihoods in Kenya.
 url: https://isaactony.github.io
-role: Data & analytics engineer
+role: MSc Computer Information Systems, JKUAT
 github: https://github.com/isaactony
 # Paste the LinkedIn profile URL here. The links stay hidden while it is empty.
 linkedin: https://www.linkedin.com/in/isaactonyloi/
-image: /assets/img/kenya-special-funds/special_share.png
+image: /assets/img/kenya-drought-early-warning/asal_timeline.png
 topics: [Finance, Telecom, Public finance, Food and environment, Health, Humanitarian]
 
 markdown: kramdown

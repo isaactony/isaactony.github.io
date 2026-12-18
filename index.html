@@ -3,16 +3,50 @@ layout: default
 wide: true
 ---
 <section class="intro">
-  <p class="kicker">{{ site.role }}</p>
+  <p class="kicker">Postgraduate researcher · Jomo Kenyatta University of Agriculture and Technology</p>
   <h1>{{ site.title }}</h1>
-  <p>My background is in data and storage engineering, but I also like to take a deep dive into analytics, and that is what this site is for. These are write-ups of analytics projects I've built, mostly with public Kenyan data. Each one starts from the original source files, goes through a tested database and ends in a set of dashboards, and every article links to the data behind it.</p>
-  <p>Most of my data engineering projects and case studies are on Medium, which you can find through my {% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% else %}LinkedIn{% endif %}. I'm open to data and analytics engineering opportunities.</p>
-  <p class="actions"><a href="#projects">See the projects</a><a href="{{ site.github }}">GitHub</a>{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}</p>
+  <p class="lead">I'm an MSc Computer Information Systems student at JKUAT, focusing on database systems and cloud computing. My research interest is how data, cloud and AI systems can be built to support the decisions that shape people's lives and livelihoods, in food security, health, climate, public finance and financial inclusion.</p>
+  <p>I came to this from data and storage engineering. On this site I take open data from Kenya and the region, from government PDFs and humanitarian datasets to satellite rainfall and vegetation, and turn it into tested, reproducible databases that answer a specific question. Every study links to its code and its data.</p>
+  <p class="actions"><a href="#collaborate">Work with me</a><a href="#research">Research interests</a><a href="#projects">Studies</a>{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}<a href="{{ site.github }}">GitHub</a></p>
+</section>
+
+<section class="facts" aria-label="At a glance">
+  <div><strong>{{ site.projects | size }}</strong><span>data studies, each with its code and data</span></div>
+  <div><strong>MSc CIS</strong><span>database systems and cloud, JKUAT</span></div>
+  <div><strong>Open</strong><span>to research assistantships and collaborations</span></div>
+</section>
+
+<section id="research" class="research">
+  <h2>Research interests</h2>
+  <p class="section-lead">I'm interested in four connected areas. Each one starts from a question about people's lives and depends on getting the data systems underneath it right.</p>
+  <div class="themes">
+    <article class="theme">
+      <h3>Data infrastructure for public decisions</h3>
+      <p>How should public and humanitarian data be stored, versioned, tested and served so that a budget officer, a county planner or a relief agency can trace every number back to its source? I'm interested in database design, data quality testing and cloud data platforms that a small team in Kenya can run and afford.</p>
+      <p class="related">Related work: <a href="/projects/kenya-county-budgets/">county budgets</a>, <a href="/projects/kenya-aid-flows/">aid flows</a>, <a href="/projects/kenya-money-market-funds/">unit trusts</a></p>
+    </article>
+    <article class="theme">
+      <h3>Earth observation, AI and early warning</h3>
+      <p>Satellite rainfall and vegetation data are now open and sit in the cloud, but they rarely reach the people who need to act on them in time. I'm interested in how these signals, and machine learning built on them, can warn of drought, crop failure and food crises early enough to matter.</p>
+      <p class="related">Related work: <a href="/projects/kenya-drought-early-warning/">drought early warning</a>, <a href="/projects/kenya-maize-drought/">maize prices and drought</a>, <a href="/projects/kenya-forest-loss/">forest loss</a></p>
+    </article>
+    <article class="theme">
+      <h3>Health and the environment</h3>
+      <p>Where people live decides how far they are from care and what air they breathe. I'm interested in combining facility registries, population grids and sensor networks to measure access and exposure, and in where low-cost sensors and satellite estimates can fill gaps in official monitoring.</p>
+      <p class="related">Related work: <a href="/projects/kenya-health-access/">health facility access</a>, <a href="/projects/east-africa-air-quality/">air quality in four capitals</a></p>
+    </article>
+    <article class="theme">
+      <h3>Livelihoods, inclusion and displacement</h3>
+      <p>Mobile money, remittances, savings products and food imports all show how households cope. So do refugee registers. I'm interested in how administrative and market data can be joined up to show who is being reached and who is being left out.</p>
+      <p class="related">Related work: <a href="/projects/kenya-telecom-market/">mobile money</a>, <a href="/projects/kenya-remittances/">remittances</a>, <a href="/projects/kenya-food-balance/">food balance</a>, <a href="/projects/kenya-refugees/">refugees in Kenya</a></p>
+    </article>
+  </div>
 </section>
 
 <section id="projects">
-  <h2>Projects</h2>
-  <div class="filters" role="group" aria-label="Show projects by topic">
+  <h2>Studies</h2>
+  <p class="section-lead">Each study asks one question of open data, builds a tested database to answer it and reports what it found, with the code and the data to check it.</p>
+  <div class="filters" role="group" aria-label="Show studies by topic">
     <button type="button" data-topic="all" aria-pressed="true">All</button>
     {% for t in site.topics %}<button type="button" data-topic="{{ t }}" aria-pressed="false">{{ t }}</button>
     {% endfor %}
@@ -35,10 +69,16 @@ wide: true
 
 <section id="how-i-work" class="how">
   <h2>How I work</h2>
-  <p>Most of these projects start with documents rather than a clean dataset, usually PDFs published by a regulator or a government agency. I keep the original files, record where each one came from with its hash, and read the tables out with Python so that every number can be traced back to the page and line it was printed on.</p>
-  <p>From there everything goes into Postgres and is modelled in dbt, in layers from raw text to staging, intermediate models and marts. Before I write about a figure I check it against the documents themselves, whether the parts add up to the totals, whether the same number is printed the same way in two places, and whether a table is just last quarter's table again. In the recent projects every failure gets a written reason, and the build stops if a new one appears without one.</p>
-  <p>The dashboards are Metabase, defined in YAML and deployed through its API, so they live in the repository with the models. The articles come last, and each one links to its code and to the data as CSV files.</p>
-  <p class="stack">Python · Postgres and PostGIS · dbt · Metabase · pdftotext and OCR · rasterio · Docker</p>
+  <p>Most of these studies start with documents rather than a clean dataset, usually PDFs from a regulator or a government agency, or files from the Humanitarian Data Exchange and the open data registries on AWS. I keep the original files, record where each one came from, and read the tables out with Python so that every number can be traced back to the page it was printed on or the raster it was measured from.</p>
+  <p>Everything then goes into a database, Postgres or DuckDB, and is modelled in dbt in layers from raw data to tested marts. Before I write about a figure I check it against the sources, whether the parts add up to the totals and whether the same number appears the same way in two places. Every check that fails gets a written reason, and the build stops if a new one appears without one. The results go into Metabase dashboards or Streamlit apps, and the write-ups link to the code and to the data as CSV files, so anyone can repeat the work.</p>
+  <p class="stack">Python · SQL · Postgres and PostGIS · DuckDB · dbt · Metabase · Streamlit · rasterio · Docker · AWS open data</p>
+</section>
+
+<section id="collaborate" class="collaborate">
+  <h2>Work with me</h2>
+  <p>I'm looking for research opportunities in AI, data and cloud systems and how they can improve food security, health, climate resilience and livelihoods. That could be a research assistantship, a joint study with a university or research institute, or data and cloud work for an NGO or public agency that wants its evidence to be open and reproducible.</p>
+  <p>I can bring the data side of a research team: finding and cleaning the sources, designing the database, building tested pipelines on cloud or local infrastructure, and reporting the results in a form that holds up to scrutiny.</p>
+  <p class="actions">{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">Message me on LinkedIn</a>{% endif %}<a href="{{ site.github }}">See my code on GitHub</a></p>
 </section>
 
 <script>
