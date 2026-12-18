@@ -6,7 +6,7 @@ github: https://github.com/isaactony
 # Paste the LinkedIn profile URL here. The links stay hidden while it is empty.
 linkedin: https://www.linkedin.com/in/isaactonyloi/
 image: /assets/img/kenya-drought-early-warning/asal_timeline.png
-topics: [Finance, Telecom, Public finance, Food and environment, Health, Humanitarian]
+topics: [Finance, Telecom, Public finance, Food and environment, Health, Humanitarian, Data infrastructure]
 
 markdown: kramdown
 kramdown:
