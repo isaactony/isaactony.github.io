@@ -5,8 +5,8 @@ wide: true
 <section class="intro">
   <p class="kicker">Postgraduate researcher · Jomo Kenyatta University of Agriculture and Technology</p>
   <h1>{{ site.title }}</h1>
-  <p class="lead">I'm a postgraduate student at JKUAT researching data infrastructure and AI: how to build the storage, pipelines and models that let institutions in Kenya and East Africa turn scattered public data into evidence for decisions on food security, health, climate and public money.</p>
-  <p>My technical and professional experience is in data and storage engineering, and I hold a BSc in Statistics. That combination shapes how I work. I care about where data lives and how it moves, and about whether the numbers that come out the other end can be trusted. The studies on this site take open data, from government PDFs and humanitarian datasets to satellite rainfall and vegetation, through tested, reproducible pipelines, and every one links to its code and data.</p>
+  <p class="lead">I'm a postgraduate student at JKUAT interested in AI, data and data infrastructure for Africa: how the continent can build and own the infrastructure that holds its data, keep control of that data, and use it to build AI and data solutions for African problems.</p>
+  <p>My technical and professional experience is in data and storage engineering, and I hold a BSc in Statistics. That combination shapes how I work. I care about where data lives and how it moves, and about whether the numbers that come out the other end can be trusted. The studies on this site are applied examples. They take open data, from government PDFs and humanitarian datasets to satellite rainfall and vegetation, through tested, reproducible pipelines, and every one links to its code and data.</p>
   <p class="actions"><a href="#collaborate">Work with me</a><a href="#research">Research interests</a><a href="#projects">Studies</a>{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}<a href="{{ site.github }}">GitHub</a></p>
 </section>
 
@@ -19,34 +19,30 @@ wide: true
 
 <section id="research" class="research">
   <h2>Research interests</h2>
-  <p class="section-lead">My research sits where data infrastructure, AI and statistics meet. These are the questions I want to work on, and each one grows out of problems I ran into while building the studies below.</p>
+  <p class="section-lead">Africa produces more data every year, but most of it is stored, processed and modelled on infrastructure owned and run outside the continent, and most of the AI it meets was trained on data from somewhere else. I want to research how African institutions can own the infrastructure, keep control of their data and build AI from it that solves problems in the African context. My interests fall into four connected areas.</p>
   <div class="themes">
     <article class="theme">
       <p class="theme-tag">Data infrastructure</p>
-      <h3>AI-ready data platforms for low-resource institutions</h3>
-      <p>Most public and humanitarian data in Kenya sits in PDFs, spreadsheets and portals that no model can use directly. I want to study what storage and pipeline architectures make that data queryable, versioned and fit for machine learning at a cost a county government, a regulator or an NGO can sustain. That means comparing open table formats, object storage and embedded engines such as DuckDB against managed cloud warehouses on cost, performance and how easily a small team can run them, and treating data quality tests as part of the platform rather than an afterthought.</p>
-      <p class="related">Grows out of: <a href="/projects/kenya-county-budgets/">county budgets</a>, <a href="/projects/kenya-aid-flows/">aid flows</a>, <a href="/projects/east-africa-air-quality/">air quality on AWS open data</a></p>
+      <h3>Sovereign data infrastructure for Africa</h3>
+      <p>What would it take for governments, universities and companies on the continent to run their critical data and AI workloads on infrastructure they control? I'm interested in the architecture of local and regional data centres, sovereign and hybrid cloud, and open-source data platforms, and in the engineering trade-offs that are specific to African conditions: unreliable power, expensive bandwidth, latency to distant cloud regions and the cost of skills. My background in storage engineering draws me to the storage and data layer in particular, from how data is replicated and protected to how it is made fast and affordable to query at scale.</p>
     </article>
     <article class="theme">
-      <p class="theme-tag">AI and documents</p>
-      <h3>Trustworthy AI extraction from public records</h3>
-      <p>Budget reports, market bulletins and statistical releases are published as PDFs, and reading their tables by hand does not scale. Large language models and OCR can extract them, but a wrong figure in a budget or a fund report has real consequences. I want to measure how accurate AI extraction is on Kenyan public documents against hand-verified data, and design checks, such as totals that must reconcile and figures that must match across documents, that catch errors before they reach an analysis.</p>
-      <p class="related">Grows out of: <a href="/projects/kenya-money-market-funds/">unit trust bulletins</a>, <a href="/projects/kenya-special-funds/">special funds</a>, <a href="/projects/kenya-refugees/">refugee statistics packages</a></p>
+      <p class="theme-tag">Data governance and tenancy</p>
+      <h3>Who holds the keys to African data</h3>
+      <p>Data residency, tenancy and control are technical questions as much as legal ones. Laws such as Kenya's Data Protection Act set out where personal data may go, but in a shared, multi-tenant cloud it is the system design that decides who can actually reach the data. I want to study the controls that let institutions keep that authority, including locally held encryption keys, residency-aware storage, federated query and privacy-preserving analysis, and how health, agricultural and financial data could be shared across institutions and borders without handing over control.</p>
     </article>
     <article class="theme">
-      <p class="theme-tag">Machine learning and earth observation</p>
-      <h3>Forecasting food crises from satellite and market data</h3>
-      <p>In my drought study, a rainy season with less than 75% of normal rain was followed by a rise in the IPC crisis share in three out of four pastoral county rounds, while IPC's own projections missed by about six points on average. I want to test whether machine learning models built on CHIRPS rainfall, vegetation anomalies and market prices can forecast IPC phase changes at county level better than current projections, how far ahead, and with uncertainty that decision makers can understand. The processing should run on cloud-native geospatial data so it can be repeated every season.</p>
-      <p class="related">Grows out of: <a href="/projects/kenya-drought-early-warning/">drought early warning</a>, <a href="/projects/kenya-maize-drought/">maize prices and drought</a>, <a href="/projects/kenya-forest-loss/">forest loss</a></p>
+      <p class="theme-tag">Artificial intelligence</p>
+      <h3>AI built from African data</h3>
+      <p>Models trained mostly on data from elsewhere tend to work less well on African languages, records and conditions. I'm interested in how the continent's own data, from public records and administrative systems to satellite imagery and local-language text, can be turned into training and evaluation datasets, and in how smaller, efficient models can be adapted and run on local infrastructure at a cost African institutions can carry. My statistics training makes me care about the evaluation as much as the model, and about knowing how uncertain a prediction is before anyone acts on it.</p>
     </article>
     <article class="theme">
-      <p class="theme-tag">Statistics</p>
-      <h3>Measuring well with coarse and conflicting data</h3>
-      <p>Official figures in the region are often rounded, revised, published at different levels or contradicted by another source. IPC reports shares in steps of five points, satellite air quality estimates disagree with ground monitors, and refugee registers change definitions between years. I want to work on statistical methods for these conditions, including calibration of low-cost sensors and satellite products, small-area estimates for counties and sub-counties, and honest uncertainty when the inputs are coarse.</p>
-      <p class="related">Grows out of: <a href="/projects/east-africa-air-quality/">satellite against ground monitors</a>, <a href="/projects/kenya-health-access/">health facility access</a>, <a href="/projects/kenya-food-balance/">food balance sheets</a></p>
+      <p class="theme-tag">Applications</p>
+      <h3>Data and AI for the problems that shape livelihoods</h3>
+      <p>The point of the infrastructure is what it makes possible. I want to apply data platforms and AI to problems that decide how people live and earn a living here, including early warning for drought and food crises, access to health care, climate and land use, how public money is spent, and financial inclusion. This is where the studies on this site sit. Each one takes open African data from its raw source to a tested answer, and together they show how much of the work is getting the data right.</p>
+      <p class="related">Examples: <a href="/projects/kenya-drought-early-warning/">drought early warning</a>, <a href="/projects/kenya-health-access/">health facility access</a>, <a href="/projects/kenya-county-budgets/">county budgets</a>, <a href="/projects/kenya-telecom-market/">mobile money</a></p>
     </article>
   </div>
-  <p class="applications">Areas I want this work to serve: food security and drought, health access and air quality, climate and land use, public finance and accountability, and financial inclusion and displacement.</p>
 </section>
 
 <section id="projects">
