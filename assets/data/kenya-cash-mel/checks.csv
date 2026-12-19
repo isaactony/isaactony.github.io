@@ -1,0 +1,48 @@
+check_name,subject,actual,expected,status,note
+Baseline balance (standardised difference under 0.1),OC2.2 Share of households with a metal roof,,between -0.1 and 0.1,explained,No variation at baseline: every eligible household had a thatched roof by design
+Households with a recorded payment,Treatment,482,485,explained,"The paper says 485 households had been paid by endline. The data has payment dates for 482, so OP1.1 counts only households with a recorded date and may understate reach slightly"
+Single recipients whose sex could be identified,"Treatment, single recipients",89,110,explained,Sex of a single recipient is taken from which spouse row holds psychological survey data. Unknown cases count as not women in OP2.1
+Attrition matches the paper,Spillover control,0.071,0.071,pass,
+Baseline balance (standardised difference under 0.1),G1 Monthly non-durable spending per household,-0.047,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC1.1 Food security index,-0.001,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC1.2 Share of respondents who slept hungry in the past week,-0.017,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC1.3 Days children went a whole day without food in the past month,-0.075,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC2.1 Value of non-land assets per household,-0.009,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC2.3 Value of livestock per household,-0.042,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),"OC3.1 Monthly revenue from farm, livestock and business",-0.082,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC4.1 Psychological wellbeing index,0.027,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC4.2 Depression score (CES-D),-0.045,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC5.1 Health index,0.029,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC5.2 Education index,-0.059,between -0.1 and 0.1,pass,
+Baseline balance (standardised difference under 0.1),OC5.3 Women's empowerment index,-0.063,between -0.1 and 0.1,pass,
+Effect matches the paper,G1 Monthly non-durable spending per household,"effect 35.66, SE 5.85, control mean 157.61, N 940","effect 35.66, SE 5.85, control mean 157.61, N 940",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC1.1 Food security index,"effect 0.26, SE 0.06, control mean 0.0, N 940","effect 0.26, SE 0.06, control mean 0.0, N 940",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC1.2 Share of respondents who slept hungry in the past week,"effect -0.07, SE 0.02, control mean 0.23, N 940","effect -0.07, SE 0.02, control mean 0.23, N 940",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC1.3 Days children went a whole day without food in the past month,"effect -0.14, SE 0.08, control mean 0.33, N 852","effect -0.14, SE 0.08, control mean 0.33, N 852",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC2.1 Value of non-land assets per household,"effect 301.51, SE 27.25, control mean 494.8, N 940","effect 301.51, SE 27.25, control mean 494.8, N 940",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC2.2 Share of households with a metal roof,"effect 0.24, SE 0.03, control mean 0.16, N 940","effect 0.24, SE 0.03, control mean 0.16, N 940",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC2.3 Value of livestock per household,"effect 83.18, SE 15.22, control mean 166.82, N 940","effect 83.18, SE 15.22, control mean 166.82, N 940",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,"OC3.1 Monthly revenue from farm, livestock and business","effect 16.15, SE 5.88, control mean 48.98, N 940","effect 16.15, SE 5.88, control mean 48.98, N 940",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC4.1 Psychological wellbeing index,"effect 0.26, SE 0.05, control mean -0.0, N 1474","effect 0.26, SE 0.05, control mean -0.0, N 1474",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC4.2 Depression score (CES-D),"effect -1.16, SE 0.44, control mean 26.48, N 1474","effect -1.16, SE 0.44, control mean 26.48, N 1474",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC5.1 Health index,"effect -0.03, SE 0.06, control mean -0.0, N 940","effect -0.03, SE 0.06, control mean -0.0, N 940",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC5.2 Education index,"effect 0.08, SE 0.06, control mean 0.0, N 823","effect 0.08, SE 0.06, control mean 0.0, N 823",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Effect matches the paper,OC5.3 Women's empowerment index,"effect -0.01, SE 0.07, control mean 0.0, N 698","effect -0.01, SE 0.07, control mean -0.0, N 698",pass,"Published values are rounded to two decimals, so a gap of 0.01 is allowed"
+Every treatment household has one recipient group and one transfer arm,Treatment,503,503,pass,
+Households found again at endline,Treatment villages,940,940,pass,
+Households in study,All arms,1440,1440,pass,
+Households surveyed at baseline,Treatment villages,1008,1008,pass,"Pure control households were only chosen at endline, so they have no baseline"
+Indicator has baseline and endline values,G1 Monthly non-durable spending per household,"baseline 1008, endline 1372",both above 0,pass,
+Indicator has baseline and endline values,OC1.1 Food security index,"baseline 1008, endline 1372",both above 0,pass,
+Indicator has baseline and endline values,OC1.2 Share of respondents who slept hungry in the past week,"baseline 1008, endline 1372",both above 0,pass,
+Indicator has baseline and endline values,OC1.3 Days children went a whole day without food in the past month,"baseline 906, endline 1229",both above 0,pass,
+Indicator has baseline and endline values,OC2.1 Value of non-land assets per household,"baseline 1008, endline 1372",both above 0,pass,
+Indicator has baseline and endline values,OC2.2 Share of households with a metal roof,"baseline 1008, endline 1372",both above 0,pass,
+Indicator has baseline and endline values,OC2.3 Value of livestock per household,"baseline 1008, endline 1372",both above 0,pass,
+Indicator has baseline and endline values,"OC3.1 Monthly revenue from farm, livestock and business","baseline 1008, endline 1372",both above 0,pass,
+Indicator has baseline and endline values,OC4.1 Psychological wellbeing index,"baseline 1569, endline 2140",both above 0,pass,
+Indicator has baseline and endline values,OC4.2 Depression score (CES-D),"baseline 1569, endline 2140",both above 0,pass,
+Indicator has baseline and endline values,OC5.1 Health index,"baseline 1008, endline 1372",both above 0,pass,
+Indicator has baseline and endline values,OC5.2 Education index,"baseline 853, endline 1174",both above 0,pass,
+Indicator has baseline and endline values,OC5.3 Women's empowerment index,"baseline 751, endline 1010",both above 0,pass,
+Treatment households enrolled,Treatment,503,503,pass,

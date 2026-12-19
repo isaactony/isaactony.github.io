@@ -1,0 +1,1561 @@
+indicator_id,village,study_arm,n,endline_mean
+G1,Village 015,Spillover control,8,223.27069759368896
+G1,Village 015,Treatment,7,158.10852268763952
+G1,Village 016,Spillover control,10,142.2208122253418
+G1,Village 016,Treatment,9,224.0444327460395
+G1,Village 022,Spillover control,10,132.8885269165039
+G1,Village 022,Treatment,9,164.29659536149768
+G1,Village 023,Spillover control,11,152.7105088667436
+G1,Village 023,Treatment,11,135.60631543939763
+G1,Village 046,Spillover control,20,119.41573734283448
+G1,Village 046,Treatment,17,206.11624078189627
+G1,Village 047,Spillover control,14,187.81353541782923
+G1,Village 047,Treatment,14,251.17364774431502
+G1,Village 055,Spillover control,11,157.75837568803266
+G1,Village 055,Treatment,9,166.1339077419705
+G1,Village 061,Spillover control,8,163.15219116210938
+G1,Village 061,Treatment,9,237.28296025594076
+G1,Village 071,Spillover control,3,173.30010732014975
+G1,Village 071,Treatment,4,261.62365341186523
+G1,Village 073,Spillover control,13,135.48309443547174
+G1,Village 073,Treatment,12,137.5354216893514
+G1,Village 074,Spillover control,9,165.72293599446616
+G1,Village 074,Treatment,9,203.29684363471137
+G1,Village 076,Spillover control,5,243.04833984375
+G1,Village 076,Treatment,4,199.28259181976318
+G1,Village 079,Spillover control,5,141.7287368774414
+G1,Village 079,Treatment,5,175.2205810546875
+G1,Village 080,Spillover control,3,136.70288467407227
+G1,Village 080,Treatment,2,269.5642318725586
+G1,Village 081,Spillover control,7,147.75366428920202
+G1,Village 081,Treatment,8,187.58054447174072
+G1,Village 082,Spillover control,5,155.55972595214843
+G1,Village 082,Treatment,6,183.68463516235352
+G1,Village 085,Spillover control,8,200.6518039703369
+G1,Village 085,Treatment,10,165.85731048583983
+G1,Village 089,Spillover control,5,144.89238586425782
+G1,Village 089,Treatment,6,209.66089948018393
+G1,Village 090,Spillover control,6,129.13898340861002
+G1,Village 090,Treatment,7,199.71247809273856
+G1,Village 091,Spillover control,6,114.25841649373372
+G1,Village 091,Treatment,5,123.29988327026368
+G1,Village 092,Spillover control,8,126.4006199836731
+G1,Village 092,Treatment,7,168.36648014613561
+G1,Village 093,Spillover control,6,191.7867889404297
+G1,Village 093,Treatment,8,188.04622554779053
+G1,Village 095,Spillover control,5,135.14989776611327
+G1,Village 095,Treatment,7,171.30377742222376
+G1,Village 100,Spillover control,5,256.3924987792969
+G1,Village 100,Treatment,5,220.4408966064453
+G1,Village 105,Spillover control,7,216.41885702950614
+G1,Village 105,Treatment,8,178.46894454956055
+G1,Village 109,Spillover control,3,97.31040445963542
+G1,Village 109,Treatment,4,65.00495529174805
+G1,Village 110,Spillover control,3,215.44612630208334
+G1,Village 110,Treatment,2,133.7948760986328
+G1,Village 115,Spillover control,1,393.49951171875
+G1,Village 115,Treatment,3,149.7462501525879
+G1,Village 116,Spillover control,6,91.52306874593098
+G1,Village 116,Treatment,8,157.78184700012207
+G1,Village 124,Spillover control,6,138.9809373219808
+G1,Village 124,Treatment,5,131.46624984741212
+G1,Village 128,Spillover control,9,121.01459079318576
+G1,Village 128,Treatment,8,175.23477840423584
+G1,Village 129,Spillover control,10,159.1935012817383
+G1,Village 129,Treatment,10,189.30884323120117
+G1,Village 133,Spillover control,4,126.22064876556396
+G1,Village 133,Treatment,4,161.5498924255371
+G1,Village 134,Spillover control,4,155.2315444946289
+G1,Village 134,Treatment,3,152.93649291992188
+G1,Village 139,Spillover control,8,147.24807834625244
+G1,Village 139,Treatment,8,264.29840183258057
+G1,Village 142,Spillover control,9,154.8098644680447
+G1,Village 142,Treatment,9,170.50937281714545
+G1,Village 172,Spillover control,7,150.07311194283622
+G1,Village 172,Treatment,6,202.03458722432455
+G1,Village 180,Spillover control,10,178.6972686767578
+G1,Village 180,Treatment,10,216.0247688293457
+G1,Village 188,Spillover control,10,155.6447608947754
+G1,Village 188,Treatment,10,222.83179321289063
+G1,Village 195,Spillover control,8,145.55364418029785
+G1,Village 195,Treatment,10,132.45511779785156
+G1,Village 204,Spillover control,13,164.19514876145584
+G1,Village 204,Treatment,12,217.26929346720377
+G1,Village 205,Spillover control,9,144.1940458085802
+G1,Village 205,Treatment,7,217.08172171456474
+G1,Village 208,Spillover control,12,171.5808162689209
+G1,Village 208,Treatment,13,164.84129568246695
+G1,Village 214,Spillover control,5,194.6981628417969
+G1,Village 214,Treatment,6,126.72472763061523
+G1,Village 216,Spillover control,5,159.00021209716797
+G1,Village 216,Treatment,4,322.7885513305664
+G1,Village 217,Spillover control,16,140.04829835891724
+G1,Village 217,Treatment,17,172.60688871495864
+G1,Village 218,Spillover control,7,115.20694269452777
+G1,Village 218,Treatment,6,212.62424977620444
+G1,Village 222,Spillover control,9,218.3830083211263
+G1,Village 222,Treatment,8,260.77942085266113
+G1,Village 236,Spillover control,7,169.3510480608259
+G1,Village 236,Treatment,8,218.781587600708
+G1,Village 237,Spillover control,18,156.44605763753256
+G1,Village 237,Treatment,16,261.20982456207275
+G1,Village 254,Spillover control,12,174.9876969655355
+G1,Village 254,Treatment,13,169.76151275634766
+G1,Village 259,Spillover control,8,132.73581504821777
+G1,Village 259,Treatment,8,129.6910343170166
+G1,Village 263,Spillover control,3,210.8150177001953
+G1,Village 263,Treatment,3,200.64398193359375
+G1,Village 266,Spillover control,6,159.48429361979166
+G1,Village 266,Treatment,5,154.3163269042969
+G1,Village 278,Spillover control,6,110.55536969502766
+G1,Village 278,Treatment,6,198.51483027140299
+G1,Village 287,Spillover control,10,194.75968856811522
+G1,Village 287,Treatment,12,247.41973431905112
+G1,Village 291,Spillover control,3,181.48896280924478
+G1,Village 291,Treatment,2,85.60634803771973
+G1,Village 292,Spillover control,11,196.33251953125
+G1,Village 292,Treatment,11,182.03745928677645
+G1,Village 293,Spillover control,9,85.32438235812717
+G1,Village 293,Treatment,12,176.0863240559896
+G1,Village 299,Spillover control,4,135.51033782958984
+G1,Village 299,Treatment,4,286.7400436401367
+OC1.1,Village 015,Spillover control,8,0.8904420044273138
+OC1.1,Village 015,Treatment,7,0.3508440325302737
+OC1.1,Village 016,Spillover control,10,-0.06450404319912195
+OC1.1,Village 016,Treatment,9,0.26428211770123905
+OC1.1,Village 022,Spillover control,10,-0.14521963540464639
+OC1.1,Village 022,Treatment,9,0.6768408782987131
+OC1.1,Village 023,Spillover control,11,0.4619271863590587
+OC1.1,Village 023,Treatment,11,0.20433085987513716
+OC1.1,Village 046,Spillover control,20,0.7731393158435822
+OC1.1,Village 046,Treatment,17,0.873461044009994
+OC1.1,Village 047,Spillover control,14,0.2961547247001103
+OC1.1,Village 047,Treatment,14,0.9122148677706718
+OC1.1,Village 055,Spillover control,11,-0.06246872991323471
+OC1.1,Village 055,Treatment,9,-0.3462020489904616
+OC1.1,Village 061,Spillover control,8,-0.049196239560842514
+OC1.1,Village 061,Treatment,9,0.47115177909533185
+OC1.1,Village 071,Spillover control,3,0.3674696385860443
+OC1.1,Village 071,Treatment,4,0.07337073236703873
+OC1.1,Village 073,Spillover control,13,-0.007475002024036188
+OC1.1,Village 073,Treatment,12,0.06662316711541887
+OC1.1,Village 074,Spillover control,9,0.05538659460014767
+OC1.1,Village 074,Treatment,9,0.5125248241755698
+OC1.1,Village 076,Spillover control,5,0.3597374320030212
+OC1.1,Village 076,Treatment,4,1.1290575414896011
+OC1.1,Village 079,Spillover control,5,-0.6666691392660141
+OC1.1,Village 079,Treatment,5,-0.3229653060436249
+OC1.1,Village 080,Spillover control,3,0.30683279037475586
+OC1.1,Village 080,Treatment,2,-0.14787060022354126
+OC1.1,Village 081,Spillover control,7,-0.1891657273684229
+OC1.1,Village 081,Treatment,8,0.43004062958061695
+OC1.1,Village 082,Spillover control,5,-1.216797399520874
+OC1.1,Village 082,Treatment,6,0.12292025610804558
+OC1.1,Village 085,Spillover control,8,-0.161384635604918
+OC1.1,Village 085,Treatment,10,0.6008643332868815
+OC1.1,Village 089,Spillover control,5,0.03976673185825348
+OC1.1,Village 089,Treatment,6,-0.9717479000488917
+OC1.1,Village 090,Spillover control,6,0.30521100759506226
+OC1.1,Village 090,Treatment,7,0.3701070951563971
+OC1.1,Village 091,Spillover control,6,0.10236794998248418
+OC1.1,Village 091,Treatment,5,-0.5720354735851287
+OC1.1,Village 092,Spillover control,8,0.15595781477168202
+OC1.1,Village 092,Treatment,7,0.22626821004918643
+OC1.1,Village 093,Spillover control,6,0.157972468684117
+OC1.1,Village 093,Treatment,8,-0.03317343816161156
+OC1.1,Village 095,Spillover control,5,0.43863953948020934
+OC1.1,Village 095,Treatment,7,0.9576514805001872
+OC1.1,Village 100,Spillover control,5,0.38852050304412844
+OC1.1,Village 100,Treatment,5,0.19867871478199958
+OC1.1,Village 105,Spillover control,7,0.3090435926403318
+OC1.1,Village 105,Treatment,8,0.4939238862134516
+OC1.1,Village 109,Spillover control,3,0.24216076731681824
+OC1.1,Village 109,Treatment,4,-0.4268282474949956
+OC1.1,Village 110,Spillover control,3,0.617154116431872
+OC1.1,Village 110,Treatment,2,0.36757129058241844
+OC1.1,Village 115,Spillover control,1,0.63398677110672
+OC1.1,Village 115,Treatment,3,0.06769861280918121
+OC1.1,Village 116,Spillover control,6,-0.1515004662796855
+OC1.1,Village 116,Treatment,8,0.322065613232553
+OC1.1,Village 124,Spillover control,6,-0.6525951201717058
+OC1.1,Village 124,Treatment,5,0.5790836066007614
+OC1.1,Village 128,Spillover control,9,-0.4319702577259805
+OC1.1,Village 128,Treatment,8,-0.22897086990997195
+OC1.1,Village 129,Spillover control,10,0.4799389630556107
+OC1.1,Village 129,Treatment,10,0.8898314751684666
+OC1.1,Village 133,Spillover control,4,0.24725759401917458
+OC1.1,Village 133,Treatment,4,0.4907701211050153
+OC1.1,Village 134,Spillover control,4,0.43284840881824493
+OC1.1,Village 134,Treatment,3,0.4662944817294677
+OC1.1,Village 139,Spillover control,8,0.48636744637042284
+OC1.1,Village 139,Treatment,8,0.7600163128226995
+OC1.1,Village 142,Spillover control,9,0.16936039593484667
+OC1.1,Village 142,Treatment,9,-0.26212482899427414
+OC1.1,Village 172,Spillover control,7,0.7298245396731156
+OC1.1,Village 172,Treatment,6,0.18327578902244568
+OC1.1,Village 180,Spillover control,10,-0.5287237882614135
+OC1.1,Village 180,Treatment,10,0.5465587049722671
+OC1.1,Village 188,Spillover control,10,0.05045985169708729
+OC1.1,Village 188,Treatment,10,0.007951045781373978
+OC1.1,Village 195,Spillover control,8,0.6075188973918557
+OC1.1,Village 195,Treatment,10,-0.4697101593017578
+OC1.1,Village 204,Spillover control,13,-0.002240112481208948
+OC1.1,Village 204,Treatment,12,0.3062769651878625
+OC1.1,Village 205,Spillover control,9,0.0784762195414967
+OC1.1,Village 205,Treatment,7,0.6026545507567269
+OC1.1,Village 208,Spillover control,12,-0.6633597904195389
+OC1.1,Village 208,Treatment,13,-0.5870179351992332
+OC1.1,Village 214,Spillover control,5,-0.9516274508088827
+OC1.1,Village 214,Treatment,6,-0.3774915933609009
+OC1.1,Village 216,Spillover control,5,-0.4015712559223175
+OC1.1,Village 216,Treatment,4,1.0651553571224213
+OC1.1,Village 217,Spillover control,16,0.008518812246620655
+OC1.1,Village 217,Treatment,17,-0.07314948496573112
+OC1.1,Village 218,Spillover control,7,-0.3187229037284851
+OC1.1,Village 218,Treatment,6,0.08839664608240128
+OC1.1,Village 222,Spillover control,9,0.09143549369441138
+OC1.1,Village 222,Treatment,8,0.8302978612482548
+OC1.1,Village 236,Spillover control,7,-0.11753556025879723
+OC1.1,Village 236,Treatment,8,0.17224225215613842
+OC1.1,Village 237,Spillover control,18,-0.7300755182902018
+OC1.1,Village 237,Treatment,16,0.4674821817316115
+OC1.1,Village 254,Spillover control,12,0.08379475524028142
+OC1.1,Village 254,Treatment,13,0.29478872778753823
+OC1.1,Village 259,Spillover control,8,0.09036693815141916
+OC1.1,Village 259,Treatment,8,0.20361829828470945
+OC1.1,Village 263,Spillover control,3,-0.2225035751859347
+OC1.1,Village 263,Treatment,3,0.7303243478139242
+OC1.1,Village 266,Spillover control,6,-0.5008025219043096
+OC1.1,Village 266,Treatment,5,-0.93072619587183
+OC1.1,Village 278,Spillover control,6,-0.21433056890964508
+OC1.1,Village 278,Treatment,6,0.36485181461709243
+OC1.1,Village 287,Spillover control,10,0.6781863614916801
+OC1.1,Village 287,Treatment,12,0.68886823579669
+OC1.1,Village 291,Spillover control,3,-1.5501918904483318
+OC1.1,Village 291,Treatment,2,0.2846435010433197
+OC1.1,Village 292,Spillover control,11,-0.7473210394382477
+OC1.1,Village 292,Treatment,11,0.13070374862714249
+OC1.1,Village 293,Spillover control,9,-0.5941037610173225
+OC1.1,Village 293,Treatment,12,-0.35200171420971554
+OC1.1,Village 299,Spillover control,4,-0.1586902178823948
+OC1.1,Village 299,Treatment,4,0.08302975259721279
+OC1.2,Village 015,Spillover control,8,0.0
+OC1.2,Village 015,Treatment,7,28.571428571428573
+OC1.2,Village 016,Spillover control,10,10.0
+OC1.2,Village 016,Treatment,9,0.0
+OC1.2,Village 022,Spillover control,10,20.0
+OC1.2,Village 022,Treatment,9,11.11111111111111
+OC1.2,Village 023,Spillover control,11,9.090909090909092
+OC1.2,Village 023,Treatment,11,18.181818181818183
+OC1.2,Village 046,Spillover control,20,5.0
+OC1.2,Village 046,Treatment,17,5.882352941176471
+OC1.2,Village 047,Spillover control,14,35.714285714285715
+OC1.2,Village 047,Treatment,14,14.285714285714286
+OC1.2,Village 055,Spillover control,11,9.090909090909092
+OC1.2,Village 055,Treatment,9,33.333333333333336
+OC1.2,Village 061,Spillover control,8,12.5
+OC1.2,Village 061,Treatment,9,0.0
+OC1.2,Village 071,Spillover control,3,33.333333333333336
+OC1.2,Village 071,Treatment,4,0.0
+OC1.2,Village 073,Spillover control,13,23.076923076923077
+OC1.2,Village 073,Treatment,12,33.333333333333336
+OC1.2,Village 074,Spillover control,9,22.22222222222222
+OC1.2,Village 074,Treatment,9,22.22222222222222
+OC1.2,Village 076,Spillover control,5,20.0
+OC1.2,Village 076,Treatment,4,0.0
+OC1.2,Village 079,Spillover control,5,20.0
+OC1.2,Village 079,Treatment,5,20.0
+OC1.2,Village 080,Spillover control,3,33.333333333333336
+OC1.2,Village 080,Treatment,2,0.0
+OC1.2,Village 081,Spillover control,7,14.285714285714286
+OC1.2,Village 081,Treatment,8,12.5
+OC1.2,Village 082,Spillover control,5,60.0
+OC1.2,Village 082,Treatment,6,0.0
+OC1.2,Village 085,Spillover control,8,0.0
+OC1.2,Village 085,Treatment,10,0.0
+OC1.2,Village 089,Spillover control,5,40.0
+OC1.2,Village 089,Treatment,6,66.66666666666667
+OC1.2,Village 090,Spillover control,6,16.666666666666668
+OC1.2,Village 090,Treatment,7,0.0
+OC1.2,Village 091,Spillover control,6,0.0
+OC1.2,Village 091,Treatment,5,40.0
+OC1.2,Village 092,Spillover control,8,12.5
+OC1.2,Village 092,Treatment,7,0.0
+OC1.2,Village 093,Spillover control,6,33.333333333333336
+OC1.2,Village 093,Treatment,8,12.5
+OC1.2,Village 095,Spillover control,5,20.0
+OC1.2,Village 095,Treatment,7,0.0
+OC1.2,Village 100,Spillover control,5,40.0
+OC1.2,Village 100,Treatment,5,0.0
+OC1.2,Village 105,Spillover control,7,14.285714285714286
+OC1.2,Village 105,Treatment,8,0.0
+OC1.2,Village 109,Spillover control,3,0.0
+OC1.2,Village 109,Treatment,4,50.0
+OC1.2,Village 110,Spillover control,3,0.0
+OC1.2,Village 110,Treatment,2,0.0
+OC1.2,Village 115,Spillover control,1,0.0
+OC1.2,Village 115,Treatment,3,0.0
+OC1.2,Village 116,Spillover control,6,0.0
+OC1.2,Village 116,Treatment,8,0.0
+OC1.2,Village 124,Spillover control,6,16.666666666666668
+OC1.2,Village 124,Treatment,5,0.0
+OC1.2,Village 128,Spillover control,9,44.44444444444444
+OC1.2,Village 128,Treatment,8,12.5
+OC1.2,Village 129,Spillover control,10,10.0
+OC1.2,Village 129,Treatment,10,10.0
+OC1.2,Village 133,Spillover control,4,0.0
+OC1.2,Village 133,Treatment,4,0.0
+OC1.2,Village 134,Spillover control,4,0.0
+OC1.2,Village 134,Treatment,3,0.0
+OC1.2,Village 139,Spillover control,8,12.5
+OC1.2,Village 139,Treatment,8,12.5
+OC1.2,Village 142,Spillover control,9,22.22222222222222
+OC1.2,Village 142,Treatment,9,22.22222222222222
+OC1.2,Village 172,Spillover control,7,14.285714285714286
+OC1.2,Village 172,Treatment,6,33.333333333333336
+OC1.2,Village 180,Spillover control,10,30.0
+OC1.2,Village 180,Treatment,10,0.0
+OC1.2,Village 188,Spillover control,10,20.0
+OC1.2,Village 188,Treatment,10,10.0
+OC1.2,Village 195,Spillover control,8,0.0
+OC1.2,Village 195,Treatment,10,0.0
+OC1.2,Village 204,Spillover control,13,7.6923076923076925
+OC1.2,Village 204,Treatment,12,8.333333333333334
+OC1.2,Village 205,Spillover control,9,11.11111111111111
+OC1.2,Village 205,Treatment,7,0.0
+OC1.2,Village 208,Spillover control,12,50.0
+OC1.2,Village 208,Treatment,13,30.76923076923077
+OC1.2,Village 214,Spillover control,5,40.0
+OC1.2,Village 214,Treatment,6,33.333333333333336
+OC1.2,Village 216,Spillover control,5,60.0
+OC1.2,Village 216,Treatment,4,25.0
+OC1.2,Village 217,Spillover control,16,37.5
+OC1.2,Village 217,Treatment,17,11.764705882352942
+OC1.2,Village 218,Spillover control,7,28.571428571428573
+OC1.2,Village 218,Treatment,6,16.666666666666668
+OC1.2,Village 222,Spillover control,9,11.11111111111111
+OC1.2,Village 222,Treatment,8,12.5
+OC1.2,Village 236,Spillover control,7,14.285714285714286
+OC1.2,Village 236,Treatment,8,50.0
+OC1.2,Village 237,Spillover control,18,50.0
+OC1.2,Village 237,Treatment,16,25.0
+OC1.2,Village 254,Spillover control,12,8.333333333333334
+OC1.2,Village 254,Treatment,13,23.076923076923077
+OC1.2,Village 259,Spillover control,8,25.0
+OC1.2,Village 259,Treatment,8,12.5
+OC1.2,Village 263,Spillover control,3,0.0
+OC1.2,Village 263,Treatment,3,33.333333333333336
+OC1.2,Village 266,Spillover control,6,50.0
+OC1.2,Village 266,Treatment,5,40.0
+OC1.2,Village 278,Spillover control,6,50.0
+OC1.2,Village 278,Treatment,6,0.0
+OC1.2,Village 287,Spillover control,10,40.0
+OC1.2,Village 287,Treatment,12,16.666666666666668
+OC1.2,Village 291,Spillover control,3,33.333333333333336
+OC1.2,Village 291,Treatment,2,0.0
+OC1.2,Village 292,Spillover control,11,45.45454545454545
+OC1.2,Village 292,Treatment,11,0.0
+OC1.2,Village 293,Spillover control,9,33.333333333333336
+OC1.2,Village 293,Treatment,12,33.333333333333336
+OC1.2,Village 299,Spillover control,4,50.0
+OC1.2,Village 299,Treatment,4,50.0
+OC1.3,Village 015,Spillover control,7,0.0
+OC1.3,Village 015,Treatment,6,0.0
+OC1.3,Village 016,Spillover control,8,0.0
+OC1.3,Village 016,Treatment,8,0.0
+OC1.3,Village 022,Spillover control,10,0.0
+OC1.3,Village 022,Treatment,8,0.0
+OC1.3,Village 023,Spillover control,9,0.0
+OC1.3,Village 023,Treatment,10,0.6
+OC1.3,Village 046,Spillover control,16,0.0
+OC1.3,Village 046,Treatment,16,0.0
+OC1.3,Village 047,Spillover control,12,0.3333333333333333
+OC1.3,Village 047,Treatment,13,0.0
+OC1.3,Village 055,Spillover control,10,0.0
+OC1.3,Village 055,Treatment,8,0.0
+OC1.3,Village 061,Spillover control,8,0.0
+OC1.3,Village 061,Treatment,6,0.0
+OC1.3,Village 071,Spillover control,3,0.3333333333333333
+OC1.3,Village 071,Treatment,4,0.0
+OC1.3,Village 073,Spillover control,12,0.0
+OC1.3,Village 073,Treatment,12,0.0
+OC1.3,Village 074,Spillover control,9,0.4444444444444444
+OC1.3,Village 074,Treatment,8,0.0
+OC1.3,Village 076,Spillover control,5,0.0
+OC1.3,Village 076,Treatment,3,0.0
+OC1.3,Village 079,Spillover control,4,1.875
+OC1.3,Village 079,Treatment,5,0.2
+OC1.3,Village 080,Spillover control,2,0.0
+OC1.3,Village 080,Treatment,2,3.75
+OC1.3,Village 081,Spillover control,5,0.0
+OC1.3,Village 081,Treatment,8,0.9375
+OC1.3,Village 082,Spillover control,5,0.0
+OC1.3,Village 082,Treatment,5,0.0
+OC1.3,Village 085,Spillover control,8,0.375
+OC1.3,Village 085,Treatment,10,0.4
+OC1.3,Village 089,Spillover control,5,0.2
+OC1.3,Village 089,Treatment,4,1.0
+OC1.3,Village 090,Spillover control,5,0.2
+OC1.3,Village 090,Treatment,7,0.0
+OC1.3,Village 091,Spillover control,5,0.0
+OC1.3,Village 091,Treatment,4,0.25
+OC1.3,Village 092,Spillover control,7,0.42857142857142855
+OC1.3,Village 092,Treatment,7,0.0
+OC1.3,Village 093,Spillover control,6,0.5
+OC1.3,Village 093,Treatment,8,0.0
+OC1.3,Village 095,Spillover control,3,0.0
+OC1.3,Village 095,Treatment,6,0.0
+OC1.3,Village 100,Spillover control,5,0.0
+OC1.3,Village 100,Treatment,5,0.0
+OC1.3,Village 105,Spillover control,3,0.0
+OC1.3,Village 105,Treatment,8,0.0
+OC1.3,Village 109,Spillover control,3,0.0
+OC1.3,Village 109,Treatment,4,0.75
+OC1.3,Village 110,Spillover control,3,0.0
+OC1.3,Village 110,Treatment,2,0.0
+OC1.3,Village 115,Spillover control,1,0.0
+OC1.3,Village 115,Treatment,3,0.0
+OC1.3,Village 116,Spillover control,6,0.5
+OC1.3,Village 116,Treatment,8,0.0
+OC1.3,Village 124,Spillover control,5,0.0
+OC1.3,Village 124,Treatment,4,0.0
+OC1.3,Village 128,Spillover control,7,0.14285714285714285
+OC1.3,Village 128,Treatment,8,0.0
+OC1.3,Village 129,Spillover control,10,0.0
+OC1.3,Village 129,Treatment,10,0.3
+OC1.3,Village 133,Spillover control,3,0.0
+OC1.3,Village 133,Treatment,3,0.0
+OC1.3,Village 134,Spillover control,3,0.0
+OC1.3,Village 134,Treatment,2,0.0
+OC1.3,Village 139,Spillover control,8,0.0
+OC1.3,Village 139,Treatment,8,0.0
+OC1.3,Village 142,Spillover control,8,0.375
+OC1.3,Village 142,Treatment,8,0.0
+OC1.3,Village 172,Spillover control,7,0.42857142857142855
+OC1.3,Village 172,Treatment,5,0.0
+OC1.3,Village 180,Spillover control,10,0.4
+OC1.3,Village 180,Treatment,9,0.0
+OC1.3,Village 188,Spillover control,10,0.2
+OC1.3,Village 188,Treatment,8,0.0
+OC1.3,Village 195,Spillover control,8,0.0
+OC1.3,Village 195,Treatment,10,0.3
+OC1.3,Village 204,Spillover control,11,0.2727272727272727
+OC1.3,Village 204,Treatment,12,0.08333333333333333
+OC1.3,Village 205,Spillover control,7,0.0
+OC1.3,Village 205,Treatment,7,0.0
+OC1.3,Village 208,Spillover control,12,2.0
+OC1.3,Village 208,Treatment,12,0.75
+OC1.3,Village 214,Spillover control,5,1.8
+OC1.3,Village 214,Treatment,6,0.6666666666666666
+OC1.3,Village 216,Spillover control,5,0.8
+OC1.3,Village 216,Treatment,4,0.0
+OC1.3,Village 217,Spillover control,16,0.46875
+OC1.3,Village 217,Treatment,16,0.375
+OC1.3,Village 218,Spillover control,2,0.0
+OC1.3,Village 218,Treatment,6,0.0
+OC1.3,Village 222,Spillover control,9,0.0
+OC1.3,Village 222,Treatment,6,0.0
+OC1.3,Village 236,Spillover control,7,0.8571428571428571
+OC1.3,Village 236,Treatment,8,0.125
+OC1.3,Village 237,Spillover control,16,0.6875
+OC1.3,Village 237,Treatment,15,0.0
+OC1.3,Village 254,Spillover control,10,0.75
+OC1.3,Village 254,Treatment,13,0.07692307692307693
+OC1.3,Village 259,Spillover control,7,0.0
+OC1.3,Village 259,Treatment,7,0.0
+OC1.3,Village 263,Spillover control,3,0.0
+OC1.3,Village 263,Treatment,3,0.0
+OC1.3,Village 266,Spillover control,6,0.16666666666666666
+OC1.3,Village 266,Treatment,4,0.0
+OC1.3,Village 278,Spillover control,5,0.6
+OC1.3,Village 278,Treatment,6,0.0
+OC1.3,Village 287,Spillover control,10,0.4
+OC1.3,Village 287,Treatment,9,0.0
+OC1.3,Village 291,Spillover control,3,0.0
+OC1.3,Village 291,Treatment,2,0.0
+OC1.3,Village 292,Spillover control,9,0.8333333333333334
+OC1.3,Village 292,Treatment,9,0.0
+OC1.3,Village 293,Spillover control,8,1.125
+OC1.3,Village 293,Treatment,12,1.9583333333333333
+OC1.3,Village 299,Spillover control,3,0.0
+OC1.3,Village 299,Treatment,4,0.0
+OC2.1,Village 015,Spillover control,8,432.8351755142212
+OC2.1,Village 015,Treatment,7,882.2208469935825
+OC2.1,Village 016,Spillover control,10,708.064714050293
+OC2.1,Village 016,Treatment,9,942.634279039171
+OC2.1,Village 022,Spillover control,10,471.88012609481814
+OC2.1,Village 022,Treatment,9,1261.6795010036892
+OC2.1,Village 023,Spillover control,11,432.93080763383347
+OC2.1,Village 023,Treatment,11,605.905595259233
+OC2.1,Village 046,Spillover control,20,428.1860633850098
+OC2.1,Village 046,Treatment,17,770.8131206736845
+OC2.1,Village 047,Spillover control,14,395.84251185825894
+OC2.1,Village 047,Treatment,14,810.5709337506976
+OC2.1,Village 055,Spillover control,11,588.5489446466619
+OC2.1,Village 055,Treatment,9,769.0352545844185
+OC2.1,Village 061,Spillover control,8,500.52193117141724
+OC2.1,Village 061,Treatment,9,841.7641991509331
+OC2.1,Village 071,Spillover control,3,940.5889282226562
+OC2.1,Village 071,Treatment,4,706.3034515380859
+OC2.1,Village 073,Spillover control,13,775.8966531019944
+OC2.1,Village 073,Treatment,12,801.9158198038737
+OC2.1,Village 074,Spillover control,9,463.4242986043294
+OC2.1,Village 074,Treatment,9,1233.0992601182725
+OC2.1,Village 076,Spillover control,5,572.4910736083984
+OC2.1,Village 076,Treatment,4,857.9260330200195
+OC2.1,Village 079,Spillover control,5,447.15357971191406
+OC2.1,Village 079,Treatment,5,1240.9460388183593
+OC2.1,Village 080,Spillover control,3,489.66416422526044
+OC2.1,Village 080,Treatment,2,766.7235107421875
+OC2.1,Village 081,Spillover control,7,683.1078251429966
+OC2.1,Village 081,Treatment,8,722.7297325134277
+OC2.1,Village 082,Spillover control,5,260.3578857421875
+OC2.1,Village 082,Treatment,6,593.4754994710287
+OC2.1,Village 085,Spillover control,8,320.66985511779785
+OC2.1,Village 085,Treatment,10,798.1229064941406
+OC2.1,Village 089,Spillover control,5,636.6977905273437
+OC2.1,Village 089,Treatment,6,677.9289620717367
+OC2.1,Village 090,Spillover control,6,486.79788462320965
+OC2.1,Village 090,Treatment,7,836.9564165387835
+OC2.1,Village 091,Spillover control,6,559.1766306559244
+OC2.1,Village 091,Treatment,5,772.3950439453125
+OC2.1,Village 092,Spillover control,8,536.1668338775635
+OC2.1,Village 092,Treatment,7,746.3897617885044
+OC2.1,Village 093,Spillover control,6,463.62636343638104
+OC2.1,Village 093,Treatment,8,884.9998426437378
+OC2.1,Village 095,Spillover control,5,428.3167449951172
+OC2.1,Village 095,Treatment,7,1032.76318359375
+OC2.1,Village 100,Spillover control,5,1009.9122314453125
+OC2.1,Village 100,Treatment,5,876.1760009765625
+OC2.1,Village 105,Spillover control,7,384.91663033621654
+OC2.1,Village 105,Treatment,8,705.0894546508789
+OC2.1,Village 109,Spillover control,3,335.195561726888
+OC2.1,Village 109,Treatment,4,641.5318984985352
+OC2.1,Village 110,Spillover control,3,409.48822021484375
+OC2.1,Village 110,Treatment,2,1412.3963623046875
+OC2.1,Village 115,Spillover control,1,698.7357177734375
+OC2.1,Village 115,Treatment,3,670.9083251953125
+OC2.1,Village 116,Spillover control,6,387.3334541320801
+OC2.1,Village 116,Treatment,8,639.1767864227295
+OC2.1,Village 124,Spillover control,6,689.0505981445312
+OC2.1,Village 124,Treatment,5,675.5751159667968
+OC2.1,Village 128,Spillover control,9,508.37109375
+OC2.1,Village 128,Treatment,8,320.7972526550293
+OC2.1,Village 129,Spillover control,10,510.107861328125
+OC2.1,Village 129,Treatment,10,883.7609558105469
+OC2.1,Village 133,Spillover control,4,345.52082204818726
+OC2.1,Village 133,Treatment,4,896.5460052490234
+OC2.1,Village 134,Spillover control,4,642.0125732421875
+OC2.1,Village 134,Treatment,3,591.2483164469401
+OC2.1,Village 139,Spillover control,8,510.94363379478455
+OC2.1,Village 139,Treatment,8,1013.2098217010498
+OC2.1,Village 142,Spillover control,9,708.6722157796224
+OC2.1,Village 142,Treatment,9,856.946519639757
+OC2.1,Village 172,Spillover control,7,481.5193841116769
+OC2.1,Village 172,Treatment,6,523.4295857747396
+OC2.1,Village 180,Spillover control,10,472.9140665054321
+OC2.1,Village 180,Treatment,10,689.1616912841797
+OC2.1,Village 188,Spillover control,10,405.8516479492188
+OC2.1,Village 188,Treatment,10,638.6649627685547
+OC2.1,Village 195,Spillover control,8,382.96121311187744
+OC2.1,Village 195,Treatment,10,766.363900756836
+OC2.1,Village 204,Spillover control,13,649.002665593074
+OC2.1,Village 204,Treatment,12,1000.586986541748
+OC2.1,Village 205,Spillover control,9,547.562875535753
+OC2.1,Village 205,Treatment,7,649.6102512904575
+OC2.1,Village 208,Spillover control,12,331.83443816502887
+OC2.1,Village 208,Treatment,13,767.0036996694712
+OC2.1,Village 214,Spillover control,5,520.7924194335938
+OC2.1,Village 214,Treatment,6,562.1358960469564
+OC2.1,Village 216,Spillover control,5,257.47205352783203
+OC2.1,Village 216,Treatment,4,670.1405143737793
+OC2.1,Village 217,Spillover control,16,415.9123821258545
+OC2.1,Village 217,Treatment,17,1009.1945585363052
+OC2.1,Village 218,Spillover control,7,423.6425722667149
+OC2.1,Village 218,Treatment,6,944.4813639322916
+OC2.1,Village 222,Spillover control,9,488.82889133029516
+OC2.1,Village 222,Treatment,8,961.8138065338135
+OC2.1,Village 236,Spillover control,7,599.0394265311105
+OC2.1,Village 236,Treatment,8,594.5337753295898
+OC2.1,Village 237,Spillover control,18,492.90312088860406
+OC2.1,Village 237,Treatment,16,728.3362519741058
+OC2.1,Village 254,Spillover control,12,469.16715876261395
+OC2.1,Village 254,Treatment,13,708.9902763366699
+OC2.1,Village 259,Spillover control,8,412.4341239929199
+OC2.1,Village 259,Treatment,8,740.5793285369873
+OC2.1,Village 263,Spillover control,3,452.4576110839844
+OC2.1,Village 263,Treatment,3,1215.2759195963542
+OC2.1,Village 266,Spillover control,6,561.8751475016276
+OC2.1,Village 266,Treatment,5,385.7238342285156
+OC2.1,Village 278,Spillover control,6,475.72258885701496
+OC2.1,Village 278,Treatment,6,911.5114593505859
+OC2.1,Village 287,Spillover control,10,403.3817840576172
+OC2.1,Village 287,Treatment,12,713.5943482716879
+OC2.1,Village 291,Spillover control,3,589.8816477457682
+OC2.1,Village 291,Treatment,2,219.6379852294922
+OC2.1,Village 292,Spillover control,11,276.58221712979406
+OC2.1,Village 292,Treatment,11,544.2641376148571
+OC2.1,Village 293,Spillover control,9,568.2473394605848
+OC2.1,Village 293,Treatment,12,695.5114065806071
+OC2.1,Village 299,Spillover control,4,310.59695053100586
+OC2.1,Village 299,Treatment,4,981.8914489746094
+OC2.2,Village 015,Spillover control,8,12.5
+OC2.2,Village 015,Treatment,7,71.42857142857143
+OC2.2,Village 016,Spillover control,10,20.0
+OC2.2,Village 016,Treatment,9,77.77777777777777
+OC2.2,Village 022,Spillover control,10,10.0
+OC2.2,Village 022,Treatment,9,66.66666666666667
+OC2.2,Village 023,Spillover control,11,9.090909090909092
+OC2.2,Village 023,Treatment,11,27.272727272727273
+OC2.2,Village 046,Spillover control,20,20.0
+OC2.2,Village 046,Treatment,17,41.1764705882353
+OC2.2,Village 047,Spillover control,14,21.428571428571427
+OC2.2,Village 047,Treatment,14,42.857142857142854
+OC2.2,Village 055,Spillover control,11,27.272727272727273
+OC2.2,Village 055,Treatment,9,44.44444444444444
+OC2.2,Village 061,Spillover control,8,25.0
+OC2.2,Village 061,Treatment,9,33.333333333333336
+OC2.2,Village 071,Spillover control,3,66.66666666666667
+OC2.2,Village 071,Treatment,4,25.0
+OC2.2,Village 073,Spillover control,13,38.46153846153846
+OC2.2,Village 073,Treatment,12,75.0
+OC2.2,Village 074,Spillover control,9,11.11111111111111
+OC2.2,Village 074,Treatment,9,77.77777777777777
+OC2.2,Village 076,Spillover control,5,20.0
+OC2.2,Village 076,Treatment,4,50.0
+OC2.2,Village 079,Spillover control,5,20.0
+OC2.2,Village 079,Treatment,5,80.0
+OC2.2,Village 080,Spillover control,3,33.333333333333336
+OC2.2,Village 080,Treatment,2,50.0
+OC2.2,Village 081,Spillover control,7,28.571428571428573
+OC2.2,Village 081,Treatment,8,37.5
+OC2.2,Village 082,Spillover control,5,0.0
+OC2.2,Village 082,Treatment,6,33.333333333333336
+OC2.2,Village 085,Spillover control,8,0.0
+OC2.2,Village 085,Treatment,10,40.0
+OC2.2,Village 089,Spillover control,5,0.0
+OC2.2,Village 089,Treatment,6,50.0
+OC2.2,Village 090,Spillover control,6,16.666666666666668
+OC2.2,Village 090,Treatment,7,28.571428571428573
+OC2.2,Village 091,Spillover control,6,33.333333333333336
+OC2.2,Village 091,Treatment,5,80.0
+OC2.2,Village 092,Spillover control,8,25.0
+OC2.2,Village 092,Treatment,7,42.857142857142854
+OC2.2,Village 093,Spillover control,6,33.333333333333336
+OC2.2,Village 093,Treatment,8,37.5
+OC2.2,Village 095,Spillover control,5,20.0
+OC2.2,Village 095,Treatment,7,57.142857142857146
+OC2.2,Village 100,Spillover control,5,60.0
+OC2.2,Village 100,Treatment,5,60.0
+OC2.2,Village 105,Spillover control,7,14.285714285714286
+OC2.2,Village 105,Treatment,8,50.0
+OC2.2,Village 109,Spillover control,3,0.0
+OC2.2,Village 109,Treatment,4,25.0
+OC2.2,Village 110,Spillover control,3,0.0
+OC2.2,Village 110,Treatment,2,100.0
+OC2.2,Village 115,Spillover control,1,0.0
+OC2.2,Village 115,Treatment,3,33.333333333333336
+OC2.2,Village 116,Spillover control,6,0.0
+OC2.2,Village 116,Treatment,8,12.5
+OC2.2,Village 124,Spillover control,6,33.333333333333336
+OC2.2,Village 124,Treatment,5,0.0
+OC2.2,Village 128,Spillover control,9,11.11111111111111
+OC2.2,Village 128,Treatment,8,0.0
+OC2.2,Village 129,Spillover control,10,10.0
+OC2.2,Village 129,Treatment,10,50.0
+OC2.2,Village 133,Spillover control,4,0.0
+OC2.2,Village 133,Treatment,4,100.0
+OC2.2,Village 134,Spillover control,4,25.0
+OC2.2,Village 134,Treatment,3,0.0
+OC2.2,Village 139,Spillover control,8,25.0
+OC2.2,Village 139,Treatment,8,37.5
+OC2.2,Village 142,Spillover control,9,22.22222222222222
+OC2.2,Village 142,Treatment,9,55.55555555555556
+OC2.2,Village 172,Spillover control,7,0.0
+OC2.2,Village 172,Treatment,6,16.666666666666668
+OC2.2,Village 180,Spillover control,10,20.0
+OC2.2,Village 180,Treatment,10,40.0
+OC2.2,Village 188,Spillover control,10,0.0
+OC2.2,Village 188,Treatment,10,10.0
+OC2.2,Village 195,Spillover control,8,12.5
+OC2.2,Village 195,Treatment,10,40.0
+OC2.2,Village 204,Spillover control,13,15.384615384615385
+OC2.2,Village 204,Treatment,12,50.0
+OC2.2,Village 205,Spillover control,9,11.11111111111111
+OC2.2,Village 205,Treatment,7,14.285714285714286
+OC2.2,Village 208,Spillover control,12,0.0
+OC2.2,Village 208,Treatment,13,23.076923076923077
+OC2.2,Village 214,Spillover control,5,20.0
+OC2.2,Village 214,Treatment,6,33.333333333333336
+OC2.2,Village 216,Spillover control,5,0.0
+OC2.2,Village 216,Treatment,4,25.0
+OC2.2,Village 217,Spillover control,16,6.25
+OC2.2,Village 217,Treatment,17,29.41176470588235
+OC2.2,Village 218,Spillover control,7,28.571428571428573
+OC2.2,Village 218,Treatment,6,16.666666666666668
+OC2.2,Village 222,Spillover control,9,11.11111111111111
+OC2.2,Village 222,Treatment,8,25.0
+OC2.2,Village 236,Spillover control,7,28.571428571428573
+OC2.2,Village 236,Treatment,8,12.5
+OC2.2,Village 237,Spillover control,18,16.666666666666668
+OC2.2,Village 237,Treatment,16,18.75
+OC2.2,Village 254,Spillover control,12,0.0
+OC2.2,Village 254,Treatment,13,30.76923076923077
+OC2.2,Village 259,Spillover control,8,12.5
+OC2.2,Village 259,Treatment,8,62.5
+OC2.2,Village 263,Spillover control,3,0.0
+OC2.2,Village 263,Treatment,3,66.66666666666667
+OC2.2,Village 266,Spillover control,6,50.0
+OC2.2,Village 266,Treatment,5,0.0
+OC2.2,Village 278,Spillover control,6,16.666666666666668
+OC2.2,Village 278,Treatment,6,66.66666666666667
+OC2.2,Village 287,Spillover control,10,0.0
+OC2.2,Village 287,Treatment,12,41.666666666666664
+OC2.2,Village 291,Spillover control,3,33.333333333333336
+OC2.2,Village 291,Treatment,2,0.0
+OC2.2,Village 292,Spillover control,11,0.0
+OC2.2,Village 292,Treatment,11,18.181818181818183
+OC2.2,Village 293,Spillover control,9,44.44444444444444
+OC2.2,Village 293,Treatment,12,50.0
+OC2.2,Village 299,Spillover control,4,0.0
+OC2.2,Village 299,Treatment,4,50.0
+OC2.3,Village 015,Spillover control,8,86.67374908924103
+OC2.3,Village 015,Treatment,7,105.31981372833252
+OC2.3,Village 016,Spillover control,10,258.1077625274658
+OC2.3,Village 016,Treatment,9,210.17808405558267
+OC2.3,Village 022,Spillover control,10,226.00159740447998
+OC2.3,Village 022,Treatment,9,363.2001741197374
+OC2.3,Village 023,Spillover control,11,122.4137372970581
+OC2.3,Village 023,Treatment,11,229.65389789234507
+OC2.3,Village 046,Spillover control,20,124.24924898147583
+OC2.3,Village 046,Treatment,17,220.26948423946604
+OC2.3,Village 047,Spillover control,14,73.9463758468628
+OC2.3,Village 047,Treatment,14,215.0284081867763
+OC2.3,Village 055,Spillover control,11,173.59828012639827
+OC2.3,Village 055,Treatment,9,219.09161970350476
+OC2.3,Village 061,Spillover control,8,131.40127384662628
+OC2.3,Village 061,Treatment,9,316.6650572882758
+OC2.3,Village 071,Spillover control,3,195.43005752563477
+OC2.3,Village 071,Treatment,4,223.2334327697754
+OC2.3,Village 073,Spillover control,13,291.64360112410327
+OC2.3,Village 073,Treatment,12,127.31586209932964
+OC2.3,Village 074,Spillover control,9,204.22159385681152
+OC2.3,Village 074,Treatment,9,321.9293259514703
+OC2.3,Village 076,Spillover control,5,224.53601760864257
+OC2.3,Village 076,Treatment,4,287.6419515609741
+OC2.3,Village 079,Spillover control,5,49.871171951293945
+OC2.3,Village 079,Treatment,5,443.97506561279295
+OC2.3,Village 080,Spillover control,3,76.24552154541016
+OC2.3,Village 080,Treatment,2,228.11377716064453
+OC2.3,Village 081,Spillover control,7,268.27952357700894
+OC2.3,Village 081,Treatment,8,157.69785451889038
+OC2.3,Village 082,Spillover control,5,49.14719161987305
+OC2.3,Village 082,Treatment,6,132.4111557006836
+OC2.3,Village 085,Spillover control,8,92.91127967834473
+OC2.3,Village 085,Treatment,10,232.5698787689209
+OC2.3,Village 089,Spillover control,5,316.7427352905273
+OC2.3,Village 089,Treatment,6,146.81978940963745
+OC2.3,Village 090,Spillover control,6,128.93016942342123
+OC2.3,Village 090,Treatment,7,292.9756467001779
+OC2.3,Village 091,Spillover control,6,91.25234381357829
+OC2.3,Village 091,Treatment,5,32.11210060119629
+OC2.3,Village 092,Spillover control,8,139.15940392017365
+OC2.3,Village 092,Treatment,7,89.86299133300781
+OC2.3,Village 093,Spillover control,6,38.94358619054159
+OC2.3,Village 093,Treatment,8,312.9111886024475
+OC2.3,Village 095,Spillover control,5,160.56666259765626
+OC2.3,Village 095,Treatment,7,274.53512682233537
+OC2.3,Village 100,Spillover control,5,292.6644828796387
+OC2.3,Village 100,Treatment,5,123.1499195098877
+OC2.3,Village 105,Spillover control,7,63.94208008902414
+OC2.3,Village 105,Treatment,8,134.70924496650696
+OC2.3,Village 109,Spillover control,3,141.8900572458903
+OC2.3,Village 109,Treatment,4,169.66865420341492
+OC2.3,Village 110,Spillover control,3,52.71916834513346
+OC2.3,Village 110,Treatment,2,386.7464294433594
+OC2.3,Village 115,Spillover control,1,158.2169952392578
+OC2.3,Village 115,Treatment,3,247.7736962636312
+OC2.3,Village 116,Spillover control,6,259.34394963582355
+OC2.3,Village 116,Treatment,8,251.52155017852783
+OC2.3,Village 124,Spillover control,6,227.90618133544922
+OC2.3,Village 124,Treatment,5,451.55212478637696
+OC2.3,Village 128,Spillover control,9,231.78280342949762
+OC2.3,Village 128,Treatment,8,129.4135833978653
+OC2.3,Village 129,Spillover control,10,195.23031644821168
+OC2.3,Village 129,Treatment,10,288.16695671081544
+OC2.3,Village 133,Spillover control,4,203.10414123535156
+OC2.3,Village 133,Treatment,4,62.68009901046753
+OC2.3,Village 134,Spillover control,4,344.8409757614136
+OC2.3,Village 134,Treatment,3,323.52471415201825
+OC2.3,Village 139,Spillover control,8,142.81593906879425
+OC2.3,Village 139,Treatment,8,465.8549289703369
+OC2.3,Village 142,Spillover control,9,329.01327387491864
+OC2.3,Village 142,Treatment,9,249.62946383158365
+OC2.3,Village 172,Spillover control,7,116.59773799351284
+OC2.3,Village 172,Treatment,6,150.45403146743774
+OC2.3,Village 180,Spillover control,10,102.16912851333618
+OC2.3,Village 180,Treatment,10,132.00874099731445
+OC2.3,Village 188,Spillover control,10,190.36484928131102
+OC2.3,Village 188,Treatment,10,274.3447662353516
+OC2.3,Village 195,Spillover control,8,116.78256154060364
+OC2.3,Village 195,Treatment,10,231.6324728012085
+OC2.3,Village 204,Spillover control,13,306.57778710585376
+OC2.3,Village 204,Treatment,12,364.3448926607768
+OC2.3,Village 205,Spillover control,9,300.58522934383814
+OC2.3,Village 205,Treatment,7,232.01725305829729
+OC2.3,Village 208,Spillover control,12,150.1400637626648
+OC2.3,Village 208,Treatment,13,342.51655901395355
+OC2.3,Village 214,Spillover control,5,154.73999671936036
+OC2.3,Village 214,Treatment,6,191.1579907735189
+OC2.3,Village 216,Spillover control,5,5.838563537597656
+OC2.3,Village 216,Treatment,4,165.12944316864014
+OC2.3,Village 217,Spillover control,16,116.7937142252922
+OC2.3,Village 217,Treatment,17,452.42679192038145
+OC2.3,Village 218,Spillover control,7,71.61740166800362
+OC2.3,Village 218,Treatment,6,422.4907964070638
+OC2.3,Village 222,Spillover control,9,171.7751032511393
+OC2.3,Village 222,Treatment,8,459.4652795791626
+OC2.3,Village 236,Spillover control,7,134.33469935825892
+OC2.3,Village 236,Treatment,8,199.95188641548157
+OC2.3,Village 237,Spillover control,18,219.36522589789496
+OC2.3,Village 237,Treatment,16,280.6217715740204
+OC2.3,Village 254,Spillover control,12,202.47121167182922
+OC2.3,Village 254,Treatment,13,200.72845106858475
+OC2.3,Village 259,Spillover control,8,172.7208572626114
+OC2.3,Village 259,Treatment,8,83.63283228874207
+OC2.3,Village 263,Spillover control,3,104.657164255778
+OC2.3,Village 263,Treatment,3,442.0367685953776
+OC2.3,Village 266,Spillover control,6,39.33416938781738
+OC2.3,Village 266,Treatment,5,138.44651412963867
+OC2.3,Village 278,Spillover control,6,215.49524625142416
+OC2.3,Village 278,Treatment,6,270.61263847351074
+OC2.3,Village 287,Spillover control,10,208.9872241973877
+OC2.3,Village 287,Treatment,12,220.52381896972656
+OC2.3,Village 291,Spillover control,3,140.26824188232422
+OC2.3,Village 291,Treatment,2,43.78922939300537
+OC2.3,Village 292,Spillover control,11,108.39170950109309
+OC2.3,Village 292,Treatment,11,160.25603970614347
+OC2.3,Village 293,Spillover control,9,70.54942957560222
+OC2.3,Village 293,Treatment,12,144.03600947062174
+OC2.3,Village 299,Spillover control,4,115.56977558135986
+OC2.3,Village 299,Treatment,4,320.483868598938
+OC3.1,Village 015,Spillover control,8,44.01057078689337
+OC3.1,Village 015,Treatment,7,39.053861720221384
+OC3.1,Village 016,Spillover control,10,40.43106714487076
+OC3.1,Village 016,Treatment,9,49.55259280734592
+OC3.1,Village 022,Spillover control,10,19.066031074523927
+OC3.1,Village 022,Treatment,9,30.102963818444145
+OC3.1,Village 023,Spillover control,11,16.879763180559333
+OC3.1,Village 023,Treatment,11,44.44337944550948
+OC3.1,Village 046,Spillover control,20,58.45750297009945
+OC3.1,Village 046,Treatment,17,107.9101520987118
+OC3.1,Village 047,Spillover control,14,69.88812071936471
+OC3.1,Village 047,Treatment,14,89.68263804061073
+OC3.1,Village 055,Spillover control,11,18.16118678179654
+OC3.1,Village 055,Treatment,9,28.220564736260307
+OC3.1,Village 061,Spillover control,8,93.09267869591713
+OC3.1,Village 061,Treatment,9,46.693847550286186
+OC3.1,Village 071,Spillover control,3,31.472870508829754
+OC3.1,Village 071,Treatment,4,29.693161964416504
+OC3.1,Village 073,Spillover control,13,27.955855186168964
+OC3.1,Village 073,Treatment,12,26.861223608255386
+OC3.1,Village 074,Spillover control,9,47.62259345584445
+OC3.1,Village 074,Treatment,9,52.77420340643989
+OC3.1,Village 076,Spillover control,5,37.90304062366486
+OC3.1,Village 076,Treatment,4,76.01361793279648
+OC3.1,Village 079,Spillover control,5,12.9396183013916
+OC3.1,Village 079,Treatment,5,24.737874603271486
+OC3.1,Village 080,Spillover control,3,32.94183508555094
+OC3.1,Village 080,Treatment,2,27.525084495544434
+OC3.1,Village 081,Spillover control,7,115.69693715231759
+OC3.1,Village 081,Treatment,8,68.72362148761749
+OC3.1,Village 082,Spillover control,5,20.375821113586426
+OC3.1,Village 082,Treatment,6,44.850821018218994
+OC3.1,Village 085,Spillover control,8,20.072096288204193
+OC3.1,Village 085,Treatment,10,76.45684127807617
+OC3.1,Village 089,Spillover control,5,79.72264289855957
+OC3.1,Village 089,Treatment,6,49.189874728520714
+OC3.1,Village 090,Spillover control,6,111.9794663588206
+OC3.1,Village 090,Treatment,7,19.213868686131068
+OC3.1,Village 091,Spillover control,6,28.572309414545696
+OC3.1,Village 091,Treatment,5,15.651287281513214
+OC3.1,Village 092,Spillover control,8,25.333479076623917
+OC3.1,Village 092,Treatment,7,26.07653032030378
+OC3.1,Village 093,Spillover control,6,32.47383213043213
+OC3.1,Village 093,Treatment,8,50.199177265167236
+OC3.1,Village 095,Spillover control,5,37.34890966415405
+OC3.1,Village 095,Treatment,7,98.66649750300816
+OC3.1,Village 100,Spillover control,5,143.00550994873046
+OC3.1,Village 100,Treatment,5,80.66515045166015
+OC3.1,Village 105,Spillover control,7,70.08707564217704
+OC3.1,Village 105,Treatment,8,22.206978261470795
+OC3.1,Village 109,Spillover control,3,22.736487706502277
+OC3.1,Village 109,Treatment,4,12.463827937841415
+OC3.1,Village 110,Spillover control,3,39.56952985127767
+OC3.1,Village 110,Treatment,2,73.27966117858887
+OC3.1,Village 115,Spillover control,1,44.90176010131836
+OC3.1,Village 115,Treatment,3,4.81973671913147
+OC3.1,Village 116,Spillover control,6,22.292059898376465
+OC3.1,Village 116,Treatment,8,68.93716061115265
+OC3.1,Village 124,Spillover control,6,39.75593078136444
+OC3.1,Village 124,Treatment,5,55.45054931640625
+OC3.1,Village 128,Spillover control,9,33.98431894514296
+OC3.1,Village 128,Treatment,8,20.478653952479362
+OC3.1,Village 129,Spillover control,10,94.15849528312683
+OC3.1,Village 129,Treatment,10,91.04684464931488
+OC3.1,Village 133,Spillover control,4,5.957050055265427
+OC3.1,Village 133,Treatment,4,4.658470908179879
+OC3.1,Village 134,Spillover control,4,14.667409509420395
+OC3.1,Village 134,Treatment,3,119.61969661712646
+OC3.1,Village 139,Spillover control,8,33.40873047709465
+OC3.1,Village 139,Treatment,8,68.32590359449387
+OC3.1,Village 142,Spillover control,9,40.828812996546425
+OC3.1,Village 142,Treatment,9,40.7398390505049
+OC3.1,Village 172,Spillover control,7,48.36336830684117
+OC3.1,Village 172,Treatment,6,157.39460364977518
+OC3.1,Village 180,Spillover control,10,43.79402866363525
+OC3.1,Village 180,Treatment,10,44.094584941864014
+OC3.1,Village 188,Spillover control,10,86.1843150138855
+OC3.1,Village 188,Treatment,10,90.84958593845367
+OC3.1,Village 195,Spillover control,8,32.00604808330536
+OC3.1,Village 195,Treatment,10,61.046853399276735
+OC3.1,Village 204,Spillover control,13,72.80135481174176
+OC3.1,Village 204,Treatment,12,76.93872904777527
+OC3.1,Village 205,Spillover control,9,24.753534343507553
+OC3.1,Village 205,Treatment,7,106.80002161434719
+OC3.1,Village 208,Spillover control,12,64.46408652265866
+OC3.1,Village 208,Treatment,13,46.41603247305522
+OC3.1,Village 214,Spillover control,5,28.42834930419922
+OC3.1,Village 214,Treatment,6,24.136052052179974
+OC3.1,Village 216,Spillover control,5,7.4135148286819454
+OC3.1,Village 216,Treatment,4,13.768547222018242
+OC3.1,Village 217,Spillover control,16,25.945783495903015
+OC3.1,Village 217,Treatment,17,42.81065358835108
+OC3.1,Village 218,Spillover control,7,10.354852063315255
+OC3.1,Village 218,Treatment,6,87.02930172284444
+OC3.1,Village 222,Spillover control,9,109.44696447584364
+OC3.1,Village 222,Treatment,8,95.66047459840775
+OC3.1,Village 236,Spillover control,7,194.96158511298043
+OC3.1,Village 236,Treatment,8,76.42401123046875
+OC3.1,Village 237,Spillover control,18,32.38856523773737
+OC3.1,Village 237,Treatment,16,132.19903820753098
+OC3.1,Village 254,Spillover control,12,65.38486233353615
+OC3.1,Village 254,Treatment,13,49.33001001064594
+OC3.1,Village 259,Spillover control,8,11.046934813261032
+OC3.1,Village 259,Treatment,8,31.289695610292256
+OC3.1,Village 263,Spillover control,3,13.372833569844564
+OC3.1,Village 263,Treatment,3,150.82385138670602
+OC3.1,Village 266,Spillover control,6,52.16962158679962
+OC3.1,Village 266,Treatment,5,43.42514057159424
+OC3.1,Village 278,Spillover control,6,20.045549074808758
+OC3.1,Village 278,Treatment,6,103.98557504018147
+OC3.1,Village 287,Spillover control,10,88.80576214790344
+OC3.1,Village 287,Treatment,12,143.64429664611816
+OC3.1,Village 291,Spillover control,3,9.860129555066427
+OC3.1,Village 291,Treatment,2,11.70990514755249
+OC3.1,Village 292,Spillover control,11,75.5784739147533
+OC3.1,Village 292,Treatment,11,32.23335864327171
+OC3.1,Village 293,Spillover control,9,16.107309606340195
+OC3.1,Village 293,Treatment,12,23.227179924647015
+OC3.1,Village 299,Spillover control,4,39.868261098861694
+OC3.1,Village 299,Treatment,4,134.21680736541748
+OC4.1,Village 015,Spillover control,15,0.3661654906968276
+OC4.1,Village 015,Treatment,11,0.6266421980478547
+OC4.1,Village 016,Spillover control,14,0.10760202152388436
+OC4.1,Village 016,Treatment,12,0.493114039922754
+OC4.1,Village 022,Spillover control,14,-0.42743684351444244
+OC4.1,Village 022,Treatment,13,0.44632082231915915
+OC4.1,Village 023,Spillover control,12,0.30025861216320965
+OC4.1,Village 023,Treatment,15,0.466390119989713
+OC4.1,Village 046,Spillover control,26,0.708319397070087
+OC4.1,Village 046,Treatment,28,0.7870189898780414
+OC4.1,Village 047,Spillover control,19,0.2797616175130794
+OC4.1,Village 047,Treatment,24,0.5203825350229939
+OC4.1,Village 055,Spillover control,17,0.2406132512671106
+OC4.1,Village 055,Treatment,13,0.3853148540052084
+OC4.1,Village 061,Spillover control,12,0.17632313321034113
+OC4.1,Village 061,Treatment,12,0.13832876885620257
+OC4.1,Village 071,Spillover control,4,0.911747932434082
+OC4.1,Village 071,Treatment,5,0.7247301042079926
+OC4.1,Village 073,Spillover control,19,0.37268404152832535
+OC4.1,Village 073,Treatment,21,0.3452934715009871
+OC4.1,Village 074,Spillover control,14,0.15098573373896734
+OC4.1,Village 074,Treatment,12,0.3800683518250783
+OC4.1,Village 076,Spillover control,7,0.7730738265173775
+OC4.1,Village 076,Treatment,7,0.8416842903409686
+OC4.1,Village 079,Spillover control,5,-0.6176067665219307
+OC4.1,Village 079,Treatment,9,0.20363112228612104
+OC4.1,Village 080,Spillover control,5,-0.2964529484510422
+OC4.1,Village 080,Treatment,4,-0.01933863013982773
+OC4.1,Village 081,Spillover control,11,-0.01035762679847804
+OC4.1,Village 081,Treatment,11,0.5011481967839327
+OC4.1,Village 082,Spillover control,8,-0.34162332117557526
+OC4.1,Village 082,Treatment,9,-0.22809923357433742
+OC4.1,Village 085,Spillover control,14,0.3075805678963661
+OC4.1,Village 085,Treatment,14,1.0847939777054958
+OC4.1,Village 089,Spillover control,9,-0.1008065649204784
+OC4.1,Village 089,Treatment,10,-0.3716126412153244
+OC4.1,Village 090,Spillover control,11,-0.8849420303648169
+OC4.1,Village 090,Treatment,13,-0.15412298532632682
+OC4.1,Village 091,Spillover control,9,0.32532457013924915
+OC4.1,Village 091,Treatment,8,-0.22675365954637527
+OC4.1,Village 092,Spillover control,14,-0.25413999067885534
+OC4.1,Village 092,Treatment,12,0.049621411909659706
+OC4.1,Village 093,Spillover control,9,-0.1629577096965578
+OC4.1,Village 093,Treatment,8,-0.09637165814638138
+OC4.1,Village 095,Spillover control,7,0.458408422768116
+OC4.1,Village 095,Treatment,9,0.8838026821613312
+OC4.1,Village 100,Spillover control,6,-0.42972506396472454
+OC4.1,Village 100,Treatment,9,-0.6221531273590194
+OC4.1,Village 105,Spillover control,10,0.13117698840796949
+OC4.1,Village 105,Treatment,10,0.32162537835538385
+OC4.1,Village 109,Spillover control,4,-0.002428904175758362
+OC4.1,Village 109,Treatment,5,0.46735745668411255
+OC4.1,Village 110,Spillover control,5,0.021101798862218857
+OC4.1,Village 110,Treatment,4,0.5186160802841187
+OC4.1,Village 115,Spillover control,2,0.5472871698439121
+OC4.1,Village 115,Treatment,5,0.08764294236898422
+OC4.1,Village 116,Spillover control,10,-0.13707868307828902
+OC4.1,Village 116,Treatment,13,0.5982636288524821
+OC4.1,Village 124,Spillover control,11,0.031121932647444984
+OC4.1,Village 124,Treatment,10,0.24209312833845614
+OC4.1,Village 128,Spillover control,13,0.42631623034293836
+OC4.1,Village 128,Treatment,11,-0.1108544184402986
+OC4.1,Village 129,Spillover control,17,0.5198224265785778
+OC4.1,Village 129,Treatment,18,0.8814779789083533
+OC4.1,Village 133,Spillover control,6,0.8804317395358036
+OC4.1,Village 133,Treatment,7,0.6735817492008209
+OC4.1,Village 134,Spillover control,7,0.2777546282325472
+OC4.1,Village 134,Treatment,4,0.7919042557477951
+OC4.1,Village 139,Spillover control,13,0.09993745271976177
+OC4.1,Village 139,Treatment,12,0.7764125019311905
+OC4.1,Village 142,Spillover control,15,-0.16523706167936325
+OC4.1,Village 142,Treatment,12,0.4764154851436615
+OC4.1,Village 172,Spillover control,9,-0.34120023912853664
+OC4.1,Village 172,Treatment,7,0.47024132311344147
+OC4.1,Village 180,Spillover control,17,0.05860182796331013
+OC4.1,Village 180,Treatment,17,0.31141691348131967
+OC4.1,Village 188,Spillover control,20,-0.40820141667500137
+OC4.1,Village 188,Treatment,18,-0.22578317754798466
+OC4.1,Village 195,Spillover control,11,0.021026254038919102
+OC4.1,Village 195,Treatment,16,0.043086288729682565
+OC4.1,Village 204,Spillover control,23,0.1770861919807351
+OC4.1,Village 204,Treatment,20,-0.06840803236700595
+OC4.1,Village 205,Spillover control,14,0.5443973413535527
+OC4.1,Village 205,Treatment,10,0.0033236903138458727
+OC4.1,Village 208,Spillover control,21,-0.1940592314515795
+OC4.1,Village 208,Treatment,22,-0.27799615839665587
+OC4.1,Village 214,Spillover control,10,-0.4413170352578163
+OC4.1,Village 214,Treatment,11,0.18054776266217232
+OC4.1,Village 216,Spillover control,10,-0.6472012013196945
+OC4.1,Village 216,Treatment,7,0.448852749807494
+OC4.1,Village 217,Spillover control,25,-0.33036545276641843
+OC4.1,Village 217,Treatment,30,0.03558326865216562
+OC4.1,Village 218,Spillover control,11,-1.1491338698701425
+OC4.1,Village 218,Treatment,11,0.7827034992250529
+OC4.1,Village 222,Spillover control,16,0.09745444427244365
+OC4.1,Village 222,Treatment,15,-0.06553897062937418
+OC4.1,Village 236,Spillover control,9,0.1404937497443623
+OC4.1,Village 236,Treatment,9,-0.15068555043803322
+OC4.1,Village 237,Spillover control,22,-0.16333629563450813
+OC4.1,Village 237,Treatment,25,0.4208877456188202
+OC4.1,Village 254,Spillover control,21,-0.07673900632099026
+OC4.1,Village 254,Treatment,22,-0.16602992308749395
+OC4.1,Village 259,Spillover control,14,-0.2527143924630114
+OC4.1,Village 259,Treatment,13,-0.3291804733184668
+OC4.1,Village 263,Spillover control,6,0.12088467180728912
+OC4.1,Village 263,Treatment,6,0.20231584335366884
+OC4.1,Village 266,Spillover control,8,-0.13596119359135628
+OC4.1,Village 266,Treatment,8,0.3106130128726363
+OC4.1,Village 278,Spillover control,10,-0.4439062289893627
+OC4.1,Village 278,Treatment,12,-0.10443888232111931
+OC4.1,Village 287,Spillover control,18,-0.22601210191431972
+OC4.1,Village 287,Treatment,23,0.15981650196582728
+OC4.1,Village 291,Spillover control,5,-0.05710829496383667
+OC4.1,Village 291,Treatment,2,0.455743670463562
+OC4.1,Village 292,Spillover control,15,-0.4879433294137319
+OC4.1,Village 292,Treatment,17,0.21317812636056366
+OC4.1,Village 293,Spillover control,14,-0.4824589379131794
+OC4.1,Village 293,Treatment,19,-0.09977392920930135
+OC4.1,Village 299,Spillover control,7,0.5471534298669992
+OC4.1,Village 299,Treatment,4,0.40109819173812866
+OC4.2,Village 015,Spillover control,15,26.333333333333332
+OC4.2,Village 015,Treatment,11,22.90909090909091
+OC4.2,Village 016,Spillover control,14,23.285714285714285
+OC4.2,Village 016,Treatment,12,23.166666666666668
+OC4.2,Village 022,Spillover control,14,29.357142857142858
+OC4.2,Village 022,Treatment,13,27.0
+OC4.2,Village 023,Spillover control,12,27.666666666666668
+OC4.2,Village 023,Treatment,15,25.4
+OC4.2,Village 046,Spillover control,26,19.384615384615383
+OC4.2,Village 046,Treatment,28,25.071428571428573
+OC4.2,Village 047,Spillover control,19,26.63157894736842
+OC4.2,Village 047,Treatment,24,24.125
+OC4.2,Village 055,Spillover control,17,24.058823529411764
+OC4.2,Village 055,Treatment,13,22.23076923076923
+OC4.2,Village 061,Spillover control,12,27.666666666666668
+OC4.2,Village 061,Treatment,12,23.166666666666668
+OC4.2,Village 071,Spillover control,4,22.25
+OC4.2,Village 071,Treatment,5,18.6
+OC4.2,Village 073,Spillover control,19,24.105263157894736
+OC4.2,Village 073,Treatment,21,26.857142857142858
+OC4.2,Village 074,Spillover control,14,24.071428571428573
+OC4.2,Village 074,Treatment,12,23.333333333333332
+OC4.2,Village 076,Spillover control,7,24.285714285714285
+OC4.2,Village 076,Treatment,7,26.571428571428573
+OC4.2,Village 079,Spillover control,5,35.2
+OC4.2,Village 079,Treatment,9,25.0
+OC4.2,Village 080,Spillover control,5,33.8
+OC4.2,Village 080,Treatment,4,32.25
+OC4.2,Village 081,Spillover control,11,29.272727272727273
+OC4.2,Village 081,Treatment,11,27.363636363636363
+OC4.2,Village 082,Spillover control,8,19.875
+OC4.2,Village 082,Treatment,9,22.77777777777778
+OC4.2,Village 085,Spillover control,14,24.214285714285715
+OC4.2,Village 085,Treatment,14,18.5
+OC4.2,Village 089,Spillover control,9,22.88888888888889
+OC4.2,Village 089,Treatment,10,27.6
+OC4.2,Village 090,Spillover control,11,27.454545454545453
+OC4.2,Village 090,Treatment,13,26.153846153846153
+OC4.2,Village 091,Spillover control,9,31.0
+OC4.2,Village 091,Treatment,8,29.0
+OC4.2,Village 092,Spillover control,14,29.0
+OC4.2,Village 092,Treatment,12,27.833333333333332
+OC4.2,Village 093,Spillover control,9,25.555555555555557
+OC4.2,Village 093,Treatment,8,22.5
+OC4.2,Village 095,Spillover control,7,21.142857142857142
+OC4.2,Village 095,Treatment,9,22.11111111111111
+OC4.2,Village 100,Spillover control,6,25.5
+OC4.2,Village 100,Treatment,9,20.333333333333332
+OC4.2,Village 105,Spillover control,10,23.2
+OC4.2,Village 105,Treatment,10,22.4
+OC4.2,Village 109,Spillover control,4,34.25
+OC4.2,Village 109,Treatment,5,28.0
+OC4.2,Village 110,Spillover control,5,22.6
+OC4.2,Village 110,Treatment,4,21.5
+OC4.2,Village 115,Spillover control,2,11.0
+OC4.2,Village 115,Treatment,5,16.0
+OC4.2,Village 116,Spillover control,10,27.0
+OC4.2,Village 116,Treatment,13,24.46153846153846
+OC4.2,Village 124,Spillover control,11,24.272727272727273
+OC4.2,Village 124,Treatment,10,29.9
+OC4.2,Village 128,Spillover control,13,22.46153846153846
+OC4.2,Village 128,Treatment,11,23.181818181818183
+OC4.2,Village 129,Spillover control,17,22.705882352941178
+OC4.2,Village 129,Treatment,18,24.444444444444443
+OC4.2,Village 133,Spillover control,6,20.333333333333332
+OC4.2,Village 133,Treatment,7,25.285714285714285
+OC4.2,Village 134,Spillover control,7,27.0
+OC4.2,Village 134,Treatment,4,24.25
+OC4.2,Village 139,Spillover control,13,25.23076923076923
+OC4.2,Village 139,Treatment,12,23.166666666666668
+OC4.2,Village 142,Spillover control,15,27.8
+OC4.2,Village 142,Treatment,12,24.166666666666668
+OC4.2,Village 172,Spillover control,9,27.555555555555557
+OC4.2,Village 172,Treatment,7,25.142857142857142
+OC4.2,Village 180,Spillover control,17,28.058823529411764
+OC4.2,Village 180,Treatment,17,26.529411764705884
+OC4.2,Village 188,Spillover control,20,35.2
+OC4.2,Village 188,Treatment,18,32.0
+OC4.2,Village 195,Spillover control,11,25.181818181818183
+OC4.2,Village 195,Treatment,16,22.5625
+OC4.2,Village 204,Spillover control,23,21.043478260869566
+OC4.2,Village 204,Treatment,20,25.6
+OC4.2,Village 205,Spillover control,14,22.071428571428573
+OC4.2,Village 205,Treatment,10,29.6
+OC4.2,Village 208,Spillover control,21,29.571428571428573
+OC4.2,Village 208,Treatment,22,31.0
+OC4.2,Village 214,Spillover control,10,28.5
+OC4.2,Village 214,Treatment,11,24.181818181818183
+OC4.2,Village 216,Spillover control,10,30.8
+OC4.2,Village 216,Treatment,7,20.0
+OC4.2,Village 217,Spillover control,25,28.84
+OC4.2,Village 217,Treatment,30,24.933333333333334
+OC4.2,Village 218,Spillover control,11,36.09090909090909
+OC4.2,Village 218,Treatment,11,21.454545454545453
+OC4.2,Village 222,Spillover control,16,20.6875
+OC4.2,Village 222,Treatment,15,29.0
+OC4.2,Village 236,Spillover control,9,22.11111111111111
+OC4.2,Village 236,Treatment,9,22.666666666666668
+OC4.2,Village 237,Spillover control,22,28.227272727272727
+OC4.2,Village 237,Treatment,25,23.92
+OC4.2,Village 254,Spillover control,21,23.952380952380953
+OC4.2,Village 254,Treatment,22,25.545454545454547
+OC4.2,Village 259,Spillover control,14,27.142857142857142
+OC4.2,Village 259,Treatment,13,30.46153846153846
+OC4.2,Village 263,Spillover control,6,29.833333333333332
+OC4.2,Village 263,Treatment,6,25.833333333333332
+OC4.2,Village 266,Spillover control,8,21.875
+OC4.2,Village 266,Treatment,8,22.875
+OC4.2,Village 278,Spillover control,10,33.3
+OC4.2,Village 278,Treatment,12,23.416666666666668
+OC4.2,Village 287,Spillover control,18,36.44444444444444
+OC4.2,Village 287,Treatment,23,30.0
+OC4.2,Village 291,Spillover control,5,28.0
+OC4.2,Village 291,Treatment,2,25.5
+OC4.2,Village 292,Spillover control,15,31.533333333333335
+OC4.2,Village 292,Treatment,17,26.235294117647058
+OC4.2,Village 293,Spillover control,14,29.214285714285715
+OC4.2,Village 293,Treatment,19,26.05263157894737
+OC4.2,Village 299,Spillover control,7,24.0
+OC4.2,Village 299,Treatment,4,26.0
+OC5.1,Village 015,Spillover control,8,0.5426650270819664
+OC5.1,Village 015,Treatment,7,0.2574416548013687
+OC5.1,Village 016,Spillover control,10,-0.23532958924770356
+OC5.1,Village 016,Treatment,9,-0.1852809170054065
+OC5.1,Village 022,Spillover control,10,-0.24909318909049033
+OC5.1,Village 022,Treatment,9,-0.6348842233419418
+OC5.1,Village 023,Spillover control,11,-0.20628844404762442
+OC5.1,Village 023,Treatment,11,-0.6893670680848035
+OC5.1,Village 046,Spillover control,20,-0.385661697993055
+OC5.1,Village 046,Treatment,17,-0.20199848667663686
+OC5.1,Village 047,Spillover control,14,-0.1075983898980277
+OC5.1,Village 047,Treatment,14,0.0640542453953198
+OC5.1,Village 055,Spillover control,11,-0.14548750018531625
+OC5.1,Village 055,Treatment,9,0.23292190664344364
+OC5.1,Village 061,Spillover control,8,-0.45200240239501
+OC5.1,Village 061,Treatment,9,0.03152841329574585
+OC5.1,Village 071,Spillover control,3,-0.04885790745417277
+OC5.1,Village 071,Treatment,4,0.34368912130594254
+OC5.1,Village 073,Spillover control,13,0.27383241444253004
+OC5.1,Village 073,Treatment,12,-0.13808285941680273
+OC5.1,Village 074,Spillover control,9,-0.13309563955085146
+OC5.1,Village 074,Treatment,9,-0.14928757854633862
+OC5.1,Village 076,Spillover control,5,0.42068665716797116
+OC5.1,Village 076,Treatment,4,0.7833279985934496
+OC5.1,Village 079,Spillover control,5,-0.39967002868652346
+OC5.1,Village 079,Treatment,5,0.2930132165551186
+OC5.1,Village 080,Spillover control,3,0.4112061858177185
+OC5.1,Village 080,Treatment,2,0.15221063746139407
+OC5.1,Village 081,Spillover control,7,0.5835524435554232
+OC5.1,Village 081,Treatment,8,0.2572200698778033
+OC5.1,Village 082,Spillover control,5,-0.12288006115704775
+OC5.1,Village 082,Treatment,6,0.15480064724882445
+OC5.1,Village 085,Spillover control,8,-0.03434578608721495
+OC5.1,Village 085,Treatment,10,0.5851136416196823
+OC5.1,Village 089,Spillover control,5,0.006844222545623779
+OC5.1,Village 089,Treatment,6,-0.17080066228906313
+OC5.1,Village 090,Spillover control,6,0.3059018055597941
+OC5.1,Village 090,Treatment,7,-0.011840373543756348
+OC5.1,Village 091,Spillover control,6,0.8207338651021322
+OC5.1,Village 091,Treatment,5,-0.06930797100067139
+OC5.1,Village 092,Spillover control,8,0.2932164054363966
+OC5.1,Village 092,Treatment,7,-0.2984601578542164
+OC5.1,Village 093,Spillover control,6,-0.0030334495628873506
+OC5.1,Village 093,Treatment,8,-0.007239552680402994
+OC5.1,Village 095,Spillover control,5,0.027070528268814086
+OC5.1,Village 095,Treatment,7,0.11249311055455889
+OC5.1,Village 100,Spillover control,5,-0.3089547321200371
+OC5.1,Village 100,Treatment,5,0.5103556632995605
+OC5.1,Village 105,Spillover control,7,1.1058467222111565
+OC5.1,Village 105,Treatment,8,0.2513587698340416
+OC5.1,Village 109,Spillover control,3,-0.5124804675579071
+OC5.1,Village 109,Treatment,4,-0.4609774127602577
+OC5.1,Village 110,Spillover control,3,-0.22806008408466974
+OC5.1,Village 110,Treatment,2,0.04346694052219391
+OC5.1,Village 115,Spillover control,1,-0.5488809943199158
+OC5.1,Village 115,Treatment,3,0.330178235967954
+OC5.1,Village 116,Spillover control,6,0.23698710898558298
+OC5.1,Village 116,Treatment,8,0.6938346237875521
+OC5.1,Village 124,Spillover control,6,0.11045177560299635
+OC5.1,Village 124,Treatment,5,-0.49744521975517275
+OC5.1,Village 128,Spillover control,9,-0.09720476406315963
+OC5.1,Village 128,Treatment,8,-0.05818314244970679
+OC5.1,Village 129,Spillover control,10,0.5717643290758133
+OC5.1,Village 129,Treatment,10,1.1275001429021358
+OC5.1,Village 133,Spillover control,4,-0.13585498183965683
+OC5.1,Village 133,Treatment,4,-0.5203425213694572
+OC5.1,Village 134,Spillover control,4,-0.8085487764328718
+OC5.1,Village 134,Treatment,3,-0.10916662216186523
+OC5.1,Village 139,Spillover control,8,0.20351441903039813
+OC5.1,Village 139,Treatment,8,0.4336105342954397
+OC5.1,Village 142,Spillover control,9,-0.4792139232158661
+OC5.1,Village 142,Treatment,9,-0.4800116287337409
+OC5.1,Village 172,Spillover control,7,0.3329772305275713
+OC5.1,Village 172,Treatment,6,0.0682520108918349
+OC5.1,Village 180,Spillover control,10,0.5613460708409548
+OC5.1,Village 180,Treatment,10,-0.06617907360196114
+OC5.1,Village 188,Spillover control,10,-0.12230932451784611
+OC5.1,Village 188,Treatment,10,-0.11617142260074616
+OC5.1,Village 195,Spillover control,8,0.3888439116999507
+OC5.1,Village 195,Treatment,10,0.28148801177740096
+OC5.1,Village 204,Spillover control,13,0.1325817934344881
+OC5.1,Village 204,Treatment,12,0.13488124248882136
+OC5.1,Village 205,Spillover control,9,0.08389709062046474
+OC5.1,Village 205,Treatment,7,-0.3624888147626604
+OC5.1,Village 208,Spillover control,12,0.5291878149534265
+OC5.1,Village 208,Treatment,13,-0.46095760281269366
+OC5.1,Village 214,Spillover control,5,-0.31082319021224974
+OC5.1,Village 214,Treatment,6,-0.34204348859687644
+OC5.1,Village 216,Spillover control,5,0.04779201000928879
+OC5.1,Village 216,Treatment,4,-0.10791555047035217
+OC5.1,Village 217,Spillover control,16,-0.4577204480301589
+OC5.1,Village 217,Treatment,17,-0.19930362898637266
+OC5.1,Village 218,Spillover control,7,-0.8314820868628365
+OC5.1,Village 218,Treatment,6,0.1736117282998748
+OC5.1,Village 222,Spillover control,9,-0.03768263777924909
+OC5.1,Village 222,Treatment,8,0.1673059961758554
+OC5.1,Village 236,Spillover control,7,-0.14097688453538076
+OC5.1,Village 236,Treatment,8,-0.8557876348495483
+OC5.1,Village 237,Spillover control,18,-0.10254645119938585
+OC5.1,Village 237,Treatment,16,-0.16160525334998965
+OC5.1,Village 254,Spillover control,12,0.22353282943367958
+OC5.1,Village 254,Treatment,13,-0.16029687419247168
+OC5.1,Village 259,Spillover control,8,0.6963619664311409
+OC5.1,Village 259,Treatment,8,0.10165425902232528
+OC5.1,Village 263,Spillover control,3,0.14199784149726233
+OC5.1,Village 263,Treatment,3,0.9639584422111511
+OC5.1,Village 266,Spillover control,6,-0.1800686058898767
+OC5.1,Village 266,Treatment,5,-0.4054660424590111
+OC5.1,Village 278,Spillover control,6,0.4622565681735675
+OC5.1,Village 278,Treatment,6,0.7183447629213333
+OC5.1,Village 287,Spillover control,10,-0.5289293736219406
+OC5.1,Village 287,Treatment,12,-0.4156363845492403
+OC5.1,Village 291,Spillover control,3,-0.9842684268951416
+OC5.1,Village 291,Treatment,2,0.3255198821425438
+OC5.1,Village 292,Spillover control,11,-0.3371728590943597
+OC5.1,Village 292,Treatment,11,-0.1171703812750903
+OC5.1,Village 293,Spillover control,9,-0.32319055332077873
+OC5.1,Village 293,Treatment,12,-0.2700594204167525
+OC5.1,Village 299,Spillover control,4,0.04380697011947632
+OC5.1,Village 299,Treatment,4,-0.0019692257046699524
+OC5.2,Village 015,Spillover control,7,0.40416346596820013
+OC5.2,Village 015,Treatment,6,-0.19457228481769562
+OC5.2,Village 016,Spillover control,8,0.08421160466969013
+OC5.2,Village 016,Treatment,8,-0.006662754807621241
+OC5.2,Village 022,Spillover control,10,0.43792219907045365
+OC5.2,Village 022,Treatment,8,0.15534802433103323
+OC5.2,Village 023,Spillover control,9,0.4284101062350803
+OC5.2,Village 023,Treatment,10,-0.342134790122509
+OC5.2,Village 046,Spillover control,12,0.15587855130434036
+OC5.2,Village 046,Treatment,16,-0.1459684829460457
+OC5.2,Village 047,Spillover control,12,-0.6136155209193627
+OC5.2,Village 047,Treatment,13,0.2183606051481687
+OC5.2,Village 055,Spillover control,8,-0.07371220551431179
+OC5.2,Village 055,Treatment,8,0.2655383199453354
+OC5.2,Village 061,Spillover control,8,-0.3725123405456543
+OC5.2,Village 061,Treatment,6,1.053287297487259
+OC5.2,Village 071,Spillover control,3,-0.08538331588109334
+OC5.2,Village 071,Treatment,4,0.40263430774211884
+OC5.2,Village 073,Spillover control,11,0.41016724570231006
+OC5.2,Village 073,Treatment,10,-0.3563410177826881
+OC5.2,Village 074,Spillover control,9,0.23392541540993583
+OC5.2,Village 074,Treatment,8,0.23803875595331192
+OC5.2,Village 076,Spillover control,4,0.36484188586473465
+OC5.2,Village 076,Treatment,3,0.16659129038453102
+OC5.2,Village 079,Spillover control,3,-0.3315731684366862
+OC5.2,Village 079,Treatment,5,0.5627753376960755
+OC5.2,Village 080,Spillover control,2,-0.1603410243988037
+OC5.2,Village 080,Treatment,2,-0.20604635775089264
+OC5.2,Village 081,Spillover control,5,-0.40304391384124755
+OC5.2,Village 081,Treatment,8,0.9683434437029064
+OC5.2,Village 082,Spillover control,5,-0.31718126237392424
+OC5.2,Village 082,Treatment,5,-0.26400829553604127
+OC5.2,Village 085,Spillover control,8,0.4395721759647131
+OC5.2,Village 085,Treatment,10,-0.20960579738020896
+OC5.2,Village 089,Spillover control,4,0.05832549324259162
+OC5.2,Village 089,Treatment,4,-0.10020401328802109
+OC5.2,Village 090,Spillover control,5,0.30882098376750944
+OC5.2,Village 090,Treatment,7,-0.8271794702325549
+OC5.2,Village 091,Spillover control,5,0.10954730212688446
+OC5.2,Village 091,Treatment,3,-0.153416117032369
+OC5.2,Village 092,Spillover control,7,-0.17105830354349955
+OC5.2,Village 092,Treatment,6,-0.2606118271748225
+OC5.2,Village 093,Spillover control,6,-0.1720156967639923
+OC5.2,Village 093,Treatment,8,0.40915270056575537
+OC5.2,Village 095,Spillover control,3,0.049956281979878746
+OC5.2,Village 095,Treatment,6,0.036018588890631996
+OC5.2,Village 100,Spillover control,5,-0.5390072524547577
+OC5.2,Village 100,Treatment,5,0.38270406126976014
+OC5.2,Village 105,Spillover control,3,0.05326659480730692
+OC5.2,Village 105,Treatment,7,0.540635489991733
+OC5.2,Village 109,Spillover control,3,-1.2057524124781291
+OC5.2,Village 109,Treatment,4,-1.0138404369354248
+OC5.2,Village 110,Spillover control,3,-0.08331939578056335
+OC5.2,Village 110,Treatment,2,-0.07780386507511139
+OC5.2,Village 115,Spillover control,1,-1.7379086017608643
+OC5.2,Village 115,Treatment,3,-0.3226582258939743
+OC5.2,Village 116,Spillover control,6,-0.05689408630132675
+OC5.2,Village 116,Treatment,8,-0.19012728426605463
+OC5.2,Village 124,Spillover control,5,0.06205490380525589
+OC5.2,Village 124,Treatment,4,-0.17120916466228664
+OC5.2,Village 128,Spillover control,7,-0.0521786596093859
+OC5.2,Village 128,Treatment,8,0.6119605139829218
+OC5.2,Village 129,Spillover control,10,0.3279268562793732
+OC5.2,Village 129,Treatment,10,0.2831433303654194
+OC5.2,Village 133,Spillover control,3,0.031705573201179504
+OC5.2,Village 133,Treatment,3,0.07140178481737773
+OC5.2,Village 134,Spillover control,3,-0.0419155607620875
+OC5.2,Village 134,Treatment,2,-0.9756652936339378
+OC5.2,Village 139,Spillover control,8,-0.0018695737235248089
+OC5.2,Village 139,Treatment,8,0.24104902188992128
+OC5.2,Village 142,Spillover control,8,-0.10340501368045807
+OC5.2,Village 142,Treatment,8,-0.41585214831866324
+OC5.2,Village 172,Spillover control,7,-0.294624354158129
+OC5.2,Village 172,Treatment,5,1.2096467435359954
+OC5.2,Village 180,Spillover control,9,0.4709639176726341
+OC5.2,Village 180,Treatment,9,0.22312254872586992
+OC5.2,Village 188,Spillover control,10,-0.24525309428572656
+OC5.2,Village 188,Treatment,8,-0.0026347986422479153
+OC5.2,Village 195,Spillover control,8,-0.24771228060126305
+OC5.2,Village 195,Treatment,9,0.03427089171277152
+OC5.2,Village 204,Spillover control,10,0.2563747584819794
+OC5.2,Village 204,Treatment,12,-0.1439393094430367
+OC5.2,Village 205,Spillover control,6,-0.2741893033186595
+OC5.2,Village 205,Treatment,7,0.06888089648314885
+OC5.2,Village 208,Spillover control,11,0.3506605164571242
+OC5.2,Village 208,Treatment,12,-0.20658893572787443
+OC5.2,Village 214,Spillover control,5,-0.10297678112983703
+OC5.2,Village 214,Treatment,6,-0.18914827704429626
+OC5.2,Village 216,Spillover control,5,-0.1044966697692871
+OC5.2,Village 216,Treatment,4,0.09720173059031367
+OC5.2,Village 217,Spillover control,16,-0.3398025184869766
+OC5.2,Village 217,Treatment,15,-0.20553424085179964
+OC5.2,Village 218,Spillover control,2,-1.1308581829071045
+OC5.2,Village 218,Treatment,6,0.06914181013902028
+OC5.2,Village 222,Spillover control,9,0.435811058514648
+OC5.2,Village 222,Treatment,6,0.655342211946845
+OC5.2,Village 236,Spillover control,7,-0.08792126391615186
+OC5.2,Village 236,Treatment,8,0.020913496613502502
+OC5.2,Village 237,Spillover control,15,0.08256176883975665
+OC5.2,Village 237,Treatment,15,0.03615783254305522
+OC5.2,Village 254,Spillover control,10,-0.21708812564611435
+OC5.2,Village 254,Treatment,12,-0.45157570477264625
+OC5.2,Village 259,Spillover control,5,-0.0985904335975647
+OC5.2,Village 259,Treatment,6,1.066786289215088
+OC5.2,Village 263,Spillover control,3,0.12748786713927984
+OC5.2,Village 263,Treatment,3,0.022608879953622818
+OC5.2,Village 266,Spillover control,6,-0.020578297475973766
+OC5.2,Village 266,Treatment,4,0.0028207972645759583
+OC5.2,Village 278,Spillover control,5,0.107392618060112
+OC5.2,Village 278,Treatment,6,-0.23282894616325697
+OC5.2,Village 287,Spillover control,9,0.46878258221679264
+OC5.2,Village 287,Treatment,9,0.2548587421576182
+OC5.2,Village 291,Spillover control,2,-0.29565849900245667
+OC5.2,Village 291,Treatment,2,-0.3288566768169403
+OC5.2,Village 292,Spillover control,9,-0.3236372139718797
+OC5.2,Village 292,Treatment,9,0.007251641350901789
+OC5.2,Village 293,Spillover control,8,0.025473318994045258
+OC5.2,Village 293,Treatment,11,-0.3611290536143563
+OC5.2,Village 299,Spillover control,3,-0.1963344613711039
+OC5.2,Village 299,Treatment,4,-0.840971514582634
+OC5.3,Village 015,Spillover control,7,-0.44382564829928534
+OC5.3,Village 015,Treatment,4,-0.6015394236892462
+OC5.3,Village 016,Spillover control,10,0.4938319057226181
+OC5.3,Village 016,Treatment,5,-0.5878268159925938
+OC5.3,Village 022,Spillover control,7,0.42919391712972094
+OC5.3,Village 022,Treatment,5,-1.1521108061075211
+OC5.3,Village 023,Spillover control,6,-0.45135754346847534
+OC5.3,Village 023,Treatment,6,-0.17433486630519232
+OC5.3,Village 046,Spillover control,10,-0.3483896225690842
+OC5.3,Village 046,Treatment,12,0.11049550771713257
+OC5.3,Village 047,Spillover control,11,-0.1770061735402454
+OC5.3,Village 047,Treatment,12,-0.19006836973130703
+OC5.3,Village 055,Spillover control,8,0.2514811884611845
+OC5.3,Village 055,Treatment,6,0.7943295439084371
+OC5.3,Village 061,Spillover control,5,0.8742518067359925
+OC5.3,Village 061,Treatment,3,0.9746457661191622
+OC5.3,Village 071,Spillover control,2,0.0631384402513504
+OC5.3,Village 071,Treatment,1,1.3874828815460205
+OC5.3,Village 073,Spillover control,8,0.23429998196661472
+OC5.3,Village 073,Treatment,10,-0.22628991901874543
+OC5.3,Village 074,Spillover control,7,-0.4236994098339762
+OC5.3,Village 074,Treatment,6,0.031139676769574482
+OC5.3,Village 076,Spillover control,4,-0.1729707568883896
+OC5.3,Village 076,Treatment,3,-0.43982915083567303
+OC5.3,Village 079,Spillover control,2,-0.22694066166877747
+OC5.3,Village 079,Treatment,4,0.2735327109694481
+OC5.3,Village 080,Spillover control,2,0.5309725403785706
+OC5.3,Village 080,Treatment,2,-0.36564400792121887
+OC5.3,Village 081,Spillover control,4,0.42372988164424896
+OC5.3,Village 081,Treatment,5,-0.3774819850921631
+OC5.3,Village 082,Spillover control,3,0.5579560796419779
+OC5.3,Village 082,Treatment,4,-0.36643537878990173
+OC5.3,Village 085,Spillover control,8,-0.5905223377048969
+OC5.3,Village 085,Treatment,6,0.7148830691973368
+OC5.3,Village 089,Spillover control,4,0.19216002523899078
+OC5.3,Village 089,Treatment,4,-0.21838930808007717
+OC5.3,Village 090,Spillover control,6,0.04420956472555796
+OC5.3,Village 090,Treatment,7,-0.21111650126320974
+OC5.3,Village 091,Spillover control,4,0.3839961178600788
+OC5.3,Village 091,Treatment,4,-0.5154926106333733
+OC5.3,Village 092,Spillover control,6,0.4911791781584422
+OC5.3,Village 092,Treatment,6,0.6525799303005139
+OC5.3,Village 093,Spillover control,4,0.0831125199329108
+OC5.3,Village 093,Treatment,8,-0.2590566761791706
+OC5.3,Village 095,Spillover control,4,0.36987682804465294
+OC5.3,Village 095,Treatment,5,0.5069496154785156
+OC5.3,Village 100,Spillover control,4,0.43354371190071106
+OC5.3,Village 100,Treatment,5,0.27288466691970825
+OC5.3,Village 105,Spillover control,5,-0.3024881362915039
+OC5.3,Village 105,Treatment,5,0.443511588126421
+OC5.3,Village 109,Spillover control,3,0.06992341453830402
+OC5.3,Village 109,Treatment,2,0.9666944742202759
+OC5.3,Village 110,Spillover control,2,-0.21670152246952057
+OC5.3,Village 110,Treatment,2,-0.6167017370462418
+OC5.3,Village 115,Spillover control,1,0.584693431854248
+OC5.3,Village 115,Treatment,2,0.986088216304779
+OC5.3,Village 116,Spillover control,5,0.22944364668801426
+OC5.3,Village 116,Treatment,7,0.45435055025986265
+OC5.3,Village 124,Spillover control,5,0.4744004845619202
+OC5.3,Village 124,Treatment,5,-0.15388669818639755
+OC5.3,Village 128,Spillover control,7,0.13543934481484549
+OC5.3,Village 128,Treatment,6,0.2563839058081309
+OC5.3,Village 129,Spillover control,8,-0.03362464625388384
+OC5.3,Village 129,Treatment,8,-0.375395430251956
+OC5.3,Village 133,Spillover control,3,-1.4325462778409321
+OC5.3,Village 133,Treatment,3,0.6378277242183685
+OC5.3,Village 134,Spillover control,4,-1.53709776699543
+OC5.3,Village 134,Treatment,2,-0.8896782398223877
+OC5.3,Village 139,Spillover control,6,-0.022012265399098396
+OC5.3,Village 139,Treatment,6,-0.3182862500349681
+OC5.3,Village 142,Spillover control,8,0.009807278867810965
+OC5.3,Village 142,Treatment,8,-0.25565298553556204
+OC5.3,Village 172,Spillover control,3,-0.5884775519371033
+OC5.3,Village 172,Treatment,2,-0.01823437213897705
+OC5.3,Village 180,Spillover control,7,0.37899453565478325
+OC5.3,Village 180,Treatment,8,0.4866686165332794
+OC5.3,Village 188,Spillover control,10,-0.08649790300987661
+OC5.3,Village 188,Treatment,8,0.238855741918087
+OC5.3,Village 195,Spillover control,6,-0.5885607525706291
+OC5.3,Village 195,Treatment,7,-0.35136936817850384
+OC5.3,Village 204,Spillover control,10,-0.035711375251412394
+OC5.3,Village 204,Treatment,10,0.47170133143663406
+OC5.3,Village 205,Spillover control,6,-0.16696596642335257
+OC5.3,Village 205,Treatment,4,-0.46892768889665604
+OC5.3,Village 208,Spillover control,10,0.21839810013771058
+OC5.3,Village 208,Treatment,11,0.3551863039081747
+OC5.3,Village 214,Spillover control,5,-0.4521781623363495
+OC5.3,Village 214,Treatment,5,0.38110938891768453
+OC5.3,Village 216,Spillover control,5,-0.8975351989269257
+OC5.3,Village 216,Treatment,3,-0.009921357035636902
+OC5.3,Village 217,Spillover control,12,0.6057789850359162
+OC5.3,Village 217,Treatment,14,0.020365981119019643
+OC5.3,Village 218,Spillover control,4,-0.589630264788866
+OC5.3,Village 218,Treatment,5,-0.6165246784687042
+OC5.3,Village 222,Spillover control,8,0.19734445586800575
+OC5.3,Village 222,Treatment,8,0.041699177119880915
+OC5.3,Village 236,Spillover control,3,-0.6509266893068949
+OC5.3,Village 236,Treatment,3,-0.38382569948832196
+OC5.3,Village 237,Spillover control,11,-0.17970954965461383
+OC5.3,Village 237,Treatment,13,-0.6417430630670145
+OC5.3,Village 254,Spillover control,10,0.3475465953350067
+OC5.3,Village 254,Treatment,11,0.06704253771088341
+OC5.3,Village 259,Spillover control,6,0.5688160682717959
+OC5.3,Village 259,Treatment,5,0.22900978922843934
+OC5.3,Village 263,Spillover control,3,-0.22071373462677002
+OC5.3,Village 263,Treatment,3,0.12849310785531998
+OC5.3,Village 266,Spillover control,4,-0.5036824643611908
+OC5.3,Village 266,Treatment,3,-0.492909699678421
+OC5.3,Village 278,Spillover control,5,-0.37643874883651735
+OC5.3,Village 278,Treatment,6,-0.043949685990810394
+OC5.3,Village 287,Spillover control,9,-0.13587922354539236
+OC5.3,Village 287,Treatment,11,-0.058335918594490395
+OC5.3,Village 291,Spillover control,3,1.094028115272522
+OC5.3,Village 291,Treatment,1,-0.10290677100419998
+OC5.3,Village 292,Spillover control,5,-0.30872195959091187
+OC5.3,Village 292,Treatment,6,-0.04611025129755338
+OC5.3,Village 293,Spillover control,7,0.40990130816187176
+OC5.3,Village 293,Treatment,10,-0.1874578505754471
+OC5.3,Village 299,Spillover control,4,-0.2819213420152664
+OC5.3,Village 299,Treatment,3,0.039126952489217125
