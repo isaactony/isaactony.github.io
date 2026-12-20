@@ -1,0 +1,7 @@
+check_name,observed,expected,status,note
+African tag share outside 0 to 1,0,0,pass,
+African-language repositories with an account lookup,16128,16128,pass,"0 repositories belong to accounts the Hub no longer returns (renamed or deleted), so they are counted as base unknown."
+"owner-group shares of African-focused repositories adding to 1, per kind",2,2,pass,
+repositories listed twice in the same kind,0,0,pass,
+seeded organisations missing from the Hub accounts,0,0,pass,
+top 50 organisations by African-focused repositories with a classified base,20,50,explained,"Africanvoice, AletheiaAING, BeitTigreAI, BuzzASR, FrancophonIA, KnoxDevelopers, LyngualLabs, OpenVoiceOS-Model-Exports, WindstormLabs, WindyWord, agbalu, alphaedge-ai, asr-africa, burkimbia, cdli, finanfa-tech, french-datasets, ghanaopenai, goaicorp, labari-voice, malinali-app, mamelles, mteb, multilingual-tts, olaverse, saillab, ssu-project, taqbaylit, waxal-benchmarking, wikilangs: their Hub description does not say where they are based."
