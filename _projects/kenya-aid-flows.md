@@ -3,6 +3,9 @@ title: Most aid to Kenya can't be traced to a county
 summary: I pulled every aid activity in Kenya out of the IATI bulk data, about 24,500 of them from 982 publisher files, and followed the money from 2019 to 2025. Funders reported $26.2 billion of spending, half of it loans. Of the $12.2 billion in grants, only about one dollar in ten is placed in a county outside Nairobi.
 topic: Public finance
 short: About 24,500 aid activities from 982 IATI publisher files, followed from 2019 to 2025.
+featured: 6
+skill: Integrating many publishers
+built: About 24,500 aid activities from 982 IATI publisher files, brought into one model and traced to counties with PostGIS wherever the publisher gave a location.
 date: 2026-12-12
 tools: Python, Postgres, PostGIS, dbt, Metabase
 image: /assets/img/kenya-aid-flows/where_grants_go.png

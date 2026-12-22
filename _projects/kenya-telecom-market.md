@@ -3,6 +3,9 @@ title: Airtel Money is gaining on M-Pesa, but M-Pesa is still adding more users
 summary: I rebuilt almost eighteen years of the Communications Authority's quarterly statistics in a warehouse, including the operator figures that since 2022 only appear as labels on charts. M-Pesa's share of mobile money subscriptions has fallen from 97% to 89% since the end of 2023 and Airtel Money has grown fivefold, yet M-Pesa still took two in three of the new users. Money sent per M-Pesa user was flat in real terms for years and only rose after 2020.
 topic: Telecom
 short: Eighteen years of Communications Authority statistics, including figures read off charts.
+featured: 2
+skill: Document extraction and data quality
+built: 66 regulator reports from 2008 to 2026 rebuilt as one dataset, including figures that only appear on charts. 687 checks, and the build fails on any new unexplained failure.
 date: 2026-12-13
 tools: Python, Postgres, dbt, Apple Vision OCR, Metabase
 image: /assets/img/kenya-telecom-market/money_share_eras.png
