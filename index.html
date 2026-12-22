@@ -14,7 +14,7 @@ wide: true
   <h2>Tools I work with</h2>
   <dl class="tools">
     <div><dt>Languages</dt><dd>Python, SQL, T-SQL, Java, Bash</dd></div>
-    <div><dt>Streaming and batch</dt><dd>Kafka, Spark Structured Streaming, PySpark <span>See <a href="https://github.com/isaactony/cell-tower-monitoring-solution">cell tower data platform</a></span></dd></div>
+    <div><dt>Streaming and batch</dt><dd>Kafka, Spark Structured Streaming, PySpark, Fabric Eventstream, KQL <span>See <a href="https://github.com/isaactony/cell-tower-monitoring-solution">cell tower data platform</a></span></dd></div>
     <div><dt>Orchestration and CI</dt><dd>Airflow, GitHub Actions, Docker <span>See <a href="https://github.com/isaactony/cell-tower-monitoring-solution">cell tower data platform</a> and <a href="https://github.com/isaactony/dbt_contracts">data contracts in CI</a></span></dd></div>
     <div><dt>Transformation and modelling</dt><dd>dbt, star schemas, SCD Type 2, medallion layers <span>See <a href="https://github.com/isaactony/retail-customer-analytics">retail analytics</a> and <a href="https://github.com/isaactony/meridian-warehouse-tsql">Fabric warehouse</a></span></dd></div>
     <div><dt>Lakehouse</dt><dd>Apache Iceberg, Delta Lake, MinIO, Parquet, OneLake <span>See <a href="https://github.com/isaactony/postgres-iceberg-data-lake">Postgres to Iceberg</a> and <a href="https://github.com/isaactony/meridian-mirroring-cdc">Fabric mirroring and CDC</a></span></dd></div>
@@ -40,6 +40,19 @@ wide: true
     </li>
     {% endif %}{% endfor %}{% endfor %}
   </ul>
+</section>
+
+<section id="writing">
+  <h2>Writing on data engineering</h2>
+  <ul class="articles">
+    <li><span class="topic">Change data capture</span><h3><a href="https://isaactonyloi-it.medium.com/i-mirrored-a-live-order-database-into-fabric-and-rebuilt-cdc-from-the-delta-log-057de2030c1d">I Mirrored a Live Order Database Into Fabric and Rebuilt CDC From the Delta Log</a></h3><p>An operational database mirrored into OneLake, with an incremental SCD Type 2 gold layer in PySpark that matched the source to the penny after every run.</p></li>
+    <li><span class="topic">Streaming</span><h3><a href="https://isaactonyloi-it.medium.com/building-a-real-time-fleet-tracking-pipeline-in-microsoft-fabric-with-eventstream-kql-and-60368b2f66fc">Building a Real-Time Fleet Tracking Pipeline in Microsoft Fabric with Eventstream, KQL and Activator</a></h3><p>Simulated delivery trucks streaming GPS and engine readings to a live dashboard, with an alert when one has been stuck for half an hour.</p></li>
+    <li><span class="topic">Incremental loads</span><h3><a href="https://isaactonyloi-it.medium.com/stop-reloading-everything-incremental-loads-and-scd-type-2-in-microsoft-fabric-99e2ab3f9729">Stop reloading everything. Incremental loads and SCD Type 2 in Microsoft Fabric</a></h3><p>Replacing a daily full reload of three years of history with watermarks, Delta MERGE and dimensions that keep their history.</p></li>
+    <li><span class="topic">CI/CD</span><h3><a href="https://isaactonyloi-it.medium.com/no-git-button-no-problem-ci-cd-for-microsoft-fabric-with-github-4c37ced89fb7">No Git Button, No Problem. CI/CD for Microsoft Fabric with GitHub</a></h3><p>Spark and Delta unit tests on every pull request, and a deployment that stops when someone has edited the workspace by hand.</p></li>
+    <li><span class="topic">Benchmarking</span><h3><a href="https://isaactonyloi-it.medium.com/postgresql-vs-duckdb-vs-clickhouse-on-the-same-100-million-rows-da6ddc1be6c8">PostgreSQL vs DuckDB vs ClickHouse on the Same 100 Million Rows</a></h3><p>Load time, storage and query speed on one 4-core server. The columnar engines were 20 to 230 times faster on analytics, and PostgreSQL won every single-row operation.</p></li>
+    <li><span class="topic">Monitoring</span><h3><a href="https://isaactonyloi-it.medium.com/how-i-configured-database-alerts-on-my-phone-with-prometheus-alertmanager-and-telegram-4c395f29052e">How I Configured Database Alerts on My Phone With Prometheus, Alertmanager and Telegram</a></h3><p>I broke my own Postgres server seven times and timed how long each alert took to reach me. The fastest took 79 seconds.</p></li>
+  </ul>
+  <p><a href="{{ site.medium }}">All my articles on Medium</a></p>
 </section>
 
 <section id="more-projects">
