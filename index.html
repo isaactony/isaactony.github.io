@@ -5,9 +5,24 @@ wide: true
 <section class="intro">
   <p class="kicker">Data engineering · Analytics engineering</p>
   <h1>{{ site.title }}</h1>
-  <p class="lead">I'm a data and analytics engineer. I turn messy sources such as PDFs, spreadsheets, APIs and rasters into tested data models and dashboards, using Python, SQL and dbt.</p>
+  <p class="lead">I'm a data and analytics engineer. I build batch and streaming pipelines, lakehouses and warehouses, and tested data models, working with Python, SQL, Kafka, Spark, Airflow, dbt, Terraform and AWS.</p>
   <p>I come from data and storage engineering and hold a BSc in Statistics. Every project here runs from the raw source to a finished answer.</p>
   <p class="actions"><a href="#projects">See the projects</a><a href="#contact">Contact me</a>{% if site.linkedin != "" %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}<a href="{{ site.github }}">GitHub</a></p>
+</section>
+
+<section id="tools">
+  <h2>Tools I work with</h2>
+  <dl class="tools">
+    <div><dt>Languages</dt><dd>Python, SQL, T-SQL, Java, Bash</dd></div>
+    <div><dt>Streaming and batch</dt><dd>Kafka, Spark Structured Streaming, PySpark <span>See <a href="https://github.com/isaactony/cell-tower-monitoring-solution">cell tower data platform</a></span></dd></div>
+    <div><dt>Orchestration and CI</dt><dd>Airflow, GitHub Actions, Docker <span>See <a href="https://github.com/isaactony/cell-tower-monitoring-solution">cell tower data platform</a> and <a href="https://github.com/isaactony/dbt_contracts">data contracts in CI</a></span></dd></div>
+    <div><dt>Transformation and modelling</dt><dd>dbt, star schemas, SCD Type 2, medallion layers <span>See <a href="https://github.com/isaactony/retail-customer-analytics">retail analytics</a> and <a href="https://github.com/isaactony/meridian-warehouse-tsql">Fabric warehouse</a></span></dd></div>
+    <div><dt>Lakehouse</dt><dd>Apache Iceberg, Delta Lake, MinIO, Parquet, OneLake <span>See <a href="https://github.com/isaactony/postgres-iceberg-data-lake">Postgres to Iceberg</a> and <a href="https://github.com/isaactony/meridian-mirroring-cdc">Fabric mirroring and CDC</a></span></dd></div>
+    <div><dt>Warehouses and databases</dt><dd>PostgreSQL, PostGIS, Microsoft Fabric, DuckDB, ClickHouse <span>See <a href="https://github.com/isaactony/postgres-duckdb-clickhouse-benchmark">three engines on 100M rows</a></span></dd></div>
+    <div><dt>Cloud and infrastructure</dt><dd>AWS, Terraform, Lambda, S3, EC2, CloudWatch <span>See <a href="https://github.com/isaactony/self-healing-infra">self-healing AWS</a> and <a href="https://github.com/isaactony/Serverless-Sentiment-Inbox">serverless inbox</a></span></dd></div>
+    <div><dt>Quality, lineage and monitoring</dt><dd>dbt tests, data contracts, OpenLineage, Marquez, Prometheus, Grafana <span>See <a href="https://github.com/isaactony/DataLineage">lineage and audit trail</a> and <a href="https://github.com/isaactony/postgres-monitoring">Postgres monitoring</a></span></dd></div>
+    <div><dt>Dashboards</dt><dd>Metabase, Streamlit, Power BI</dd></div>
+  </dl>
 </section>
 
 <section id="projects">
@@ -54,8 +69,6 @@ wide: true
   <h2>How I work</h2>
   <p>Most of these projects start with documents rather than a clean dataset, usually PDFs from a regulator or a government agency, or files from the Humanitarian Data Exchange and the open data registries on AWS. I keep the original files, record where each one came from, and read the tables out with Python so that every number can be traced back to the page it was printed on or the raster it was measured from.</p>
   <p>Everything then goes into a database, Postgres or DuckDB, and is modelled in dbt in layers from raw data to tested marts. Before I write about a figure I check it against the sources, whether the parts add up to the totals and whether the same number appears the same way in two places. Every check that fails gets a written reason, and the build stops if a new one appears without one. The results go into Metabase dashboards or Streamlit apps, and the write-ups link to the code and to the data as CSV files, so anyone can repeat the work.</p>
-  <p>The projects here are batch pipelines. For streaming and orchestration, my <a href="https://github.com/isaactony/cell-tower-monitoring-solution">cell tower data platform</a> on GitHub runs Kafka, Spark Structured Streaming and Airflow over a MinIO data lake, with Postgres and Streamlit on top.</p>
-  <p class="stack">Python · SQL · Postgres and PostGIS · DuckDB · dbt · Metabase · Streamlit · rasterio · Docker · AWS open data</p>
 </section>
 
 <section id="contact" class="collaborate">

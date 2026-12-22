@@ -237,3 +237,10 @@ body.wide .intro, body.wide .how { max-width: 44rem; }
 .theme summary { cursor: pointer; color: var(--accent); font-size: 0.85rem; font-weight: 600; }
 .theme details p { margin-top: 0.5rem; }
 .theme .related { margin-top: 0; }
+
+/* Tools on the home page. */
+.tools { display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 1.25rem 1.5rem; margin: 0; }
+.tools div { border-top: 1px solid var(--rule); padding-top: 0.75rem; }
+.tools dt { font-weight: 600; font-size: 0.95rem; }
+.tools dd { margin: 0.15rem 0 0; font-size: 0.92rem; line-height: 1.5; }
+.tools span { display: block; margin-top: 0.2rem; font-size: 0.82rem; color: var(--muted); }
