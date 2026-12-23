@@ -1,0 +1,676 @@
+county,round_month,item,markets,price_from,price_kes
+Garissa,2023-12-01,Beans,4,surveyed,190.0
+Garissa,2023-12-01,Cowpeas,1,surveyed,127.0
+Garissa,2023-12-01,Leafy vegetables,3,surveyed,120.0
+Garissa,2023-12-01,Maize flour,4,surveyed,120.0
+Garissa,2023-12-01,Milk,2,surveyed,95.0
+Garissa,2023-12-01,Rice,4,surveyed,165.0
+Garissa,2023-12-01,Salt,4,surveyed,50.0
+Garissa,2023-12-01,Sugar,4,surveyed,200.0
+Garissa,2023-12-01,Vegetable oil,4,surveyed,336.5
+Garissa,2024-03-01,Beans,13,surveyed,180.0
+Garissa,2024-03-01,Cowpeas,7,surveyed,203.0
+Garissa,2024-03-01,Leafy vegetables,8,surveyed,137.5
+Garissa,2024-03-01,Maize flour,13,surveyed,110.0
+Garissa,2024-03-01,Milk,11,surveyed,124.0
+Garissa,2024-03-01,Rice,13,surveyed,172.0
+Garissa,2024-03-01,Salt,7,surveyed,55.0
+Garissa,2024-03-01,Sugar,13,surveyed,179.0
+Garissa,2024-03-01,Vegetable oil,12,surveyed,335.0
+Garissa,2024-06-01,Beans,13,surveyed,170.0
+Garissa,2024-06-01,Cowpeas,3,surveyed,173.0
+Garissa,2024-06-01,Leafy vegetables,6,surveyed,102.5
+Garissa,2024-06-01,Maize flour,12,surveyed,101.5
+Garissa,2024-06-01,Milk,3,surveyed,160.0
+Garissa,2024-06-01,Rice,13,surveyed,164.0
+Garissa,2024-06-01,Salt,12,surveyed,57.5
+Garissa,2024-06-01,Sugar,13,surveyed,160.0
+Garissa,2024-06-01,Vegetable oil,10,surveyed,298.5
+Garissa,2024-09-01,Beans,10,surveyed,172.0
+Garissa,2024-09-01,Cowpeas,1,surveyed,200.0
+Garissa,2024-09-01,Leafy vegetables,1,surveyed,120.0
+Garissa,2024-09-01,Maize flour,10,surveyed,100.0
+Garissa,2024-09-01,Milk,9,surveyed,121.0
+Garissa,2024-09-01,Rice,10,surveyed,168.0
+Garissa,2024-09-01,Salt,10,surveyed,50.0
+Garissa,2024-09-01,Sugar,10,surveyed,146.0
+Garissa,2024-09-01,Vegetable oil,10,surveyed,294.0
+Garissa,2024-12-01,Beans,0,between rounds,140.82872928176795
+Garissa,2024-12-01,Cowpeas,7,surveyed,170.0
+Garissa,2024-12-01,Leafy vegetables,0,other counties,66.625
+Garissa,2024-12-01,Maize flour,11,surveyed,99.0
+Garissa,2024-12-01,Milk,11,surveyed,75.0
+Garissa,2024-12-01,Rice,10,surveyed,139.0
+Garissa,2024-12-01,Salt,11,surveyed,55.0
+Garissa,2024-12-01,Sugar,11,surveyed,156.0
+Garissa,2024-12-01,Vegetable oil,11,surveyed,323.0
+Garissa,2025-03-01,Beans,1,surveyed,110.0
+Garissa,2025-03-01,Cowpeas,1,surveyed,160.0
+Garissa,2025-03-01,Leafy vegetables,1,surveyed,103.0
+Garissa,2025-03-01,Maize flour,1,surveyed,85.0
+Garissa,2025-03-01,Milk,1,surveyed,105.0
+Garissa,2025-03-01,Rice,1,surveyed,118.0
+Garissa,2025-03-01,Salt,1,surveyed,50.0
+Garissa,2025-03-01,Sugar,1,surveyed,126.0
+Garissa,2025-03-01,Vegetable oil,1,surveyed,344.0
+Garissa,2026-03-01,Beans,7,surveyed,154.0
+Garissa,2026-03-01,Cowpeas,3,surveyed,160.0
+Garissa,2026-03-01,Leafy vegetables,5,surveyed,83.5
+Garissa,2026-03-01,Maize flour,7,surveyed,100.0
+Garissa,2026-03-01,Milk,4,surveyed,173.0
+Garissa,2026-03-01,Rice,7,surveyed,156.0
+Garissa,2026-03-01,Salt,6,surveyed,92.5
+Garissa,2026-03-01,Sugar,7,surveyed,163.0
+Garissa,2026-03-01,Vegetable oil,7,surveyed,317.0
+Garissa,2026-06-01,Beans,4,surveyed,141.5
+Garissa,2026-06-01,Cowpeas,0,other counties,158.5
+Garissa,2026-06-01,Leafy vegetables,4,surveyed,63.75
+Garissa,2026-06-01,Maize flour,4,surveyed,110.0
+Garissa,2026-06-01,Milk,4,surveyed,134.5
+Garissa,2026-06-01,Rice,4,surveyed,148.0
+Garissa,2026-06-01,Salt,4,surveyed,107.5
+Garissa,2026-06-01,Sugar,5,surveyed,155.0
+Garissa,2026-06-01,Vegetable oil,4,surveyed,352.5
+Isiolo,2023-12-01,Beans,13,surveyed,187.0
+Isiolo,2023-12-01,Cowpeas,5,surveyed,200.0
+Isiolo,2023-12-01,Leafy vegetables,10,surveyed,115.0
+Isiolo,2023-12-01,Maize flour,13,surveyed,115.0
+Isiolo,2023-12-01,Milk,11,surveyed,147.0
+Isiolo,2023-12-01,Rice,13,surveyed,143.0
+Isiolo,2023-12-01,Salt,13,surveyed,50.0
+Isiolo,2023-12-01,Sugar,13,surveyed,215.0
+Isiolo,2023-12-01,Vegetable oil,13,surveyed,300.0
+Isiolo,2024-03-01,Beans,12,surveyed,179.5
+Isiolo,2024-03-01,Cowpeas,5,surveyed,195.0
+Isiolo,2024-03-01,Leafy vegetables,6,surveyed,86.25
+Isiolo,2024-03-01,Maize flour,13,surveyed,102.0
+Isiolo,2024-03-01,Milk,12,surveyed,149.0
+Isiolo,2024-03-01,Rice,13,surveyed,140.0
+Isiolo,2024-03-01,Salt,12,surveyed,50.0
+Isiolo,2024-03-01,Sugar,13,surveyed,184.0
+Isiolo,2024-03-01,Vegetable oil,13,surveyed,286.0
+Isiolo,2024-06-01,Beans,13,surveyed,161.5
+Isiolo,2024-06-01,Cowpeas,1,surveyed,200.0
+Isiolo,2024-06-01,Leafy vegetables,5,surveyed,89.0
+Isiolo,2024-06-01,Maize flour,13,surveyed,100.0
+Isiolo,2024-06-01,Milk,10,surveyed,160.0
+Isiolo,2024-06-01,Rice,13,surveyed,133.0
+Isiolo,2024-06-01,Salt,13,surveyed,60.0
+Isiolo,2024-06-01,Sugar,13,surveyed,156.0
+Isiolo,2024-06-01,Vegetable oil,13,surveyed,287.0
+Isiolo,2024-09-01,Beans,15,surveyed,140.0
+Isiolo,2024-09-01,Cowpeas,3,surveyed,150.0
+Isiolo,2024-09-01,Leafy vegetables,4,surveyed,73.75
+Isiolo,2024-09-01,Maize flour,15,surveyed,90.0
+Isiolo,2024-09-01,Milk,14,surveyed,135.5
+Isiolo,2024-09-01,Rice,15,surveyed,127.0
+Isiolo,2024-09-01,Salt,13,surveyed,65.0
+Isiolo,2024-09-01,Sugar,15,surveyed,143.0
+Isiolo,2024-09-01,Vegetable oil,15,surveyed,280.0
+Isiolo,2024-12-01,Beans,0,between rounds,138.66666666666666
+Isiolo,2024-12-01,Cowpeas,4,surveyed,170.0
+Isiolo,2024-12-01,Leafy vegetables,2,surveyed,57.5
+Isiolo,2024-12-01,Maize flour,10,surveyed,91.0
+Isiolo,2024-12-01,Milk,6,surveyed,102.5
+Isiolo,2024-12-01,Rice,10,surveyed,131.5
+Isiolo,2024-12-01,Salt,10,surveyed,65.0
+Isiolo,2024-12-01,Sugar,10,surveyed,157.0
+Isiolo,2024-12-01,Vegetable oil,10,surveyed,320.0
+Isiolo,2025-06-01,Beans,1,surveyed,136.0
+Isiolo,2025-06-01,Cowpeas,1,surveyed,100.0
+Isiolo,2025-06-01,Leafy vegetables,1,surveyed,97.0
+Isiolo,2025-06-01,Maize flour,1,surveyed,108.0
+Isiolo,2025-06-01,Milk,1,surveyed,164.0
+Isiolo,2025-06-01,Rice,1,surveyed,124.0
+Isiolo,2025-06-01,Salt,1,surveyed,110.0
+Isiolo,2025-06-01,Sugar,1,surveyed,202.0
+Isiolo,2025-06-01,Vegetable oil,1,surveyed,247.0
+Isiolo,2025-12-01,Beans,3,surveyed,135.0
+Isiolo,2025-12-01,Cowpeas,3,surveyed,150.0
+Isiolo,2025-12-01,Leafy vegetables,3,surveyed,67.0
+Isiolo,2025-12-01,Maize flour,3,surveyed,95.0
+Isiolo,2025-12-01,Milk,2,surveyed,136.5
+Isiolo,2025-12-01,Rice,3,surveyed,125.0
+Isiolo,2025-12-01,Salt,3,surveyed,110.0
+Isiolo,2025-12-01,Sugar,3,surveyed,155.0
+Isiolo,2025-12-01,Vegetable oil,3,surveyed,300.0
+Isiolo,2026-03-01,Beans,7,surveyed,133.0
+Isiolo,2026-03-01,Cowpeas,1,surveyed,155.0
+Isiolo,2026-03-01,Leafy vegetables,5,surveyed,97.0
+Isiolo,2026-03-01,Maize flour,7,surveyed,100.0
+Isiolo,2026-03-01,Milk,5,surveyed,133.0
+Isiolo,2026-03-01,Rice,7,surveyed,123.0
+Isiolo,2026-03-01,Salt,7,surveyed,80.0
+Isiolo,2026-03-01,Sugar,7,surveyed,160.0
+Isiolo,2026-03-01,Vegetable oil,7,surveyed,300.0
+Isiolo,2026-06-01,Beans,6,surveyed,143.0
+Isiolo,2026-06-01,Cowpeas,3,surveyed,147.0
+Isiolo,2026-06-01,Leafy vegetables,4,surveyed,67.0
+Isiolo,2026-06-01,Maize flour,6,surveyed,97.0
+Isiolo,2026-06-01,Milk,3,surveyed,110.0
+Isiolo,2026-06-01,Rice,6,surveyed,131.5
+Isiolo,2026-06-01,Salt,6,surveyed,75.0
+Isiolo,2026-06-01,Sugar,6,surveyed,158.5
+Isiolo,2026-06-01,Vegetable oil,6,surveyed,309.0
+Mandera,2023-12-01,Beans,4,surveyed,239.5
+Mandera,2023-12-01,Cowpeas,1,surveyed,148.0
+Mandera,2023-12-01,Leafy vegetables,4,surveyed,123.0
+Mandera,2023-12-01,Maize flour,4,surveyed,174.0
+Mandera,2023-12-01,Milk,4,surveyed,114.0
+Mandera,2023-12-01,Rice,4,surveyed,174.5
+Mandera,2023-12-01,Salt,4,surveyed,102.5
+Mandera,2023-12-01,Sugar,4,surveyed,245.5
+Mandera,2023-12-01,Vegetable oil,4,surveyed,387.5
+Mandera,2024-03-01,Beans,8,surveyed,200.0
+Mandera,2024-03-01,Cowpeas,3,surveyed,150.0
+Mandera,2024-03-01,Leafy vegetables,4,surveyed,97.5
+Mandera,2024-03-01,Maize flour,5,surveyed,120.0
+Mandera,2024-03-01,Milk,6,surveyed,180.0
+Mandera,2024-03-01,Rice,8,surveyed,150.0
+Mandera,2024-03-01,Salt,7,surveyed,100.0
+Mandera,2024-03-01,Sugar,8,surveyed,172.5
+Mandera,2024-03-01,Vegetable oil,8,surveyed,300.0
+Mandera,2024-06-01,Beans,1,surveyed,157.0
+Mandera,2024-06-01,Cowpeas,0,other counties,150.0
+Mandera,2024-06-01,Leafy vegetables,1,surveyed,200.0
+Mandera,2024-06-01,Maize flour,1,surveyed,103.0
+Mandera,2024-06-01,Milk,0,other counties,160.0
+Mandera,2024-06-01,Rice,1,surveyed,140.0
+Mandera,2024-06-01,Salt,1,surveyed,50.0
+Mandera,2024-06-01,Sugar,1,surveyed,150.0
+Mandera,2024-06-01,Vegetable oil,1,surveyed,257.0
+Mandera,2024-09-01,Beans,3,surveyed,200.0
+Mandera,2024-09-01,Cowpeas,2,surveyed,200.0
+Mandera,2024-09-01,Leafy vegetables,1,surveyed,125.0
+Mandera,2024-09-01,Maize flour,3,surveyed,120.0
+Mandera,2024-09-01,Milk,3,surveyed,100.0
+Mandera,2024-09-01,Rice,3,surveyed,153.0
+Mandera,2024-09-01,Salt,3,surveyed,60.0
+Mandera,2024-09-01,Sugar,3,surveyed,167.0
+Mandera,2024-09-01,Vegetable oil,3,surveyed,230.0
+Mandera,2024-12-01,Beans,0,between rounds,196.73204419889504
+Mandera,2024-12-01,Cowpeas,1,surveyed,233.0
+Mandera,2024-12-01,Leafy vegetables,0,other counties,66.625
+Mandera,2024-12-01,Maize flour,2,surveyed,75.0
+Mandera,2024-12-01,Milk,2,surveyed,116.5
+Mandera,2024-12-01,Rice,2,surveyed,131.5
+Mandera,2024-12-01,Salt,2,surveyed,87.5
+Mandera,2024-12-01,Sugar,2,surveyed,131.5
+Mandera,2024-12-01,Vegetable oil,2,surveyed,168.5
+Mandera,2025-03-01,Beans,2,surveyed,193.5
+Mandera,2025-03-01,Cowpeas,1,surveyed,150.0
+Mandera,2025-03-01,Leafy vegetables,0,other counties,84.375
+Mandera,2025-03-01,Maize flour,2,surveyed,122.5
+Mandera,2025-03-01,Milk,0,other counties,140.0
+Mandera,2025-03-01,Rice,2,surveyed,133.5
+Mandera,2025-03-01,Salt,2,surveyed,150.0
+Mandera,2025-03-01,Sugar,2,surveyed,157.5
+Mandera,2025-03-01,Vegetable oil,2,surveyed,200.0
+Mandera,2025-06-01,Beans,3,surveyed,193.0
+Mandera,2025-06-01,Cowpeas,2,surveyed,281.5
+Mandera,2025-06-01,Leafy vegetables,3,surveyed,100.0
+Mandera,2025-06-01,Maize flour,3,surveyed,140.0
+Mandera,2025-06-01,Milk,3,surveyed,213.0
+Mandera,2025-06-01,Rice,3,surveyed,140.0
+Mandera,2025-06-01,Salt,3,surveyed,100.0
+Mandera,2025-06-01,Sugar,3,surveyed,140.0
+Mandera,2025-06-01,Vegetable oil,3,surveyed,293.0
+Mandera,2025-09-01,Beans,3,surveyed,150.0
+Mandera,2025-09-01,Cowpeas,2,surveyed,100.0
+Mandera,2025-09-01,Leafy vegetables,2,surveyed,72.0
+Mandera,2025-09-01,Maize flour,3,surveyed,120.0
+Mandera,2025-09-01,Milk,1,surveyed,200.0
+Mandera,2025-09-01,Rice,3,surveyed,150.0
+Mandera,2025-09-01,Salt,3,surveyed,80.0
+Mandera,2025-09-01,Sugar,3,surveyed,120.0
+Mandera,2025-09-01,Vegetable oil,3,surveyed,250.0
+Mandera,2025-12-01,Beans,6,surveyed,190.0
+Mandera,2025-12-01,Cowpeas,1,surveyed,150.0
+Mandera,2025-12-01,Leafy vegetables,4,surveyed,95.75
+Mandera,2025-12-01,Maize flour,5,surveyed,100.0
+Mandera,2025-12-01,Milk,2,surveyed,200.0
+Mandera,2025-12-01,Rice,6,surveyed,133.5
+Mandera,2025-12-01,Salt,6,surveyed,100.0
+Mandera,2025-12-01,Sugar,6,surveyed,125.0
+Mandera,2025-12-01,Vegetable oil,5,surveyed,250.0
+Mandera,2026-03-01,Beans,1,surveyed,135.0
+Mandera,2026-03-01,Cowpeas,1,surveyed,150.0
+Mandera,2026-03-01,Leafy vegetables,1,surveyed,140.0
+Mandera,2026-03-01,Maize flour,1,surveyed,113.0
+Mandera,2026-03-01,Milk,0,other counties,140.0
+Mandera,2026-03-01,Rice,1,surveyed,150.0
+Mandera,2026-03-01,Salt,1,surveyed,110.0
+Mandera,2026-03-01,Sugar,1,surveyed,117.0
+Mandera,2026-03-01,Vegetable oil,1,surveyed,250.0
+Mandera,2026-06-01,Beans,4,surveyed,170.0
+Mandera,2026-06-01,Cowpeas,3,surveyed,183.0
+Mandera,2026-06-01,Leafy vegetables,2,surveyed,115.0
+Mandera,2026-06-01,Maize flour,4,surveyed,114.0
+Mandera,2026-06-01,Milk,3,surveyed,200.0
+Mandera,2026-06-01,Rice,4,surveyed,142.5
+Mandera,2026-06-01,Salt,3,surveyed,125.0
+Mandera,2026-06-01,Sugar,3,surveyed,147.0
+Mandera,2026-06-01,Vegetable oil,3,surveyed,277.0
+Marsabit,2023-12-01,Beans,12,surveyed,163.0
+Marsabit,2023-12-01,Cowpeas,6,surveyed,155.0
+Marsabit,2023-12-01,Leafy vegetables,12,surveyed,79.25
+Marsabit,2023-12-01,Maize flour,12,surveyed,105.0
+Marsabit,2023-12-01,Milk,11,surveyed,133.0
+Marsabit,2023-12-01,Rice,12,surveyed,137.0
+Marsabit,2023-12-01,Salt,12,surveyed,50.0
+Marsabit,2023-12-01,Sugar,12,surveyed,202.0
+Marsabit,2023-12-01,Vegetable oil,12,surveyed,314.0
+Marsabit,2024-03-01,Beans,12,surveyed,145.5
+Marsabit,2024-03-01,Cowpeas,2,surveyed,175.0
+Marsabit,2024-03-01,Leafy vegetables,8,surveyed,65.25
+Marsabit,2024-03-01,Maize flour,12,surveyed,93.5
+Marsabit,2024-03-01,Milk,12,surveyed,125.0
+Marsabit,2024-03-01,Rice,12,surveyed,142.5
+Marsabit,2024-03-01,Salt,12,surveyed,50.0
+Marsabit,2024-03-01,Sugar,12,surveyed,166.0
+Marsabit,2024-03-01,Vegetable oil,12,surveyed,297.5
+Marsabit,2024-06-01,Beans,12,surveyed,130.5
+Marsabit,2024-06-01,Cowpeas,1,surveyed,150.0
+Marsabit,2024-06-01,Leafy vegetables,10,surveyed,68.5
+Marsabit,2024-06-01,Maize flour,12,surveyed,92.0
+Marsabit,2024-06-01,Milk,8,surveyed,128.0
+Marsabit,2024-06-01,Rice,12,surveyed,139.5
+Marsabit,2024-06-01,Salt,12,surveyed,50.0
+Marsabit,2024-06-01,Sugar,12,surveyed,157.25
+Marsabit,2024-06-01,Vegetable oil,12,surveyed,293.5
+Marsabit,2024-09-01,Beans,7,surveyed,133.0
+Marsabit,2024-09-01,Cowpeas,2,surveyed,95.0
+Marsabit,2024-09-01,Leafy vegetables,3,surveyed,80.75
+Marsabit,2024-09-01,Maize flour,7,surveyed,95.0
+Marsabit,2024-09-01,Milk,5,surveyed,120.0
+Marsabit,2024-09-01,Rice,7,surveyed,137.0
+Marsabit,2024-09-01,Salt,5,surveyed,50.0
+Marsabit,2024-09-01,Sugar,7,surveyed,145.0
+Marsabit,2024-09-01,Vegetable oil,7,surveyed,297.0
+Marsabit,2024-12-01,Beans,0,between rounds,126.46408839779005
+Marsabit,2024-12-01,Cowpeas,1,surveyed,200.0
+Marsabit,2024-12-01,Leafy vegetables,1,surveyed,50.0
+Marsabit,2024-12-01,Maize flour,3,surveyed,90.0
+Marsabit,2024-12-01,Milk,3,surveyed,160.0
+Marsabit,2024-12-01,Rice,4,surveyed,133.5
+Marsabit,2024-12-01,Salt,3,surveyed,50.0
+Marsabit,2024-12-01,Sugar,4,surveyed,158.5
+Marsabit,2024-12-01,Vegetable oil,3,surveyed,313.0
+Marsabit,2025-03-01,Beans,1,surveyed,120.0
+Marsabit,2025-03-01,Cowpeas,0,other counties,150.0
+Marsabit,2025-03-01,Leafy vegetables,0,other counties,84.375
+Marsabit,2025-03-01,Maize flour,1,surveyed,91.5
+Marsabit,2025-03-01,Milk,1,surveyed,120.0
+Marsabit,2025-03-01,Rice,1,surveyed,120.0
+Marsabit,2025-03-01,Salt,1,surveyed,50.0
+Marsabit,2025-03-01,Sugar,1,surveyed,150.0
+Marsabit,2025-03-01,Vegetable oil,1,surveyed,300.0
+Marsabit,2026-03-01,Beans,2,surveyed,134.0
+Marsabit,2026-03-01,Cowpeas,2,surveyed,180.0
+Marsabit,2026-03-01,Leafy vegetables,2,surveyed,61.5
+Marsabit,2026-03-01,Maize flour,2,surveyed,82.0
+Marsabit,2026-03-01,Milk,2,surveyed,128.5
+Marsabit,2026-03-01,Rice,2,surveyed,127.5
+Marsabit,2026-03-01,Salt,2,surveyed,77.5
+Marsabit,2026-03-01,Sugar,2,surveyed,160.5
+Marsabit,2026-03-01,Vegetable oil,2,surveyed,294.5
+Marsabit,2026-06-01,Beans,1,surveyed,110.0
+Marsabit,2026-06-01,Cowpeas,0,other counties,158.5
+Marsabit,2026-06-01,Leafy vegetables,1,surveyed,75.5
+Marsabit,2026-06-01,Maize flour,1,surveyed,65.0
+Marsabit,2026-06-01,Milk,1,surveyed,160.0
+Marsabit,2026-06-01,Rice,1,surveyed,120.0
+Marsabit,2026-06-01,Salt,1,surveyed,75.0
+Marsabit,2026-06-01,Sugar,1,surveyed,155.0
+Marsabit,2026-06-01,Vegetable oil,1,surveyed,310.0
+Samburu,2023-12-01,Beans,15,surveyed,171.0
+Samburu,2023-12-01,Cowpeas,3,surveyed,200.0
+Samburu,2023-12-01,Leafy vegetables,8,surveyed,81.75
+Samburu,2023-12-01,Maize flour,15,surveyed,73.0
+Samburu,2023-12-01,Milk,11,surveyed,80.0
+Samburu,2023-12-01,Rice,15,surveyed,137.0
+Samburu,2023-12-01,Salt,15,surveyed,75.0
+Samburu,2023-12-01,Sugar,15,surveyed,204.0
+Samburu,2023-12-01,Vegetable oil,15,surveyed,300.0
+Samburu,2024-03-01,Beans,14,surveyed,160.0
+Samburu,2024-03-01,Cowpeas,2,surveyed,183.5
+Samburu,2024-03-01,Leafy vegetables,4,surveyed,123.5
+Samburu,2024-03-01,Maize flour,10,surveyed,75.0
+Samburu,2024-03-01,Milk,5,surveyed,123.0
+Samburu,2024-03-01,Rice,13,surveyed,140.0
+Samburu,2024-03-01,Salt,13,surveyed,75.0
+Samburu,2024-03-01,Sugar,14,surveyed,163.5
+Samburu,2024-03-01,Vegetable oil,13,surveyed,293.0
+Samburu,2024-06-01,Beans,13,surveyed,146.5
+Samburu,2024-06-01,Cowpeas,5,surveyed,185.0
+Samburu,2024-06-01,Leafy vegetables,7,surveyed,56.25
+Samburu,2024-06-01,Maize flour,13,surveyed,69.0
+Samburu,2024-06-01,Milk,5,surveyed,128.0
+Samburu,2024-06-01,Rice,13,surveyed,143.0
+Samburu,2024-06-01,Salt,13,surveyed,65.0
+Samburu,2024-06-01,Sugar,13,surveyed,153.5
+Samburu,2024-06-01,Vegetable oil,13,surveyed,300.0
+Samburu,2024-09-01,Beans,12,surveyed,130.0
+Samburu,2024-09-01,Cowpeas,5,surveyed,171.0
+Samburu,2024-09-01,Leafy vegetables,6,surveyed,50.0
+Samburu,2024-09-01,Maize flour,12,surveyed,70.0
+Samburu,2024-09-01,Milk,8,surveyed,126.0
+Samburu,2024-09-01,Rice,12,surveyed,132.0
+Samburu,2024-09-01,Salt,10,surveyed,50.0
+Samburu,2024-09-01,Sugar,12,surveyed,137.5
+Samburu,2024-09-01,Vegetable oil,12,surveyed,279.5
+Samburu,2024-12-01,Beans,0,between rounds,141.21917808219177
+Samburu,2024-12-01,Cowpeas,4,surveyed,190.0
+Samburu,2024-12-01,Leafy vegetables,4,surveyed,52.0
+Samburu,2024-12-01,Maize flour,10,surveyed,59.5
+Samburu,2024-12-01,Milk,10,surveyed,115.0
+Samburu,2024-12-01,Rice,10,surveyed,132.0
+Samburu,2024-12-01,Salt,8,surveyed,52.5
+Samburu,2024-12-01,Sugar,10,surveyed,152.5
+Samburu,2024-12-01,Vegetable oil,10,surveyed,292.25
+Samburu,2025-09-01,Beans,2,surveyed,175.0
+Samburu,2025-09-01,Cowpeas,0,other counties,115.0
+Samburu,2025-09-01,Leafy vegetables,1,surveyed,60.0
+Samburu,2025-09-01,Maize flour,2,surveyed,70.0
+Samburu,2025-09-01,Milk,1,surveyed,120.0
+Samburu,2025-09-01,Rice,1,surveyed,130.0
+Samburu,2025-09-01,Salt,1,surveyed,75.0
+Samburu,2025-09-01,Sugar,2,surveyed,175.0
+Samburu,2025-09-01,Vegetable oil,1,surveyed,300.0
+Samburu,2026-03-01,Beans,7,surveyed,134.0
+Samburu,2026-03-01,Cowpeas,4,surveyed,170.0
+Samburu,2026-03-01,Leafy vegetables,7,surveyed,54.0
+Samburu,2026-03-01,Maize flour,8,surveyed,66.5
+Samburu,2026-03-01,Milk,8,surveyed,120.0
+Samburu,2026-03-01,Rice,8,surveyed,121.5
+Samburu,2026-03-01,Salt,8,surveyed,75.0
+Samburu,2026-03-01,Sugar,8,surveyed,157.5
+Samburu,2026-03-01,Vegetable oil,8,surveyed,292.5
+Samburu,2026-06-01,Beans,7,surveyed,115.0
+Samburu,2026-06-01,Cowpeas,5,surveyed,170.0
+Samburu,2026-06-01,Leafy vegetables,7,surveyed,59.0
+Samburu,2026-06-01,Maize flour,8,surveyed,67.5
+Samburu,2026-06-01,Milk,8,surveyed,120.0
+Samburu,2026-06-01,Rice,8,surveyed,112.5
+Samburu,2026-06-01,Salt,8,surveyed,75.0
+Samburu,2026-06-01,Sugar,8,surveyed,154.5
+Samburu,2026-06-01,Vegetable oil,8,surveyed,305.0
+Tana River,2023-12-01,Beans,10,surveyed,179.5
+Tana River,2023-12-01,Cowpeas,4,surveyed,169.5
+Tana River,2023-12-01,Leafy vegetables,9,surveyed,95.0
+Tana River,2023-12-01,Maize flour,10,surveyed,95.5
+Tana River,2023-12-01,Milk,10,surveyed,105.0
+Tana River,2023-12-01,Rice,10,surveyed,143.0
+Tana River,2023-12-01,Salt,10,surveyed,50.0
+Tana River,2023-12-01,Sugar,10,surveyed,199.0
+Tana River,2023-12-01,Vegetable oil,10,surveyed,297.5
+Tana River,2024-03-01,Beans,12,surveyed,165.0
+Tana River,2024-03-01,Cowpeas,8,surveyed,152.5
+Tana River,2024-03-01,Leafy vegetables,10,surveyed,94.0
+Tana River,2024-03-01,Maize flour,12,surveyed,83.5
+Tana River,2024-03-01,Milk,12,surveyed,128.0
+Tana River,2024-03-01,Rice,12,surveyed,135.0
+Tana River,2024-03-01,Salt,11,surveyed,50.0
+Tana River,2024-03-01,Sugar,12,surveyed,169.0
+Tana River,2024-03-01,Vegetable oil,12,surveyed,283.5
+Tana River,2024-06-01,Beans,12,surveyed,161.0
+Tana River,2024-06-01,Cowpeas,5,surveyed,150.0
+Tana River,2024-06-01,Leafy vegetables,9,surveyed,100.0
+Tana River,2024-06-01,Maize flour,11,surveyed,78.0
+Tana River,2024-06-01,Milk,10,surveyed,141.0
+Tana River,2024-06-01,Rice,11,surveyed,130.0
+Tana River,2024-06-01,Salt,11,surveyed,65.0
+Tana River,2024-06-01,Sugar,11,surveyed,150.0
+Tana River,2024-06-01,Vegetable oil,11,surveyed,266.0
+Tana River,2024-09-01,Beans,16,surveyed,153.5
+Tana River,2024-09-01,Cowpeas,3,surveyed,120.0
+Tana River,2024-09-01,Leafy vegetables,5,surveyed,67.5
+Tana River,2024-09-01,Maize flour,16,surveyed,74.0
+Tana River,2024-09-01,Milk,14,surveyed,129.0
+Tana River,2024-09-01,Rice,16,surveyed,121.5
+Tana River,2024-09-01,Salt,15,surveyed,50.0
+Tana River,2024-09-01,Sugar,16,surveyed,138.5
+Tana River,2024-09-01,Vegetable oil,14,surveyed,290.0
+Tana River,2024-12-01,Beans,0,between rounds,153.75138121546962
+Tana River,2024-12-01,Cowpeas,7,surveyed,150.0
+Tana River,2024-12-01,Leafy vegetables,2,surveyed,78.25
+Tana River,2024-12-01,Maize flour,12,surveyed,79.16499999999999
+Tana River,2024-12-01,Milk,12,surveyed,125.0
+Tana River,2024-12-01,Rice,12,surveyed,124.0
+Tana River,2024-12-01,Salt,12,surveyed,65.0
+Tana River,2024-12-01,Sugar,12,surveyed,152.5
+Tana River,2024-12-01,Vegetable oil,12,surveyed,305.0
+Tana River,2025-03-01,Beans,10,surveyed,154.0
+Tana River,2025-03-01,Cowpeas,4,surveyed,147.5
+Tana River,2025-03-01,Leafy vegetables,5,surveyed,60.0
+Tana River,2025-03-01,Maize flour,10,surveyed,89.5
+Tana River,2025-03-01,Milk,9,surveyed,140.0
+Tana River,2025-03-01,Rice,10,surveyed,120.5
+Tana River,2025-03-01,Salt,10,surveyed,60.0
+Tana River,2025-03-01,Sugar,10,surveyed,154.0
+Tana River,2025-03-01,Vegetable oil,10,surveyed,286.5
+Tana River,2025-09-01,Beans,1,surveyed,180.0
+Tana River,2025-09-01,Cowpeas,0,other counties,115.0
+Tana River,2025-09-01,Leafy vegetables,0,other counties,86.0
+Tana River,2025-09-01,Maize flour,1,surveyed,90.0
+Tana River,2025-09-01,Milk,0,other counties,170.0
+Tana River,2025-09-01,Rice,1,surveyed,130.0
+Tana River,2025-09-01,Salt,1,surveyed,100.0
+Tana River,2025-09-01,Sugar,1,surveyed,173.0
+Tana River,2025-09-01,Vegetable oil,1,surveyed,193.0
+Tana River,2025-12-01,Beans,1,surveyed,125.0
+Tana River,2025-12-01,Cowpeas,1,surveyed,152.0
+Tana River,2025-12-01,Leafy vegetables,1,surveyed,70.0
+Tana River,2025-12-01,Maize flour,1,surveyed,97.0
+Tana River,2025-12-01,Milk,0,other counties,189.25
+Tana River,2025-12-01,Rice,1,surveyed,129.0
+Tana River,2025-12-01,Salt,1,surveyed,100.0
+Tana River,2025-12-01,Sugar,1,surveyed,131.0
+Tana River,2025-12-01,Vegetable oil,1,surveyed,249.0
+Tana River,2026-03-01,Beans,12,surveyed,140.0
+Tana River,2026-03-01,Cowpeas,2,surveyed,140.0
+Tana River,2026-03-01,Leafy vegetables,7,surveyed,82.5
+Tana River,2026-03-01,Maize flour,12,surveyed,84.0
+Tana River,2026-03-01,Milk,10,surveyed,140.0
+Tana River,2026-03-01,Rice,12,surveyed,111.5
+Tana River,2026-03-01,Salt,12,surveyed,78.75
+Tana River,2026-03-01,Sugar,12,surveyed,153.5
+Tana River,2026-03-01,Vegetable oil,12,surveyed,292.0
+Tana River,2026-06-01,Beans,16,surveyed,165.0
+Tana River,2026-06-01,Cowpeas,8,surveyed,115.0
+Tana River,2026-06-01,Leafy vegetables,12,surveyed,76.25
+Tana River,2026-06-01,Maize flour,15,surveyed,88.0
+Tana River,2026-06-01,Milk,11,surveyed,124.0
+Tana River,2026-06-01,Rice,16,surveyed,120.0
+Tana River,2026-06-01,Salt,13,surveyed,70.0
+Tana River,2026-06-01,Sugar,14,surveyed,162.0
+Tana River,2026-06-01,Vegetable oil,13,surveyed,305.0
+Turkana,2023-12-01,Beans,31,surveyed,173.0
+Turkana,2023-12-01,Cowpeas,3,surveyed,170.0
+Turkana,2023-12-01,Leafy vegetables,15,surveyed,100.0
+Turkana,2023-12-01,Maize flour,31,surveyed,116.0
+Turkana,2023-12-01,Milk,30,surveyed,192.0
+Turkana,2023-12-01,Rice,31,surveyed,144.0
+Turkana,2023-12-01,Salt,30,surveyed,67.5
+Turkana,2023-12-01,Sugar,31,surveyed,245.0
+Turkana,2023-12-01,Vegetable oil,31,surveyed,300.0
+Turkana,2024-03-01,Beans,36,surveyed,160.0
+Turkana,2024-03-01,Cowpeas,10,surveyed,190.0
+Turkana,2024-03-01,Leafy vegetables,15,surveyed,100.0
+Turkana,2024-03-01,Maize flour,36,surveyed,110.0
+Turkana,2024-03-01,Milk,35,surveyed,200.0
+Turkana,2024-03-01,Rice,36,surveyed,150.0
+Turkana,2024-03-01,Salt,35,surveyed,60.0
+Turkana,2024-03-01,Sugar,36,surveyed,200.0
+Turkana,2024-03-01,Vegetable oil,36,surveyed,292.0
+Turkana,2024-06-01,Beans,36,surveyed,155.0
+Turkana,2024-06-01,Cowpeas,9,surveyed,150.0
+Turkana,2024-06-01,Leafy vegetables,8,surveyed,101.5
+Turkana,2024-06-01,Maize flour,36,surveyed,100.0
+Turkana,2024-06-01,Milk,32,surveyed,200.0
+Turkana,2024-06-01,Rice,36,surveyed,144.0
+Turkana,2024-06-01,Salt,36,surveyed,62.5
+Turkana,2024-06-01,Sugar,36,surveyed,177.25
+Turkana,2024-06-01,Vegetable oil,36,surveyed,289.0
+Turkana,2024-09-01,Beans,44,surveyed,144.5
+Turkana,2024-09-01,Cowpeas,10,surveyed,175.0
+Turkana,2024-09-01,Leafy vegetables,3,surveyed,100.0
+Turkana,2024-09-01,Maize flour,44,surveyed,100.0
+Turkana,2024-09-01,Milk,43,surveyed,200.0
+Turkana,2024-09-01,Rice,43,surveyed,134.0
+Turkana,2024-09-01,Salt,44,surveyed,75.0
+Turkana,2024-09-01,Sugar,44,surveyed,176.5
+Turkana,2024-09-01,Vegetable oil,44,surveyed,280.5
+Turkana,2024-12-01,Beans,0,between rounds,170.8950276243094
+Turkana,2024-12-01,Cowpeas,6,surveyed,165.0
+Turkana,2024-12-01,Leafy vegetables,3,surveyed,91.25
+Turkana,2024-12-01,Maize flour,35,surveyed,99.5
+Turkana,2024-12-01,Milk,30,surveyed,193.5
+Turkana,2024-12-01,Rice,35,surveyed,139.0
+Turkana,2024-12-01,Salt,34,surveyed,75.0
+Turkana,2024-12-01,Sugar,35,surveyed,180.0
+Turkana,2024-12-01,Vegetable oil,34,surveyed,305.0
+Turkana,2025-03-01,Beans,3,surveyed,197.0
+Turkana,2025-03-01,Cowpeas,0,other counties,150.0
+Turkana,2025-03-01,Leafy vegetables,2,surveyed,68.75
+Turkana,2025-03-01,Maize flour,3,surveyed,112.5
+Turkana,2025-03-01,Milk,3,surveyed,200.0
+Turkana,2025-03-01,Rice,3,surveyed,135.0
+Turkana,2025-03-01,Salt,3,surveyed,165.0
+Turkana,2025-03-01,Sugar,3,surveyed,213.0
+Turkana,2025-03-01,Vegetable oil,3,surveyed,336.0
+Turkana,2025-06-01,Beans,3,surveyed,138.0
+Turkana,2025-06-01,Cowpeas,2,surveyed,100.0
+Turkana,2025-06-01,Leafy vegetables,3,surveyed,65.0
+Turkana,2025-06-01,Maize flour,3,surveyed,101.0
+Turkana,2025-06-01,Milk,2,surveyed,191.0
+Turkana,2025-06-01,Rice,3,surveyed,140.0
+Turkana,2025-06-01,Salt,3,surveyed,100.0
+Turkana,2025-06-01,Sugar,3,surveyed,185.0
+Turkana,2025-06-01,Vegetable oil,3,surveyed,294.0
+Turkana,2025-09-01,Beans,7,surveyed,141.0
+Turkana,2025-09-01,Cowpeas,2,surveyed,115.0
+Turkana,2025-09-01,Leafy vegetables,4,surveyed,100.0
+Turkana,2025-09-01,Maize flour,7,surveyed,100.0
+Turkana,2025-09-01,Milk,4,surveyed,160.0
+Turkana,2025-09-01,Rice,5,surveyed,140.0
+Turkana,2025-09-01,Salt,4,surveyed,100.0
+Turkana,2025-09-01,Sugar,4,surveyed,199.0
+Turkana,2025-09-01,Vegetable oil,4,surveyed,306.5
+Turkana,2025-12-01,Beans,2,surveyed,130.0
+Turkana,2025-12-01,Cowpeas,0,other counties,150.0
+Turkana,2025-12-01,Leafy vegetables,3,surveyed,62.5
+Turkana,2025-12-01,Maize flour,2,surveyed,90.0
+Turkana,2025-12-01,Milk,2,surveyed,178.5
+Turkana,2025-12-01,Rice,2,surveyed,110.0
+Turkana,2025-12-01,Salt,3,surveyed,80.0
+Turkana,2025-12-01,Sugar,3,surveyed,165.0
+Turkana,2025-12-01,Vegetable oil,3,surveyed,258.0
+Turkana,2026-03-01,Beans,4,surveyed,144.0
+Turkana,2026-03-01,Cowpeas,0,other counties,155.0
+Turkana,2026-03-01,Leafy vegetables,4,surveyed,75.0
+Turkana,2026-03-01,Maize flour,4,surveyed,100.0
+Turkana,2026-03-01,Milk,3,surveyed,197.0
+Turkana,2026-03-01,Rice,4,surveyed,114.0
+Turkana,2026-03-01,Salt,4,surveyed,85.0
+Turkana,2026-03-01,Sugar,4,surveyed,165.5
+Turkana,2026-03-01,Vegetable oil,4,surveyed,275.0
+Turkana,2026-06-01,Beans,1,surveyed,154.0
+Turkana,2026-06-01,Cowpeas,1,surveyed,180.0
+Turkana,2026-06-01,Leafy vegetables,1,surveyed,90.0
+Turkana,2026-06-01,Maize flour,1,surveyed,107.0
+Turkana,2026-06-01,Milk,1,surveyed,194.0
+Turkana,2026-06-01,Rice,1,surveyed,118.0
+Turkana,2026-06-01,Salt,1,surveyed,110.0
+Turkana,2026-06-01,Sugar,1,surveyed,169.0
+Turkana,2026-06-01,Vegetable oil,1,surveyed,304.0
+Wajir,2023-12-01,Beans,4,surveyed,214.0
+Wajir,2023-12-01,Cowpeas,2,surveyed,210.5
+Wajir,2023-12-01,Leafy vegetables,3,surveyed,100.0
+Wajir,2023-12-01,Maize flour,3,surveyed,142.0
+Wajir,2023-12-01,Milk,3,surveyed,98.0
+Wajir,2023-12-01,Rice,4,surveyed,195.5
+Wajir,2023-12-01,Salt,4,surveyed,57.5
+Wajir,2023-12-01,Sugar,4,surveyed,217.5
+Wajir,2023-12-01,Vegetable oil,4,surveyed,338.0
+Wajir,2024-03-01,Beans,7,surveyed,192.0
+Wajir,2024-03-01,Cowpeas,5,surveyed,150.0
+Wajir,2024-03-01,Leafy vegetables,7,surveyed,131.75
+Wajir,2024-03-01,Maize flour,7,surveyed,108.0
+Wajir,2024-03-01,Milk,7,surveyed,120.0
+Wajir,2024-03-01,Rice,7,surveyed,184.0
+Wajir,2024-03-01,Salt,7,surveyed,55.0
+Wajir,2024-03-01,Sugar,7,surveyed,164.0
+Wajir,2024-03-01,Vegetable oil,7,surveyed,313.0
+Wajir,2024-06-01,Beans,7,surveyed,160.0
+Wajir,2024-06-01,Cowpeas,4,surveyed,145.0
+Wajir,2024-06-01,Leafy vegetables,7,surveyed,103.25
+Wajir,2024-06-01,Maize flour,7,surveyed,102.0
+Wajir,2024-06-01,Milk,7,surveyed,190.0
+Wajir,2024-06-01,Rice,7,surveyed,149.0
+Wajir,2024-06-01,Salt,7,surveyed,50.0
+Wajir,2024-06-01,Sugar,7,surveyed,153.0
+Wajir,2024-06-01,Vegetable oil,7,surveyed,326.0
+Wajir,2024-09-01,Beans,8,surveyed,174.0
+Wajir,2024-09-01,Cowpeas,6,surveyed,118.5
+Wajir,2024-09-01,Leafy vegetables,5,surveyed,98.5
+Wajir,2024-09-01,Maize flour,8,surveyed,116.5
+Wajir,2024-09-01,Milk,8,surveyed,113.0
+Wajir,2024-09-01,Rice,8,surveyed,184.0
+Wajir,2024-09-01,Salt,7,surveyed,50.0
+Wajir,2024-09-01,Sugar,8,surveyed,150.0
+Wajir,2024-09-01,Vegetable oil,5,surveyed,343.0
+Wajir,2024-12-01,Beans,0,between rounds,160.17403314917127
+Wajir,2024-12-01,Cowpeas,3,surveyed,160.0
+Wajir,2024-12-01,Leafy vegetables,5,surveyed,75.75
+Wajir,2024-12-01,Maize flour,6,surveyed,102.5
+Wajir,2024-12-01,Milk,5,surveyed,150.0
+Wajir,2024-12-01,Rice,5,surveyed,161.0
+Wajir,2024-12-01,Salt,5,surveyed,65.0
+Wajir,2024-12-01,Sugar,5,surveyed,150.0
+Wajir,2024-12-01,Vegetable oil,5,surveyed,300.0
+Wajir,2025-03-01,Beans,2,surveyed,146.5
+Wajir,2025-03-01,Cowpeas,0,other counties,150.0
+Wajir,2025-03-01,Leafy vegetables,2,surveyed,100.0
+Wajir,2025-03-01,Maize flour,2,surveyed,107.0
+Wajir,2025-03-01,Milk,2,surveyed,196.0
+Wajir,2025-03-01,Rice,2,surveyed,149.5
+Wajir,2025-03-01,Salt,2,surveyed,70.0
+Wajir,2025-03-01,Sugar,2,surveyed,139.5
+Wajir,2025-03-01,Vegetable oil,2,surveyed,300.0
+Wajir,2025-09-01,Beans,2,surveyed,153.5
+Wajir,2025-09-01,Cowpeas,2,surveyed,188.5
+Wajir,2025-09-01,Leafy vegetables,1,surveyed,100.0
+Wajir,2025-09-01,Maize flour,2,surveyed,90.0
+Wajir,2025-09-01,Milk,2,surveyed,180.0
+Wajir,2025-09-01,Rice,2,surveyed,137.5
+Wajir,2025-09-01,Salt,2,surveyed,87.5
+Wajir,2025-09-01,Sugar,2,surveyed,142.5
+Wajir,2025-09-01,Vegetable oil,2,surveyed,346.0
+Wajir,2025-12-01,Beans,3,surveyed,140.0
+Wajir,2025-12-01,Cowpeas,2,surveyed,122.5
+Wajir,2025-12-01,Leafy vegetables,1,surveyed,68.5
+Wajir,2025-12-01,Maize flour,3,surveyed,80.0
+Wajir,2025-12-01,Milk,0,other counties,189.25
+Wajir,2025-12-01,Rice,3,surveyed,126.0
+Wajir,2025-12-01,Salt,3,surveyed,100.0
+Wajir,2025-12-01,Sugar,3,surveyed,150.0
+Wajir,2025-12-01,Vegetable oil,2,surveyed,229.0
+Wajir,2026-03-01,Beans,3,surveyed,139.0
+Wajir,2026-03-01,Cowpeas,1,surveyed,140.0
+Wajir,2026-03-01,Leafy vegetables,2,surveyed,80.5
+Wajir,2026-03-01,Maize flour,3,surveyed,100.0
+Wajir,2026-03-01,Milk,2,surveyed,163.5
+Wajir,2026-03-01,Rice,3,surveyed,120.0
+Wajir,2026-03-01,Salt,3,surveyed,95.0
+Wajir,2026-03-01,Sugar,3,surveyed,130.0
+Wajir,2026-03-01,Vegetable oil,3,surveyed,325.0
+Wajir,2026-06-01,Beans,6,surveyed,155.0
+Wajir,2026-06-01,Cowpeas,2,surveyed,100.0
+Wajir,2026-06-01,Leafy vegetables,4,surveyed,91.75
+Wajir,2026-06-01,Maize flour,6,surveyed,101.5
+Wajir,2026-06-01,Milk,6,surveyed,135.0
+Wajir,2026-06-01,Rice,6,surveyed,136.5
+Wajir,2026-06-01,Salt,6,surveyed,100.0
+Wajir,2026-06-01,Sugar,6,surveyed,136.0
+Wajir,2026-06-01,Vegetable oil,5,surveyed,333.0

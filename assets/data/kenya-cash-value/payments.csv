@@ -1,0 +1,7 @@
+payment_id,announced_on,total_kes,households,kes_per_household,months_paid_average,months_stated,days_since_previous,source_url
+1,2025-09-02,294494400,109072,2700.0,1.0,false,,https://ndma.go.ke/statement-on-disbursement-of-cash-transfers-to-households-in-8-arid-counties/
+2,2025-09-22,422400000,132779,3181.225946874129,1.1782318321756033,false,20,https://www.standardmedia.co.ke/north-eastern/article/2001530125/government-disburses-sh422m-to-arid-counties-to-reduce-hunger
+3,2026-01-16,870380000,132780,6555.05347190842,2.4277975821883038,true,116,https://ndma.go.ke/government-releases-ksh-870-million-in-cash-transfers-to-cushion-drought-affected-families/
+4,2026-02-19,778536900,133101,5849.219014132125,2.166377412641528,true,34,https://www.the-star.co.ke/news/2026-02-19-state-releases-sh778-million-to-drought-hit-households
+5,2026-07-13,1802260800,133484,13501.699080039556,5.000629288903539,true,144,https://www.the-star.co.ke/news/2026-07-13-state-disburses-sh18bn-to-133000-families-in-asals
+6,2026-12-22,722520000,133800,5400.0,2.0,true,162,https://www.kenyanews.go.ke/7027-isiolo-families-receive-sh37-9-million-cash-transfer/
