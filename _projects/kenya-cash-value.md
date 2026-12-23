@@ -3,6 +3,9 @@ title: A month of cash aid in northern Kenya buys less than a week of food
 summary: Kenya's Hunger Safety Net Programme pays about 133,800 households KSh 2,700 a month. I priced a standard food basket in its eight counties from WFP market data and found that one payment covers five to seven days of food for a family of six. The amount hasn't changed since 2016, and some months are paid almost five months late.
 topic: Humanitarian
 short: WFP market prices, a rebuilt food basket and official payment dates for eight counties, scheduled in Airflow, modelled in dbt on DuckDB and shown in Streamlit.
+featured: 1
+skill: Scheduled pipelines and validation
+built: A monthly Airflow pipeline that prices a food basket from 149 markets, tested against 21 published figures and typically within 5% of them.
 date: 2026-12-23
 tools: Python, Airflow, DuckDB, dbt, Streamlit
 image: /assets/img/kenya-cash-value/days_of_food.png

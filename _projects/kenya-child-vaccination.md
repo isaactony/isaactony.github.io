@@ -3,6 +3,9 @@ title: Two counties have 41% of Kenya's unvaccinated young children, and distanc
 summary: I set the 2022 Kenya Demographic and Health Survey against travel times to a health facility for 12.8 million populated map cells. Outside the North East, travel time accounts for about half of the difference in vaccination between counties. It suggests 76% of children in Garissa and Mandera should be fully vaccinated. The survey found 23% and 29%.
 topic: Health
 short: Kenya DHS vaccination rates against travel times for 12.8 million populated cells, joined in PostGIS, modelled in dbt and shown in Streamlit.
+featured: 2
+skill: Spatial joins and health surveys
+built: Travel times for 12.8 million populated map cells joined to county vaccination rates in PostGIS, with dbt tests on every table the article uses.
 date: 2026-12-23
 tools: Python, Postgres, PostGIS, dbt, Streamlit
 image: /assets/img/kenya-child-vaccination/distance_or_education.png

@@ -3,9 +3,6 @@ title: Africa has a tenth of the world's internet users and about 3% of the plac
 summary: I counted the data centres and internet exchanges listed in PeeringDB, the public cloud regions of AWS, Azure, Google Cloud and Oracle, their list prices, and a week of RIPE Atlas pings between African anchors. Africa has 10.1% of the world's internet users but 3.2% of listed data centres and 6 of 206 cloud regions, five of them in South Africa. Hosting there costs more, and 42 of 120 pairs of African countries talk about as slowly as they would through a hub in Europe or the Gulf.
 topic: Data infrastructure
 short: PeeringDB, cloud region lists, AWS and Azure prices and RIPE Atlas latency for 55 African countries, modelled in dbt on DuckDB and shown in Streamlit.
-featured: 4
-skill: API ingestion
-built: Data centres, cloud regions, prices and network latency for 55 countries, collected from PeeringDB, RIPE Atlas and cloud provider sources into one dbt project on DuckDB.
 date: 2026-12-18
 tools: Python, DuckDB, dbt, Streamlit
 image: /assets/img/africa-data-infrastructure/africa_share.png

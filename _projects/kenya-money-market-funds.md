@@ -3,9 +3,6 @@ title: Most of the new money in Kenya's unit trusts is no longer going to money 
 summary: I rebuilt the Capital Markets Authority's bulletins and collective investment scheme reports from 2016 to 2026 in a warehouse. Unit trusts grew from KSh 57 billion to KSh 949 billion in eight years, but money market funds took only 42% of the money added since 2021 and now hold under half of it. The CMA stopped publishing fund yields in 2020, and in the year it did publish them the average fund paid 1.3 to 2.3 points more than the 91-day Treasury bill.
 topic: Finance
 short: Ten years of CMA bulletins and CIS reports rebuilt as one dataset, checked 2,394 ways.
-featured: 5
-skill: Reconciliation
-built: 70 bulletins and 27 scheme reports rebuilt as one dataset, then compared with each other and with outside figures in 2,394 checks. Each failure has a recorded reason.
 date: 2026-12-13
 tools: Python, Postgres, dbt, Metabase
 image: /assets/img/kenya-money-market-funds/fund_type_share.png
