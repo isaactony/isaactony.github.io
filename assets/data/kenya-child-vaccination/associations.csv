@@ -1,0 +1,10 @@
+factor,label,counties,r_full,r_dropout,r_full_without_north_east,r_edu,r_full_edu,r_full_given_education,r_full_low,r_full_high
+women_no_education_pct,Women with no education,47,-0.793,0.592,-0.647,1.0,-0.793,,-0.889,-0.642
+facility_birth_pct,Births in a health facility,47,0.753,-0.544,0.673,-0.924,-0.793,0.088,0.617,0.858
+poorest_fifth_pct,People in the poorest fifth,47,-0.638,0.476,-0.663,0.825,-0.793,0.047,-0.819,-0.438
+motor_far_pct,People an hour or more away by vehicle,47,-0.617,0.535,-0.736,0.669,-0.793,-0.191,-0.803,-0.488
+antenatal_4_visits_pct,Four or more antenatal visits,47,0.587,-0.427,0.293,-0.508,-0.793,0.351,0.18,0.783
+walk_far_pct,People an hour or more away on foot,47,-0.419,0.395,-0.566,0.408,-0.793,-0.171,-0.644,-0.229
+trip_hour_plus_pct,Women an hour or more from a facility,47,-0.379,0.204,-0.503,0.619,-0.793,0.235,-0.585,-0.211
+distance_problem_pct,Women who say distance is a problem,47,-0.207,0.219,-0.262,0.444,-0.793,0.267,-0.457,-0.006
+money_problem_pct,Women who say money is a problem,47,-0.203,0.235,-0.207,0.31,-0.793,0.073,-0.439,0.047

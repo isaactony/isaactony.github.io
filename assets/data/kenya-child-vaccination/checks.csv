@@ -1,0 +1,8 @@
+check_name,finding,status
+Counties with a vaccination rate,47,ok
+"Children surveyed per county, fewest and most",39 to 160,read with care
+"Average width of a county's 95% interval, points",17,read with care
+People in a cell with no walking time within 1.1 km,0.02%,left out of travel shares
+People whose walking time came from a nearby pixel,0.36%,filled
+People in cells outside every county polygon,0.21%,national totals only
+Correlation of modelled walking time with the trip women reported,0.61,cross-check
