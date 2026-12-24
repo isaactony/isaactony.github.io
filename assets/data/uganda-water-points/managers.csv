@@ -1,0 +1,16 @@
+kind,manager,points,broken_pct,median_age
+Deep borehole,Community,17446,20.3,8.0
+Deep borehole,Institution,1578,23.26,9.0
+Deep borehole,Private operator,332,21.99,13.0
+Protected spring,Community,21245,16.01,10.0
+Public tap,Community,5468,22.79,6.0
+Public tap,Institution,616,20.13,6.0
+Public tap,Private operator,545,12.66,4.0
+Rainwater tank,Community,3195,14.93,5.0
+Rainwater tank,Institution,4658,32.1,5.0
+Rainwater tank,Private operator,3008,5.05,3.0
+Shared yard tap,Community,2649,16.16,6.0
+Shared yard tap,Institution,525,20.95,6.0
+Shared yard tap,Private operator,2096,14.36,6.0
+Water kiosk,Community,319,11.6,5.0
+Water kiosk,Private operator,301,11.63,5.0
