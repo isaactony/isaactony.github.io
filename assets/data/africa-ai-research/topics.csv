@@ -1,0 +1,43 @@
+topic_id,topic,family
+T10028,Topic Modeling,Language and speech
+T10036,Advanced Neural Network Applications,Vision
+T10057,Face and Expression Recognition,Vision
+T10181,Natural Language Processing Techniques,Language and speech
+T10201,Speech Recognition and Synthesis,Language and speech
+T10320,Neural Networks and Applications,Learning methods
+T10331,Video Surveillance and Tracking Methods,Vision
+T10462,Reinforcement Learning in Robotics,Learning methods
+T10601,Handwritten Text Recognition Techniques,Vision
+T10627,Advanced Image and Video Retrieval Techniques,Vision
+T10664,Sentiment Analysis and Opinion Mining,Language and speech
+T10667,Emotion and Mood Recognition,Learning methods
+T10764,Privacy-Preserving Technologies in Data,Learning methods
+T10775,Generative Adversarial Networks and Image Synthesis,Vision
+T10812,Human Pose and Action Recognition,Vision
+T10862,AI in cancer detection,Health and medical images
+T10883,Ethics and Social Impacts of AI,AI and society
+T11273,Advanced Graph Neural Networks,Learning methods
+T11303,Bayesian Modeling and Causal Inference,Learning methods
+T11307,Domain Adaptation and Few-Shot Learning,Learning methods
+T11448,Face recognition and analysis,Vision
+T11512,Anomaly Detection Techniques and Applications,Learning methods
+T11550,Text and Document Classification Technologies,Language and speech
+T11612,Stochastic Gradient Optimization Techniques,Learning methods
+T11652,Imbalanced Data Classification Techniques,Learning methods
+T11689,Adversarial Robustness in Machine Learning,Learning methods
+T11714,Multimodal Machine Learning Applications,Vision
+T11901,Bayesian Methods and Mixture Models,Learning methods
+T12026,Explainable Artificial Intelligence (XAI),Learning methods
+T12031,Speech and dialogue systems,Language and speech
+T12072,Machine Learning and Algorithms,Learning methods
+T12262,Hate Speech and Cyberbullying Detection,Language and speech
+T12357,Digital Media Forensic Detection,Vision
+T12380,Authorship Attribution and Profiling,Language and speech
+T12535,Machine Learning and Data Classification,Learning methods
+T12611,Neural Networks and Reservoir Computing,Learning methods
+T12676,Machine Learning and ELM,Learning methods
+T12702,Brain Tumor Detection and Classification,Health and medical images
+T12761,Data Stream Mining Techniques,Learning methods
+T12814,Gaussian Processes and Bayesian Inference,Learning methods
+T13702,Machine Learning in Healthcare,Health and medical images
+T14381,Cognitive Architectures and Artificial General Intelligence,AI and society

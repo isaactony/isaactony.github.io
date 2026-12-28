@@ -1,0 +1,121 @@
+work_id,title,topic,about_ai
+W1629090101,An Efficient Face Recognition Using SIFT Descriptor in RGB-D Images,Face recognition and analysis,yes
+W2198548044,Performance evaluation of different support vector machine kernels for face emotion recognition,Face and Expression Recognition,yes
+W2233179451,Implementation of Optimized Approximate Sigmoid Function on FPGA Circuit to use in ANN for Control and Monitoring,Neural Networks and Applications,yes
+W2418182314,New tumor detection method using Nl-means filter and histogram study,Brain Tumor Detection and Classification,borderline
+W2429876118,Wavelet networks for facial emotion recognition,Emotion and Mood Recognition,yes
+W2528421823,Discussion and review on evolving data streams and concept drift adapting,Data Stream Mining Techniques,yes
+W2604670457,"Boosting scores fusion approach using Front-End Diversity and adaboost Algorithm, for speaker verification",Speech Recognition and Synthesis,yes
+W2787554741,Accuracy evaluation of Arabic text classification,Text and Document Classification Technologies,yes
+W2792891052,A new hybrid approach for speech synthesis: application to the Arabic language,Speech Recognition and Synthesis,yes
+W2808412861,The Next Generation of Disaster Management and Relief Planning: Immersive Analytics Based Approach,Sentiment Analysis and Opinion Mining,borderline
+W2810242528,Improvement of age estimation using an efficient wrinkles descriptor,Face recognition and analysis,yes
+W2891010457,Analysis the Arabic Authorship Attribution Using Machine Learning Methods: Application on Islamic Fatwā,Authorship Attribution and Profiling,yes
+W2899902311,Severity of Breast Masses Prediction in Mammograms Based on Optimized Naive Bayes Diagnostic System,AI in cancer detection,yes
+W2899953283,Comparative Analysis of Emotion Detection from Facial Expressions and Voice Using Local Binary Patterns and Markov Models: Computer Vision and Facial Recognition,Emotion and Mood Recognition,yes
+W2911621896,Arabic Word Sense Disambiguation with Conceptual Density for Information Retrieval,Natural Language Processing Techniques,yes
+W2921109705,Recognizing Textual Entailment based on Deep Learning Approach,Topic Modeling,yes
+W2932059469,Text Independent Amharic Language Dialect Recognition: A Hybrid Approach of VQ and GM,Speech Recognition and Synthesis,yes
+W2943830709,Deep Learning Classification of Face Images with varying Illumination Conditions,Face and Expression Recognition,yes
+W2954217172,Avoiding Implementation Pitfalls of “Matrix Capsules with EM Routing” by Hinton et al.,Advanced Neural Network Applications,yes
+W2980283036,Investigation of training performance of convolutional neural networks evolved by genetic algorithms using an activity function,Advanced Neural Network Applications,yes
+W2982532740,A product reputation framework based on social multimedia content,Sentiment Analysis and Opinion Mining,yes
+W2997081205,Deep Learning Based Topics Detection,Topic Modeling,yes
+W3117578596,Online Tuning of Hyperparameters in Deep LSTM for Time Series Applications,Machine Learning and Data Classification,yes
+W3121570278,Enhancement of the interlocutor emotion recognition rate from non-professionals speakers in Arabic database,Emotion and Mood Recognition,yes
+W3133594760,Design of an Economic Model for Protectively Sharing Biomedical Data,Privacy-Preserving Technologies in Data,no
+W3162645794,Canny edge detection towards deep learning Arabic document classification,Handwritten Text Recognition Techniques,yes
+W3165568531,A new method for vehicles detection and tracking using information and image processing,Video Surveillance and Tracking Methods,borderline
+W3174845217,Facial Expressions Recognition Via CNNCraft-net for Static RGB Images,Emotion and Mood Recognition,yes
+W3198396608,Hybrid Attention-based Approach for Arabic Paraphrase Detection,Topic Modeling,yes
+W3214165166,A Machine Learning-Based Tool for Exploring COVID-19 Scientific Literature,Topic Modeling,yes
+W3215159526,Selective ensemble of classifiers trained on selective samples,Machine Learning and Data Classification,yes
+W4205827589,إستخدام الشبکات العصبية في التنبؤ بمطالبات تأمين السيارات التکميلي,Neural Networks and Applications,yes
+W4213197064,Phonemes Recognition Using Formant Analysis in the Case of Consonant Vowel Transition Case “Amazigh Language”,Speech Recognition and Synthesis,yes
+W4281721917,IsiXhosa Named Entity Recognition Resources,Topic Modeling,yes
+W4281738780,Real-Time Arial Targets Tracking for Anti-UAV Systems Using OpenCV,Video Surveillance and Tracking Methods,yes
+W4283711659,Network In-Network (NIN) for Glioma Tumor Grade classification,Brain Tumor Detection and Classification,yes
+W4285111036,A Comparison of Deep Learning Methods for Inebriation Recognition in Humans,Face recognition and analysis,yes
+W4293202491,A new approach for automatic Arabic-text detection and localisation in video frames,Handwritten Text Recognition Techniques,yes
+W4293799890,A SVM Approach for Assessing Traffic Congestion State by Similarity Measures,Anomaly Detection Techniques and Applications,yes
+W4297518121,MTEDS: Multivariant Time Series-Based Encoder-Decoder System for Anomaly Detection,Anomaly Detection Techniques and Applications,yes
+W4308081878,Optimised Detection of Anredera Cordifolia (Madeira Vine) using a Mask-RCNN and Anredera Cordifolia’s prominent features as object classes,Advanced Neural Network Applications,yes
+W4319456044,From crowd to herd counting: How to precisely detect and count African mammals using aerial imagery and deep learning?,Advanced Neural Network Applications,yes
+W4323240654,Multi-Label Learning for Aspect Category Detection of Arabic Hotel Reviews Using AraBERT,Sentiment Analysis and Opinion Mining,yes
+W4364305481,Training Echo-State Networks for Big Data Prediction using Variation of Parameters,Neural Networks and Reservoir Computing,yes
+W4366985173,Embedding channel pruning within the CNN architecture design using a bi-level evolutionary approach,Advanced Neural Network Applications,yes
+W4376624931,YOLOv4 enhancement with efficient channel recalibration approach in CSPdarknet53,Advanced Neural Network Applications,yes
+W4379982463,Generating Artworks Using One Class SVM with RBF Kernel,Generative Adversarial Networks and Image Synthesis,yes
+W4383648498,Detecting Minors According to South African Law Using Computer Vision Methods,Face recognition and analysis,yes
+W4387578394,Forging a User-Trust Memetic Modular Neural Network Card Fraud Detection Ensemble: A Pilot Study,Imbalanced Data Classification Techniques,yes
+W4387665148,Afan Oromo Speech-Based Computer Command and Control: An Evaluation with Selected Commands,Speech Recognition and Synthesis,yes
+W4387769975,Dialog generation for Arabic chatbot,Speech and dialogue systems,yes
+W4388119953,Brain Tumor Detection and Segmentation Using a Hybrid Optical Method by Active Contour,Brain Tumor Detection and Classification,borderline
+W4388144840,Investigate the Impact of Stemming on Mauritanian Dialect Classification using Machine Learning Techniques,Text and Document Classification Technologies,yes
+W4390498107,FCOSH: A novel single-head FCOS for faster object detection in autonomous-driving systems,Advanced Neural Network Applications,yes
+W4390549997,Analytics of ensemble learning-based methods for Arabic text classification,Text and Document Classification Technologies,yes
+W4390782183,Proliferation of AI Tools: A Multifaceted Evaluation of User Perceptions and Emerging Trend,Ethics and Social Impacts of AI,yes
+W4391117481,Improved Method to Estimating Parameters of a Poisson Hidden Markov Model Using Bayesian Approach,Bayesian Methods and Mixture Models,borderline
+W4391540086,Comparing the Performance of Pre-trained Deep Learning Models in Object Detection and Recognition,Advanced Neural Network Applications,yes
+W4391929789,Multi-objective optimization for reducing feature maps redundancy in CNNs,Advanced Neural Network Applications,yes
+W4392941954,Bibliometric Analysis of Machine Learning Ethics,Ethics and Social Impacts of AI,yes
+W4394969329,Temporal Graph Generative Models: An empirical study,Advanced Graph Neural Networks,yes
+W4399034049,Towards Building a Chatbot-Based First Aid Service in Arabic Language,Speech and dialogue systems,yes
+W4399057290,Detection and Recognition Approaches for Medical Labels in Algeria,Handwritten Text Recognition Techniques,yes
+W4399206034,Deep sequence to sequence semantic embedding with attention for entity linking in context of incomplete linked data,Topic Modeling,yes
+W4399467804,"Exploring Explainable Artificial Intelligence Technologies: Approaches, Challenges, and Applications",Explainable Artificial Intelligence (XAI),yes
+W4400414651,Biometric voice recognition system in the context of multiple languages: using traditional means of identification of individuals in Nigeria languages and English language,Speech Recognition and Synthesis,yes
+W4400526840,Protecting Privacy in IoMT-based Disease Diagnosis Using an Efficient Approach,Privacy-Preserving Technologies in Data,no
+W4401349381,Unveiling the Potential of Random Undersampling in Geothermal Lithology Classification for Improved Geothermal Resource Exploration,Imbalanced Data Classification Techniques,yes
+W4401372704,Multistage transfer learning for medical images,Domain Adaptation and Few-Shot Learning,yes
+W4401607249,A Hidden Markov Model-Based Parts-of-Speech Tagger for Yoruba Language,Natural Language Processing Techniques,yes
+W4402263525,Unveiling Stress: A Comparative Analysis of Multimodal Sensor Fusion Techniques for Predictive Modeling,Emotion and Mood Recognition,yes
+W4402265745,Natural Language Processing: Bridging the Gap between Human Language and Machine Understanding,Natural Language Processing Techniques,yes
+W4402325749,Architecture basée sur des modèles d'intelligence artificielle pour la numérisation de déclarations manuscrites des erreurs médicamenteuses,Handwritten Text Recognition Techniques,yes
+W4402335653,A Quadruplication Multilingual and Multilevel Topic Seeding Approach Towards a Bottom-Up Graph Generation and Enhancement,Topic Modeling,yes
+W4403106508,Traffic signs detection and prohibitor signs recognition in Morocco road scene,Advanced Neural Network Applications,yes
+W4403431691,A deep multimodal fusion method for personality traits prediction,Emotion and Mood Recognition,yes
+W4403522749,GM-GAN: Geometric Generative Models Based on Morphological Equivariant PDEs and GANs,Generative Adversarial Networks and Image Synthesis,yes
+W4403904527,Evaluating Airline Passengers’ Satisfaction during the COVID-19 Pandemic: A Case Study of AirAsia Services through Sentiment Analysis and Topic Modelling,Sentiment Analysis and Opinion Mining,yes
+W4404628339,T5-LDSum: Leveraging T5 Transformer in Hybrid Abstractive-Extractive Long Document Summarization,Topic Modeling,yes
+W4404645290,"Comprehensive Evaluation of LDA, NMF, and BERTopic's Performance on News Headline Topic Modeling",Topic Modeling,yes
+W4404689106,Multimodal Sarcasm Detection Method Using RNN and CNN,Sentiment Analysis and Opinion Mining,yes
+W4404927884,Efficient Vehicle Detection and Classification Algorithm Using Faster R-CNN Models,Advanced Neural Network Applications,yes
+W4405414032,Hybrid-CT: a novel hybrid 2D/3D CNN-Transformer based on transfer learning and attention mechanisms for small object classification,Advanced Neural Network Applications,yes
+W4405436186,Multitask learning for Arabic Dialects Identification and Machine Translation,Natural Language Processing Techniques,yes
+W4405496152,"NextVision, an Intelligent Video Surveillance System Based on Computer Computer Vision and Natural Language Processing",Video Surveillance and Tracking Methods,yes
+W4406983249,Recognition of Colon Neoplasm using Contrast-Aware Capsule Network,AI in cancer detection,yes
+W4407845658,Emotion recognition for enhanced learning: using AI to detect students’ emotions and adjust teaching methods,Emotion and Mood Recognition,yes
+W4408051239,Enhanced object detection in remote sensing images by applying metaheuristic and hybrid metaheuristic optimizers to YOLOv7 and YOLOv8,Advanced Neural Network Applications,yes
+W4408062399,Dimensionality Reduction on the SPD Manifold: A Comparative Study of Linear and Non-Linear Methods,Face and Expression Recognition,yes
+W4408493234,Sentimental Analysis of Legal Aid Services: A Machine Learning Approach,Sentiment Analysis and Opinion Mining,yes
+W4408793110,A Transformer-Based Model for English to Yoruba Machine Translation,Natural Language Processing Techniques,yes
+W4408839862,A Perspective on the Integration of ABB Industrial Robots Into Open AI Gym Using Vision-Based Reinforcement Learning,Reinforcement Learning in Robotics,yes
+W4409101329,The Role of Generative AI in Deepfake Detection: A Systematic Literature Review,Digital Media Forensic Detection,yes
+W4409495482,An Advanced Cognitive Approach for Personalized Drug Formulation in Type 2 Diabetes Using Deep Neural Networks and Feature-based Fusion,Machine Learning in Healthcare,yes
+W4410249949,Towards Fair DeepNet: Evaluating Gender Bias in Deep Learning Networks,Ethics and Social Impacts of AI,yes
+W4410538254,Accuracy Study Based on Different Preprocessing Machine Learning Approaches,Text and Document Classification Technologies,yes
+W4410738193,Enhanced Deep Neural Network-Based Vehicle Detection System Using YOLOv11 for Autonomous Vehicles,Advanced Neural Network Applications,yes
+W4411359702,Multi-Label Emotion Detection in Dialectal Arabic and English Using DeepSeek and SILMA AI,Sentiment Analysis and Opinion Mining,yes
+W4411456273,Historical Manuscripts Analysis: A Deep Learning System for Writer Identification Using Intelligent Feature Selection with Vision Transformers,Handwritten Text Recognition Techniques,yes
+W4412507988,"CNN filter sizes, effects, limitations, and challenges: An exploratory study",Advanced Neural Network Applications,yes
+W4412758204,Enhancing highway security and wildlife safety: Mitigating wildlife–vehicle collisions with deep learning and drone technology,Advanced Neural Network Applications,yes
+W4412858597,Veiled Authorship: Can Pen-Named Op-Eds Have a Stylometric Signature that Survives Editorship,Authorship Attribution and Profiling,yes
+W4413872330,AI-Driven Anomaly Detection for Financial Fraud A Hybrid Approach Using Graph Neural Networks and Time-Series Analysis,Anomaly Detection Techniques and Applications,yes
+W4414463966,Unraveling Paraphrase Detection: A Deep Dive into Transformer Models using the MRPC dataset Before LLMs,Topic Modeling,yes
+W4414516783,Identification of major minerals in igneous rock microscopic images from thin sections through deep neural network analysis,Advanced Neural Network Applications,yes
+W4414982420,Assessing the Efficacy of AI-based Techniques in Anomaly Detection in Financial Institutions,Imbalanced Data Classification Techniques,yes
+W4415974226,CLARA: A Context-Aware Drug Recommendation Framework Using Multi-Level Integration of Large Language Models and Graph Neural Networks,Machine Learning in Healthcare,yes
+W4416407526,Explainable Deep Learning Framework for Binary Corrosion Image Classification Using Grad-CAM,Advanced Neural Network Applications,yes
+W4416725143,Mele’s Digital Zygote: Developer Responsibility for Neural Networks,Ethics and Social Impacts of AI,yes
+W4416773352,From Principles to Practice: Extracting Human-Centered AI Components from Governance Frameworks,Ethics and Social Impacts of AI,yes
+W4417414968,DETECTION OF MICROCALCIFICATIONS IN MAMMOGRAMS USING CONTINUOUS WAVELET TRANSFORM AND MULTISCALE PRODUCT,AI in cancer detection,borderline
+W7124962682,Comprehensive Empirical Study on Privacy-Utility Trade-Offs in Deep Learning Architectures,Privacy-Preserving Technologies in Data,yes
+W7125512756,Multilingual Data from the Agricultural Domain: Presenting the NWU-Pula/Imvula Corpora,Natural Language Processing Techniques,yes
+W7129221182,A Literature Review of Federated Learning Algorithms for Load Prediction,Privacy-Preserving Technologies in Data,yes
+W7138251151,A Deep Generative Convolutional Autoencoder Image Colourizer,Generative Adversarial Networks and Image Synthesis,yes
+W7160298820,Deep Learning Approach for Personalized Risk Stratification of Mental Health Crises,Machine Learning in Healthcare,yes
+W7220179342,HAZARDOUS WASTE MANAGEMENT THROUGH OBJECT DETECTION USING COMPUTER VISION,Advanced Neural Network Applications,yes
+W7223512237,The Epistemology of Artificial Intelligence: Understanding Knowledge Creation and Validation in the Digital Age,Ethics and Social Impacts of AI,yes
+W7239581892,Multimodal Sentiment Analysis in Spanish Tourist Reviews: A Data Quality-Aware Approach,Sentiment Analysis and Opinion Mining,yes
+W7239678901,Detection of cyberbullying in Arabic social media using dynamic graph neural network,Hate Speech and Cyberbullying Detection,yes

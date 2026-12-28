@@ -1,0 +1,595 @@
+code,country,area,year,ai_papers,all_papers,ai_top10,population,ai_per_million
+DZ,Algeria,North Africa,2015,161,12088,16,40019529.0,4.023
+DZ,Algeria,North Africa,2016,130,14210,17,40850721.0,3.182
+DZ,Algeria,North Africa,2017,156,18294,13,41689299.0,3.742
+DZ,Algeria,North Africa,2018,218,20332,8,42505035.0,5.129
+DZ,Algeria,North Africa,2019,194,18349,10,43294546.0,4.481
+DZ,Algeria,North Africa,2020,218,22621,17,44042091.0,4.95
+DZ,Algeria,North Africa,2021,228,25829,16,44761099.0,5.094
+DZ,Algeria,North Africa,2022,292,14282,12,45477389.0,6.421
+DZ,Algeria,North Africa,2023,275,14420,17,46164219.0,5.957
+DZ,Algeria,North Africa,2024,449,17823,24,46814308.0,9.591
+DZ,Algeria,North Africa,2025,502,20022,39,47435312.0,10.583
+AO,Angola,Sub-Saharan Africa,2015,,260,,28157798.0,
+AO,Angola,Sub-Saharan Africa,2016,,215,,29183070.0,
+AO,Angola,Sub-Saharan Africa,2017,,232,,30234839.0,
+AO,Angola,Sub-Saharan Africa,2018,,281,,31297155.0,
+AO,Angola,Sub-Saharan Africa,2019,2,336,,32375632.0,0.062
+AO,Angola,Sub-Saharan Africa,2020,1,386,,33451132.0,0.03
+AO,Angola,Sub-Saharan Africa,2021,,427,,34532429.0,
+AO,Angola,Sub-Saharan Africa,2022,7,460,1,35635029.0,0.196
+AO,Angola,Sub-Saharan Africa,2023,8,501,2,36749906.0,0.218
+AO,Angola,Sub-Saharan Africa,2024,10,597,2,37885849.0,0.264
+AO,Angola,Sub-Saharan Africa,2025,11,809,5,39040039.0,0.282
+BJ,Benin,Sub-Saharan Africa,2015,5,673,,11360681.0,0.44
+BJ,Benin,Sub-Saharan Africa,2016,10,764,,11697842.0,0.855
+BJ,Benin,Sub-Saharan Africa,2017,1,969,,12039780.0,0.083
+BJ,Benin,Sub-Saharan Africa,2018,3,1045,,12383347.0,0.242
+BJ,Benin,Sub-Saharan Africa,2019,2,1235,,12726755.0,0.157
+BJ,Benin,Sub-Saharan Africa,2020,4,1391,,13070169.0,0.306
+BJ,Benin,Sub-Saharan Africa,2021,2,1588,1,13413417.0,0.149
+BJ,Benin,Sub-Saharan Africa,2022,4,1653,1,13759501.0,0.291
+BJ,Benin,Sub-Saharan Africa,2023,5,1739,,14111034.0,0.354
+BJ,Benin,Sub-Saharan Africa,2024,7,1702,,14462724.0,0.484
+BJ,Benin,Sub-Saharan Africa,2025,5,2037,,14814460.0,0.338
+BW,Botswana,Sub-Saharan Africa,2015,2,584,,2203273.0,0.908
+BW,Botswana,Sub-Saharan Africa,2016,2,708,,2234776.0,0.895
+BW,Botswana,Sub-Saharan Africa,2017,4,799,,2266747.0,1.765
+BW,Botswana,Sub-Saharan Africa,2018,4,833,,2299141.0,1.74
+BW,Botswana,Sub-Saharan Africa,2019,2,887,,2332083.0,0.858
+BW,Botswana,Sub-Saharan Africa,2020,1,1013,,2365894.0,0.423
+BW,Botswana,Sub-Saharan Africa,2021,8,1131,,2401441.0,3.331
+BW,Botswana,Sub-Saharan Africa,2022,11,1078,1,2439892.0,4.508
+BW,Botswana,Sub-Saharan Africa,2023,20,1172,6,2480244.0,8.064
+BW,Botswana,Sub-Saharan Africa,2024,23,1280,2,2521139.0,9.123
+BW,Botswana,Sub-Saharan Africa,2025,14,1354,,2562122.0,5.464
+BF,Burkina Faso,Sub-Saharan Africa,2015,,734,,18777487.0,
+BF,Burkina Faso,Sub-Saharan Africa,2016,,826,,19334856.0,
+BF,Burkina Faso,Sub-Saharan Africa,2017,,898,,19894407.0,
+BF,Burkina Faso,Sub-Saharan Africa,2018,,964,,20438288.0,
+BF,Burkina Faso,Sub-Saharan Africa,2019,1,1089,,20961952.0,0.048
+BF,Burkina Faso,Sub-Saharan Africa,2020,1,1233,,21478690.0,0.047
+BF,Burkina Faso,Sub-Saharan Africa,2021,2,1391,,21995243.0,0.091
+BF,Burkina Faso,Sub-Saharan Africa,2022,1,1602,,22509038.0,0.044
+BF,Burkina Faso,Sub-Saharan Africa,2023,3,1873,,23025776.0,0.13
+BF,Burkina Faso,Sub-Saharan Africa,2024,11,2121,,23548781.0,0.467
+BF,Burkina Faso,Sub-Saharan Africa,2025,16,2704,1,24074580.0,0.665
+BI,Burundi,Sub-Saharan Africa,2015,1,75,,11047580.0,0.091
+BI,Burundi,Sub-Saharan Africa,2016,,65,,11239451.0,
+BI,Burundi,Sub-Saharan Africa,2017,,99,,11506762.0,
+BI,Burundi,Sub-Saharan Africa,2018,,110,,11859446.0,
+BI,Burundi,Sub-Saharan Africa,2019,2,138,,12255336.0,0.163
+BI,Burundi,Sub-Saharan Africa,2020,2,216,,12617036.0,0.159
+BI,Burundi,Sub-Saharan Africa,2021,,212,,12965481.0,
+BI,Burundi,Sub-Saharan Africa,2022,,201,,13321097.0,
+BI,Burundi,Sub-Saharan Africa,2023,2,267,1,13689450.0,0.146
+BI,Burundi,Sub-Saharan Africa,2024,1,330,,14047786.0,0.071
+BI,Burundi,Sub-Saharan Africa,2025,2,384,,14390003.0,0.139
+CV,Cabo Verde,Sub-Saharan Africa,2015,,52,,512394.0,
+CV,Cabo Verde,Sub-Saharan Africa,2016,,67,,512554.0,
+CV,Cabo Verde,Sub-Saharan Africa,2017,,54,,512893.0,
+CV,Cabo Verde,Sub-Saharan Africa,2018,,76,,513415.0,
+CV,Cabo Verde,Sub-Saharan Africa,2019,,83,,514104.0,
+CV,Cabo Verde,Sub-Saharan Africa,2020,,78,,514679.0,
+CV,Cabo Verde,Sub-Saharan Africa,2021,,105,,516649.0,
+CV,Cabo Verde,Sub-Saharan Africa,2022,,99,,519741.0,
+CV,Cabo Verde,Sub-Saharan Africa,2023,,103,,522331.0,
+CV,Cabo Verde,Sub-Saharan Africa,2024,,110,,524877.0,
+CV,Cabo Verde,Sub-Saharan Africa,2025,1,125,,527326.0,1.896
+CM,Cameroon,Sub-Saharan Africa,2015,,1825,,22763414.0,
+CM,Cameroon,Sub-Saharan Africa,2016,1,2106,,23454161.0,0.043
+CM,Cameroon,Sub-Saharan Africa,2017,,2531,,24128601.0,
+CM,Cameroon,Sub-Saharan Africa,2018,5,2709,,24806383.0,0.202
+CM,Cameroon,Sub-Saharan Africa,2019,5,3143,,25506095.0,0.196
+CM,Cameroon,Sub-Saharan Africa,2020,19,4280,1,26210558.0,0.725
+CM,Cameroon,Sub-Saharan Africa,2021,11,4735,1,26915758.0,0.409
+CM,Cameroon,Sub-Saharan Africa,2022,17,4874,2,27632771.0,0.615
+CM,Cameroon,Sub-Saharan Africa,2023,18,5260,6,28372687.0,0.634
+CM,Cameroon,Sub-Saharan Africa,2024,32,5625,4,29123744.0,1.099
+CM,Cameroon,Sub-Saharan Africa,2025,38,6565,2,29879337.0,1.272
+CF,Central African Republic,Sub-Saharan Africa,2015,,45,,4629320.0,
+CF,Central African Republic,Sub-Saharan Africa,2016,,52,,4713663.0,
+CF,Central African Republic,Sub-Saharan Africa,2017,,66,,4793511.0,
+CF,Central African Republic,Sub-Saharan Africa,2018,,79,,4878657.0,
+CF,Central African Republic,Sub-Saharan Africa,2019,,75,,4944703.0,
+CF,Central African Republic,Sub-Saharan Africa,2020,,101,,5026628.0,
+CF,Central African Republic,Sub-Saharan Africa,2021,,89,,5112100.0,
+CF,Central African Republic,Sub-Saharan Africa,2022,,116,,5098039.0,
+CF,Central African Republic,Sub-Saharan Africa,2023,,129,,5152421.0,
+CF,Central African Republic,Sub-Saharan Africa,2024,1,167,,5330690.0,0.188
+CF,Central African Republic,Sub-Saharan Africa,2025,1,165,,5513282.0,0.181
+TD,Chad,Sub-Saharan Africa,2015,,65,,14647621.0,
+TD,Chad,Sub-Saharan Africa,2016,,81,,15114655.0,
+TD,Chad,Sub-Saharan Africa,2017,,92,,15622759.0,
+TD,Chad,Sub-Saharan Africa,2018,,86,,16156531.0,
+TD,Chad,Sub-Saharan Africa,2019,,84,,16685223.0,
+TD,Chad,Sub-Saharan Africa,2020,,115,,17224679.0,
+TD,Chad,Sub-Saharan Africa,2021,,159,,17828273.0,
+TD,Chad,Sub-Saharan Africa,2022,1,217,,18455316.0,0.054
+TD,Chad,Sub-Saharan Africa,2023,1,255,,19319064.0,0.052
+TD,Chad,Sub-Saharan Africa,2024,1,350,,20299123.0,0.049
+TD,Chad,Sub-Saharan Africa,2025,5,475,,21003705.0,0.238
+KM,Comoros,Sub-Saharan Africa,2015,,7,,726682.0,
+KM,Comoros,Sub-Saharan Africa,2016,,13,,741741.0,
+KM,Comoros,Sub-Saharan Africa,2017,,9,,756669.0,
+KM,Comoros,Sub-Saharan Africa,2018,,13,,771590.0,
+KM,Comoros,Sub-Saharan Africa,2019,,14,,786578.0,
+KM,Comoros,Sub-Saharan Africa,2020,,13,,802163.0,
+KM,Comoros,Sub-Saharan Africa,2021,1,20,,818174.0,1.222
+KM,Comoros,Sub-Saharan Africa,2022,,18,,834188.0,
+KM,Comoros,Sub-Saharan Africa,2023,,61,,850387.0,
+KM,Comoros,Sub-Saharan Africa,2024,1,203,,866628.0,1.154
+KM,Comoros,Sub-Saharan Africa,2025,4,134,,882847.0,4.531
+CG,Congo,Sub-Saharan Africa,2015,,290,,5097581.0,
+CG,Congo,Sub-Saharan Africa,2016,,380,,5222536.0,
+CG,Congo,Sub-Saharan Africa,2017,1,363,1,5351011.0,0.187
+CG,Congo,Sub-Saharan Africa,2018,,423,,5483118.0,
+CG,Congo,Sub-Saharan Africa,2019,,612,,5616661.0,
+CG,Congo,Sub-Saharan Africa,2020,,604,,5752791.0,
+CG,Congo,Sub-Saharan Africa,2021,,759,,5892183.0,
+CG,Congo,Sub-Saharan Africa,2022,,787,,6035104.0,
+CG,Congo,Sub-Saharan Africa,2023,1,816,,6182885.0,0.162
+CG,Congo,Sub-Saharan Africa,2024,1,838,,6332961.0,0.158
+CG,Congo,Sub-Saharan Africa,2025,1,882,,6484437.0,0.154
+CI,Côte d'Ivoire,Sub-Saharan Africa,2015,,875,,25246342.0,
+CI,Côte d'Ivoire,Sub-Saharan Africa,2016,3,1115,,25989405.0,0.115
+CI,Côte d'Ivoire,Sub-Saharan Africa,2017,,1371,,26733372.0,
+CI,Côte d'Ivoire,Sub-Saharan Africa,2018,,1435,,27464173.0,
+CI,Côte d'Ivoire,Sub-Saharan Africa,2019,1,1604,,28193009.0,0.035
+CI,Côte d'Ivoire,Sub-Saharan Africa,2020,1,1716,1,28915449.0,0.035
+CI,Côte d'Ivoire,Sub-Saharan Africa,2021,,2013,,29639736.0,
+CI,Côte d'Ivoire,Sub-Saharan Africa,2022,8,2001,,30395002.0,0.263
+CI,Côte d'Ivoire,Sub-Saharan Africa,2023,5,2269,,31165654.0,0.16
+CI,Côte d'Ivoire,Sub-Saharan Africa,2024,10,2356,,31934230.0,0.313
+CI,Côte d'Ivoire,Sub-Saharan Africa,2025,20,3302,,32711547.0,0.611
+CD,DR Congo,Sub-Saharan Africa,2015,1,476,,81035531.0,0.012
+CD,DR Congo,Sub-Saharan Africa,2016,,544,,83956415.0,
+CD,DR Congo,Sub-Saharan Africa,2017,,708,,87083398.0,
+CD,DR Congo,Sub-Saharan Africa,2018,,717,,90047644.0,
+CD,DR Congo,Sub-Saharan Africa,2019,1,927,,92947442.0,0.011
+CD,DR Congo,Sub-Saharan Africa,2020,1,1120,,95989998.0,0.01
+CD,DR Congo,Sub-Saharan Africa,2021,3,1465,,99148932.0,0.03
+CD,DR Congo,Sub-Saharan Africa,2022,6,1930,,102396968.0,0.059
+CD,DR Congo,Sub-Saharan Africa,2023,7,1912,,105789731.0,0.066
+CD,DR Congo,Sub-Saharan Africa,2024,5,2073,2,109276265.0,0.046
+CD,DR Congo,Sub-Saharan Africa,2025,24,2890,2,112832473.0,0.213
+DJ,Djibouti,Sub-Saharan Africa,2015,,20,,1020313.0,
+DJ,Djibouti,Sub-Saharan Africa,2016,,30,,1037653.0,
+DJ,Djibouti,Sub-Saharan Africa,2017,1,28,,1054841.0,0.948
+DJ,Djibouti,Sub-Saharan Africa,2018,,28,,1071882.0,
+DJ,Djibouti,Sub-Saharan Africa,2019,,28,,1088709.0,
+DJ,Djibouti,Sub-Saharan Africa,2020,,46,,1105188.0,
+DJ,Djibouti,Sub-Saharan Africa,2021,,49,,1121248.0,
+DJ,Djibouti,Sub-Saharan Africa,2022,,57,,1137096.0,
+DJ,Djibouti,Sub-Saharan Africa,2023,,72,,1152944.0,
+DJ,Djibouti,Sub-Saharan Africa,2024,,74,,1168722.0,
+DJ,Djibouti,Sub-Saharan Africa,2025,,83,,1184076.0,
+EG,Egypt,North Africa,2015,189,25411,19,99597342.0,1.898
+EG,Egypt,North Africa,2016,180,29624,18,101644589.0,1.771
+EG,Egypt,North Africa,2017,192,33715,24,103696057.0,1.852
+EG,Egypt,North Africa,2018,251,39098,29,105682094.0,2.375
+EG,Egypt,North Africa,2019,338,46273,58,107553158.0,3.143
+EG,Egypt,North Africa,2020,352,55315,53,109315124.0,3.22
+EG,Egypt,North Africa,2021,511,66415,66,110957008.0,4.605
+EG,Egypt,North Africa,2022,661,71083,92,112618250.0,5.869
+EG,Egypt,North Africa,2023,782,72306,116,114535772.0,6.828
+EG,Egypt,North Africa,2024,880,75483,130,116538258.0,7.551
+EG,Egypt,North Africa,2025,1083,74961,154,118365995.0,9.15
+GQ,Equatorial Guinea,Sub-Saharan Africa,2015,,13,,1453923.0,
+GQ,Equatorial Guinea,Sub-Saharan Africa,2016,,23,,1508186.0,
+GQ,Equatorial Guinea,Sub-Saharan Africa,2017,,11,,1562396.0,
+GQ,Equatorial Guinea,Sub-Saharan Africa,2018,,11,,1616422.0,
+GQ,Equatorial Guinea,Sub-Saharan Africa,2019,,12,,1670177.0,
+GQ,Equatorial Guinea,Sub-Saharan Africa,2020,,17,,1716468.0,
+GQ,Equatorial Guinea,Sub-Saharan Africa,2021,1,24,,1758786.0,0.569
+GQ,Equatorial Guinea,Sub-Saharan Africa,2022,,25,,1803545.0,
+GQ,Equatorial Guinea,Sub-Saharan Africa,2023,,29,,1847549.0,
+GQ,Equatorial Guinea,Sub-Saharan Africa,2024,,32,,1892516.0,
+GQ,Equatorial Guinea,Sub-Saharan Africa,2025,,37,,1938431.0,
+ER,Eritrea,Sub-Saharan Africa,2015,,44,,3105546.0,
+ER,Eritrea,Sub-Saharan Africa,2016,,62,,3124698.0,
+ER,Eritrea,Sub-Saharan Africa,2017,,73,,3150347.0,
+ER,Eritrea,Sub-Saharan Africa,2018,,81,,3192760.0,
+ER,Eritrea,Sub-Saharan Africa,2019,,91,,3240194.0,
+ER,Eritrea,Sub-Saharan Africa,2020,1,109,1,3291271.0,0.304
+ER,Eritrea,Sub-Saharan Africa,2021,3,106,1,3350183.0,0.895
+ER,Eritrea,Sub-Saharan Africa,2022,,97,,3409447.0,
+ER,Eritrea,Sub-Saharan Africa,2023,1,89,,3470390.0,0.288
+ER,Eritrea,Sub-Saharan Africa,2024,4,95,,3535603.0,1.131
+ER,Eritrea,Sub-Saharan Africa,2025,1,111,,3607003.0,0.277
+SZ,Eswatini,Sub-Saharan Africa,2015,,105,,1142813.0,
+SZ,Eswatini,Sub-Saharan Africa,2016,1,114,,1149507.0,0.87
+SZ,Eswatini,Sub-Saharan Africa,2017,,124,,1158195.0,
+SZ,Eswatini,Sub-Saharan Africa,2018,,154,,1168929.0,
+SZ,Eswatini,Sub-Saharan Africa,2019,,220,,1179874.0,
+SZ,Eswatini,Sub-Saharan Africa,2020,1,267,,1192729.0,0.838
+SZ,Eswatini,Sub-Saharan Africa,2021,1,218,,1206593.0,0.829
+SZ,Eswatini,Sub-Saharan Africa,2022,2,214,,1218917.0,1.641
+SZ,Eswatini,Sub-Saharan Africa,2023,2,202,,1230506.0,1.625
+SZ,Eswatini,Sub-Saharan Africa,2024,2,209,,1242822.0,1.609
+SZ,Eswatini,Sub-Saharan Africa,2025,1,259,,1256174.0,0.796
+ET,Ethiopia,Sub-Saharan Africa,2015,14,3534,1,103867135.0,0.135
+ET,Ethiopia,Sub-Saharan Africa,2016,12,3532,1,106718162.0,0.112
+ET,Ethiopia,Sub-Saharan Africa,2017,10,4900,,109666481.0,0.091
+ET,Ethiopia,Sub-Saharan Africa,2018,26,5798,,112664152.0,0.231
+ET,Ethiopia,Sub-Saharan Africa,2019,32,8142,1,115737383.0,0.276
+ET,Ethiopia,Sub-Saharan Africa,2020,43,10914,3,118917671.0,0.362
+ET,Ethiopia,Sub-Saharan Africa,2021,83,12172,14,122138588.0,0.68
+ET,Ethiopia,Sub-Saharan Africa,2022,144,13932,34,125384287.0,1.148
+ET,Ethiopia,Sub-Saharan Africa,2023,128,13121,14,128691692.0,0.995
+ET,Ethiopia,Sub-Saharan Africa,2024,143,15789,28,132059767.0,1.083
+ET,Ethiopia,Sub-Saharan Africa,2025,165,16769,35,135472051.0,1.218
+GA,Gabon,Sub-Saharan Africa,2015,,197,,2040989.0,
+GA,Gabon,Sub-Saharan Africa,2016,,203,,2100306.0,
+GA,Gabon,Sub-Saharan Africa,2017,,222,,2156900.0,
+GA,Gabon,Sub-Saharan Africa,2018,,223,,2212318.0,
+GA,Gabon,Sub-Saharan Africa,2019,,279,,2267706.0,
+GA,Gabon,Sub-Saharan Africa,2020,,314,,2322539.0,
+GA,Gabon,Sub-Saharan Africa,2021,,395,,2376722.0,
+GA,Gabon,Sub-Saharan Africa,2022,,427,,2430747.0,
+GA,Gabon,Sub-Saharan Africa,2023,,388,,2484789.0,
+GA,Gabon,Sub-Saharan Africa,2024,,441,,2538952.0,
+GA,Gabon,Sub-Saharan Africa,2025,1,523,,2593130.0,0.386
+GM,Gambia,Sub-Saharan Africa,2015,,159,,2224529.0,
+GM,Gambia,Sub-Saharan Africa,2016,,170,,2283769.0,
+GM,Gambia,Sub-Saharan Africa,2017,,214,,2342189.0,
+GM,Gambia,Sub-Saharan Africa,2018,1,202,,2399632.0,0.417
+GM,Gambia,Sub-Saharan Africa,2019,,270,,2456844.0,
+GM,Gambia,Sub-Saharan Africa,2020,,400,,2515733.0,
+GM,Gambia,Sub-Saharan Africa,2021,2,482,,2576010.0,0.776
+GM,Gambia,Sub-Saharan Africa,2022,,448,,2636470.0,
+GM,Gambia,Sub-Saharan Africa,2023,2,552,,2697845.0,0.741
+GM,Gambia,Sub-Saharan Africa,2024,3,614,,2759988.0,1.087
+GM,Gambia,Sub-Saharan Africa,2025,4,888,1,2822093.0,1.417
+GH,Ghana,Sub-Saharan Africa,2015,7,3085,,28696068.0,0.244
+GH,Ghana,Sub-Saharan Africa,2016,2,3535,,29356742.0,0.068
+GH,Ghana,Sub-Saharan Africa,2017,5,3937,,30008354.0,0.167
+GH,Ghana,Sub-Saharan Africa,2018,17,4571,,30637585.0,0.555
+GH,Ghana,Sub-Saharan Africa,2019,29,5451,2,31258945.0,0.928
+GH,Ghana,Sub-Saharan Africa,2020,18,6866,3,31887809.0,0.564
+GH,Ghana,Sub-Saharan Africa,2021,53,7804,9,32518665.0,1.63
+GH,Ghana,Sub-Saharan Africa,2022,67,8872,10,33149152.0,2.021
+GH,Ghana,Sub-Saharan Africa,2023,54,9272,9,33787914.0,1.598
+GH,Ghana,Sub-Saharan Africa,2024,78,10258,16,34427414.0,2.266
+GH,Ghana,Sub-Saharan Africa,2025,87,12110,18,35064272.0,2.481
+GN,Guinea,Sub-Saharan Africa,2015,,116,,11767070.0,
+GN,Guinea,Sub-Saharan Africa,2016,,113,,12073030.0,
+GN,Guinea,Sub-Saharan Africa,2017,,145,,12385659.0,
+GN,Guinea,Sub-Saharan Africa,2018,,143,,12704774.0,
+GN,Guinea,Sub-Saharan Africa,2019,,223,,13034346.0,
+GN,Guinea,Sub-Saharan Africa,2020,,252,,13371183.0,
+GN,Guinea,Sub-Saharan Africa,2021,,307,,13710513.0,
+GN,Guinea,Sub-Saharan Africa,2022,,323,,14055137.0,
+GN,Guinea,Sub-Saharan Africa,2023,3,489,,14405468.0,0.208
+GN,Guinea,Sub-Saharan Africa,2024,,541,,14754785.0,
+GN,Guinea,Sub-Saharan Africa,2025,1,739,,15099727.0,0.066
+GW,Guinea-Bissau,Sub-Saharan Africa,2015,,52,,1786457.0,
+GW,Guinea-Bissau,Sub-Saharan Africa,2016,,70,,1831893.0,
+GW,Guinea-Bissau,Sub-Saharan Africa,2017,,63,,1877072.0,
+GW,Guinea-Bissau,Sub-Saharan Africa,2018,1,72,,1922168.0,0.52
+GW,Guinea-Bissau,Sub-Saharan Africa,2019,,75,,1967696.0,
+GW,Guinea-Bissau,Sub-Saharan Africa,2020,,71,,2013255.0,
+GW,Guinea-Bissau,Sub-Saharan Africa,2021,1,80,,2058841.0,0.486
+GW,Guinea-Bissau,Sub-Saharan Africa,2022,,71,,2105529.0,
+GW,Guinea-Bissau,Sub-Saharan Africa,2023,,64,,2153339.0,
+GW,Guinea-Bissau,Sub-Saharan Africa,2024,,81,,2201352.0,
+GW,Guinea-Bissau,Sub-Saharan Africa,2025,,66,,2249515.0,
+KE,Kenya,Sub-Saharan Africa,2015,4,4571,,47088526.0,0.085
+KE,Kenya,Sub-Saharan Africa,2016,11,5261,,48139687.0,0.229
+KE,Kenya,Sub-Saharan Africa,2017,4,6164,,49197766.0,0.081
+KE,Kenya,Sub-Saharan Africa,2018,15,6747,,50207107.0,0.299
+KE,Kenya,Sub-Saharan Africa,2019,38,7967,2,51202827.0,0.742
+KE,Kenya,Sub-Saharan Africa,2020,20,9292,2,52217334.0,0.383
+KE,Kenya,Sub-Saharan Africa,2021,40,10299,3,53219166.0,0.752
+KE,Kenya,Sub-Saharan Africa,2022,52,10558,9,54252461.0,0.958
+KE,Kenya,Sub-Saharan Africa,2023,54,11751,3,55339003.0,0.976
+KE,Kenya,Sub-Saharan Africa,2024,73,12967,7,56432944.0,1.294
+KE,Kenya,Sub-Saharan Africa,2025,99,14396,9,57532493.0,1.721
+LS,Lesotho,Sub-Saharan Africa,2015,,93,,2104611.0,
+LS,Lesotho,Sub-Saharan Africa,2016,,74,,2130422.0,
+LS,Lesotho,Sub-Saharan Africa,2017,1,74,,2157110.0,0.464
+LS,Lesotho,Sub-Saharan Africa,2018,,91,,2183603.0,
+LS,Lesotho,Sub-Saharan Africa,2019,1,107,,2209405.0,0.453
+LS,Lesotho,Sub-Saharan Africa,2020,,126,,2235727.0,
+LS,Lesotho,Sub-Saharan Africa,2021,,176,,2261542.0,
+LS,Lesotho,Sub-Saharan Africa,2022,1,172,,2286110.0,0.437
+LS,Lesotho,Sub-Saharan Africa,2023,1,196,,2311472.0,0.433
+LS,Lesotho,Sub-Saharan Africa,2024,1,204,,2337423.0,0.428
+LS,Lesotho,Sub-Saharan Africa,2025,1,238,,2363325.0,0.423
+LR,Liberia,Sub-Saharan Africa,2015,,63,,4659431.0,
+LR,Liberia,Sub-Saharan Africa,2016,,80,,4755608.0,
+LR,Liberia,Sub-Saharan Africa,2017,,99,,4848925.0,
+LR,Liberia,Sub-Saharan Africa,2018,,109,,4944726.0,
+LR,Liberia,Sub-Saharan Africa,2019,,104,,5043721.0,
+LR,Liberia,Sub-Saharan Africa,2020,,100,,5149463.0,
+LR,Liberia,Sub-Saharan Africa,2021,,133,,5259323.0,
+LR,Liberia,Sub-Saharan Africa,2022,3,178,,5373294.0,0.558
+LR,Liberia,Sub-Saharan Africa,2023,,189,,5493031.0,
+LR,Liberia,Sub-Saharan Africa,2024,5,247,1,5612817.0,0.891
+LR,Liberia,Sub-Saharan Africa,2025,1,276,,5731206.0,0.174
+LY,Libya,North Africa,2015,11,976,,6531819.0,1.684
+LY,Libya,North Africa,2016,9,1146,,6632126.0,1.357
+LY,Libya,North Africa,2017,6,1229,,6738770.0,0.89
+LY,Libya,North Africa,2018,16,1630,,6849055.0,2.336
+LY,Libya,North Africa,2019,8,1793,1,6951033.0,1.151
+LY,Libya,North Africa,2020,14,2290,,7045399.0,1.987
+LY,Libya,North Africa,2021,35,2974,,7135175.0,4.905
+LY,Libya,North Africa,2022,31,3097,,7223805.0,4.291
+LY,Libya,North Africa,2023,40,3854,3,7305659.0,5.475
+LY,Libya,North Africa,2024,75,5354,2,7381023.0,10.161
+LY,Libya,North Africa,2025,91,8208,2,7458555.0,12.201
+MG,Madagascar,Sub-Saharan Africa,2015,,362,,25426702.0,
+MG,Madagascar,Sub-Saharan Africa,2016,,381,,26099952.0,
+MG,Madagascar,Sub-Saharan Africa,2017,,398,,26788375.0,
+MG,Madagascar,Sub-Saharan Africa,2018,1,449,,27494926.0,0.036
+MG,Madagascar,Sub-Saharan Africa,2019,4,524,,28219554.0,0.142
+MG,Madagascar,Sub-Saharan Africa,2020,2,614,,28953556.0,0.069
+MG,Madagascar,Sub-Saharan Africa,2021,3,744,,29691083.0,0.101
+MG,Madagascar,Sub-Saharan Africa,2022,6,677,,30437261.0,0.197
+MG,Madagascar,Sub-Saharan Africa,2023,7,773,,31195932.0,0.224
+MG,Madagascar,Sub-Saharan Africa,2024,5,782,,31964956.0,0.156
+MG,Madagascar,Sub-Saharan Africa,2025,15,1042,,32740678.0,0.458
+MW,Malawi,Sub-Saharan Africa,2015,,633,,17085587.0,
+MW,Malawi,Sub-Saharan Africa,2016,,780,,17557739.0,
+MW,Malawi,Sub-Saharan Africa,2017,,785,,18039715.0,
+MW,Malawi,Sub-Saharan Africa,2018,,863,,18528081.0,
+MW,Malawi,Sub-Saharan Africa,2019,,891,,19025752.0,
+MW,Malawi,Sub-Saharan Africa,2020,,1095,,19533888.0,
+MW,Malawi,Sub-Saharan Africa,2021,4,1263,,20047258.0,0.2
+MW,Malawi,Sub-Saharan Africa,2022,2,1201,2,20568728.0,0.097
+MW,Malawi,Sub-Saharan Africa,2023,5,1347,2,21104482.0,0.237
+MW,Malawi,Sub-Saharan Africa,2024,9,1534,,21655286.0,0.416
+MW,Malawi,Sub-Saharan Africa,2025,6,1572,,22216120.0,0.27
+ML,Mali,Sub-Saharan Africa,2015,1,334,,18593022.0,0.054
+ML,Mali,Sub-Saharan Africa,2016,,356,,19191289.0,
+ML,Mali,Sub-Saharan Africa,2017,,415,,19813011.0,
+ML,Mali,Sub-Saharan Africa,2018,,515,,20442030.0,
+ML,Mali,Sub-Saharan Africa,2019,1,664,,21068405.0,0.047
+ML,Mali,Sub-Saharan Africa,2020,3,724,,21713836.0,0.138
+ML,Mali,Sub-Saharan Africa,2021,,824,,22388630.0,
+ML,Mali,Sub-Saharan Africa,2022,7,899,2,23072640.0,0.303
+ML,Mali,Sub-Saharan Africa,2023,3,1122,2,23769127.0,0.126
+ML,Mali,Sub-Saharan Africa,2024,,983,,24478595.0,
+ML,Mali,Sub-Saharan Africa,2025,4,1014,,25198821.0,0.159
+MR,Mauritania,Sub-Saharan Africa,2015,,59,,3965959.0,
+MR,Mauritania,Sub-Saharan Africa,2016,1,85,,4086657.0,0.245
+MR,Mauritania,Sub-Saharan Africa,2017,,72,,4210600.0,
+MR,Mauritania,Sub-Saharan Africa,2018,,97,,4337685.0,
+MR,Mauritania,Sub-Saharan Africa,2019,1,110,,4467708.0,0.224
+MR,Mauritania,Sub-Saharan Africa,2020,,117,,4600131.0,
+MR,Mauritania,Sub-Saharan Africa,2021,2,142,,4734874.0,0.422
+MR,Mauritania,Sub-Saharan Africa,2022,1,116,,4875637.0,0.205
+MR,Mauritania,Sub-Saharan Africa,2023,1,165,,5022441.0,0.199
+MR,Mauritania,Sub-Saharan Africa,2024,10,179,1,5169395.0,1.934
+MR,Mauritania,Sub-Saharan Africa,2025,2,228,1,5315065.0,0.376
+MU,Mauritius,Sub-Saharan Africa,2015,3,327,,1262879.0,2.376
+MU,Mauritius,Sub-Saharan Africa,2016,3,357,,1263747.0,2.374
+MU,Mauritius,Sub-Saharan Africa,2017,4,461,,1264887.0,3.162
+MU,Mauritius,Sub-Saharan Africa,2018,5,436,,1265577.0,3.951
+MU,Mauritius,Sub-Saharan Africa,2019,1,465,,1265985.0,0.79
+MU,Mauritius,Sub-Saharan Africa,2020,7,538,,1266014.0,5.529
+MU,Mauritius,Sub-Saharan Africa,2021,9,578,2,1266334.0,7.107
+MU,Mauritius,Sub-Saharan Africa,2022,14,574,,1262523.0,11.089
+MU,Mauritius,Sub-Saharan Africa,2023,24,487,,1248647.0,19.221
+MU,Mauritius,Sub-Saharan Africa,2024,25,612,2,1245779.0,20.068
+MU,Mauritius,Sub-Saharan Africa,2025,16,507,3,1243741.0,12.864
+MA,Morocco,North Africa,2015,113,6048,3,34607588.0,3.265
+MA,Morocco,North Africa,2016,165,7229,10,35023457.0,4.711
+MA,Morocco,North Africa,2017,185,8289,6,35446392.0,5.219
+MA,Morocco,North Africa,2018,222,9316,12,35839760.0,6.194
+MA,Morocco,North Africa,2019,243,10859,16,36210898.0,6.711
+MA,Morocco,North Africa,2020,264,14083,10,36584208.0,7.216
+MA,Morocco,North Africa,2021,301,14839,25,36954442.0,8.145
+MA,Morocco,North Africa,2022,372,16413,31,37329064.0,9.965
+MA,Morocco,North Africa,2023,518,18941,34,37712505.0,13.735
+MA,Morocco,North Africa,2024,680,22462,46,38081173.0,17.857
+MA,Morocco,North Africa,2025,816,26688,71,38430770.0,21.233
+MZ,Mozambique,Sub-Saharan Africa,2015,,396,,26547572.0,
+MZ,Mozambique,Sub-Saharan Africa,2016,,483,,27337105.0,
+MZ,Mozambique,Sub-Saharan Africa,2017,,557,,28166393.0,
+MZ,Mozambique,Sub-Saharan Africa,2018,,654,,29018644.0,
+MZ,Mozambique,Sub-Saharan Africa,2019,1,706,,29884380.0,0.033
+MZ,Mozambique,Sub-Saharan Africa,2020,1,973,,30783688.0,0.032
+MZ,Mozambique,Sub-Saharan Africa,2021,3,1183,1,31707800.0,0.095
+MZ,Mozambique,Sub-Saharan Africa,2022,1,1154,,32656246.0,0.031
+MZ,Mozambique,Sub-Saharan Africa,2023,1,1212,,33635160.0,0.03
+MZ,Mozambique,Sub-Saharan Africa,2024,2,1343,,34631766.0,0.058
+MZ,Mozambique,Sub-Saharan Africa,2025,1,1536,,35631653.0,0.028
+NA,Namibia,Sub-Saharan Africa,2015,2,388,,2374300.0,0.842
+NA,Namibia,Sub-Saharan Africa,2016,1,428,,2439213.0,0.41
+NA,Namibia,Sub-Saharan Africa,2017,,473,,2506853.0,
+NA,Namibia,Sub-Saharan Africa,2018,2,561,,2577327.0,0.776
+NA,Namibia,Sub-Saharan Africa,2019,,572,,2650494.0,
+NA,Namibia,Sub-Saharan Africa,2020,2,703,1,2728762.0,0.733
+NA,Namibia,Sub-Saharan Africa,2021,8,791,1,2810548.0,2.846
+NA,Namibia,Sub-Saharan Africa,2022,3,769,2,2889662.0,1.038
+NA,Namibia,Sub-Saharan Africa,2023,7,829,2,2963095.0,2.362
+NA,Namibia,Sub-Saharan Africa,2024,8,866,1,3030131.0,2.64
+NA,Namibia,Sub-Saharan Africa,2025,18,1063,,3092816.0,5.82
+NE,Niger,Sub-Saharan Africa,2015,1,185,,19939498.0,0.05
+NE,Niger,Sub-Saharan Africa,2016,1,211,,20685753.0,0.048
+NE,Niger,Sub-Saharan Africa,2017,,265,,21435446.0,
+NE,Niger,Sub-Saharan Africa,2018,,263,,22188069.0,
+NE,Niger,Sub-Saharan Africa,2019,,323,,22947757.0,
+NE,Niger,Sub-Saharan Africa,2020,,334,,23717613.0,
+NE,Niger,Sub-Saharan Africa,2021,,363,,24502140.0,
+NE,Niger,Sub-Saharan Africa,2022,1,454,,25311973.0,0.04
+NE,Niger,Sub-Saharan Africa,2023,,453,,26159867.0,
+NE,Niger,Sub-Saharan Africa,2024,2,682,,27032412.0,0.074
+NE,Niger,Sub-Saharan Africa,2025,1,762,,27917831.0,0.036
+NG,Nigeria,Sub-Saharan Africa,2015,41,16204,,190671878.0,0.215
+NG,Nigeria,Sub-Saharan Africa,2016,44,17908,1,195443700.0,0.225
+NG,Nigeria,Sub-Saharan Africa,2017,56,21379,4,200254579.0,0.28
+NG,Nigeria,Sub-Saharan Africa,2018,51,25163,3,204938755.0,0.249
+NG,Nigeria,Sub-Saharan Africa,2019,112,30277,7,209485641.0,0.535
+NG,Nigeria,Sub-Saharan Africa,2020,115,37919,15,213996181.0,0.537
+NG,Nigeria,Sub-Saharan Africa,2021,188,40376,17,218529286.0,0.86
+NG,Nigeria,Sub-Saharan Africa,2022,249,41615,36,223150896.0,1.116
+NG,Nigeria,Sub-Saharan Africa,2023,303,46362,38,227882945.0,1.33
+NG,Nigeria,Sub-Saharan Africa,2024,543,56960,77,232679478.0,2.334
+NG,Nigeria,Sub-Saharan Africa,2025,740,73260,65,237527782.0,3.115
+RW,Rwanda,Sub-Saharan Africa,2015,,439,,11640022.0,
+RW,Rwanda,Sub-Saharan Africa,2016,3,465,,11919183.0,0.252
+RW,Rwanda,Sub-Saharan Africa,2017,,531,,12202060.0,
+RW,Rwanda,Sub-Saharan Africa,2018,1,633,1,12487996.0,0.08
+RW,Rwanda,Sub-Saharan Africa,2019,5,734,2,12776103.0,0.391
+RW,Rwanda,Sub-Saharan Africa,2020,5,1100,1,13065837.0,0.383
+RW,Rwanda,Sub-Saharan Africa,2021,7,1381,2,13355260.0,0.524
+RW,Rwanda,Sub-Saharan Africa,2022,12,1385,2,13651030.0,0.879
+RW,Rwanda,Sub-Saharan Africa,2023,12,1711,3,13954471.0,0.86
+RW,Rwanda,Sub-Saharan Africa,2024,11,2184,1,14256567.0,0.772
+RW,Rwanda,Sub-Saharan Africa,2025,28,2637,4,14569341.0,1.922
+ST,Sao Tome and Principe,Sub-Saharan Africa,2015,,10,,200291.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2016,,18,,203689.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2017,,6,,206970.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2018,,14,,210187.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2019,,13,,213392.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2020,,18,,217435.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2021,,26,,221961.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2022,,30,,226305.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2023,,38,,230871.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2024,,38,,235536.0,
+ST,Sao Tome and Principe,Sub-Saharan Africa,2025,,40,,240254.0,
+SN,Senegal,Sub-Saharan Africa,2015,1,1524,,14593331.0,0.069
+SN,Senegal,Sub-Saharan Africa,2016,1,1527,,15034521.0,0.067
+SN,Senegal,Sub-Saharan Africa,2017,3,1868,,15475002.0,0.194
+SN,Senegal,Sub-Saharan Africa,2018,10,1901,,15914498.0,0.628
+SN,Senegal,Sub-Saharan Africa,2019,6,1978,,16352922.0,0.367
+SN,Senegal,Sub-Saharan Africa,2020,19,2240,,16789219.0,1.132
+SN,Senegal,Sub-Saharan Africa,2021,7,2285,1,17220867.0,0.406
+SN,Senegal,Sub-Saharan Africa,2022,13,2386,2,17651103.0,0.736
+SN,Senegal,Sub-Saharan Africa,2023,24,2642,3,18077573.0,1.328
+SN,Senegal,Sub-Saharan Africa,2024,31,2647,2,18501984.0,1.675
+SN,Senegal,Sub-Saharan Africa,2025,36,3157,1,18931966.0,1.902
+SC,Seychelles,Sub-Saharan Africa,2015,,42,,93419.0,
+SC,Seychelles,Sub-Saharan Africa,2016,,57,,94677.0,
+SC,Seychelles,Sub-Saharan Africa,2017,,40,,95843.0,
+SC,Seychelles,Sub-Saharan Africa,2018,,46,,96762.0,
+SC,Seychelles,Sub-Saharan Africa,2019,,48,,97625.0,
+SC,Seychelles,Sub-Saharan Africa,2020,,84,,98462.0,
+SC,Seychelles,Sub-Saharan Africa,2021,,93,,99258.0,
+SC,Seychelles,Sub-Saharan Africa,2022,,65,,119878.0,
+SC,Seychelles,Sub-Saharan Africa,2023,,68,,119773.0,
+SC,Seychelles,Sub-Saharan Africa,2024,,93,,121354.0,
+SC,Seychelles,Sub-Saharan Africa,2025,2,102,,122730.0,16.296
+SL,Sierra Leone,Sub-Saharan Africa,2015,,154,,7037655.0,
+SL,Sierra Leone,Sub-Saharan Africa,2016,,197,,7205328.0,
+SL,Sierra Leone,Sub-Saharan Africa,2017,,186,,7379299.0,
+SL,Sierra Leone,Sub-Saharan Africa,2018,,183,,7554563.0,
+SL,Sierra Leone,Sub-Saharan Africa,2019,,202,,7731991.0,
+SL,Sierra Leone,Sub-Saharan Africa,2020,,301,,7912558.0,
+SL,Sierra Leone,Sub-Saharan Africa,2021,,365,,8094602.0,
+SL,Sierra Leone,Sub-Saharan Africa,2022,,422,,8276807.0,
+SL,Sierra Leone,Sub-Saharan Africa,2023,,455,,8460512.0,
+SL,Sierra Leone,Sub-Saharan Africa,2024,,532,,8642022.0,
+SL,Sierra Leone,Sub-Saharan Africa,2025,2,762,1,8819794.0,0.227
+SO,Somalia,Sub-Saharan Africa,2015,,33,,13806963.0,
+SO,Somalia,Sub-Saharan Africa,2016,,36,,14348740.0,
+SO,Somalia,Sub-Saharan Africa,2017,,83,,14916629.0,
+SO,Somalia,Sub-Saharan Africa,2018,1,89,,15452487.0,0.065
+SO,Somalia,Sub-Saharan Africa,2019,1,111,1,16030971.0,0.062
+SO,Somalia,Sub-Saharan Africa,2020,,168,,16651191.0,
+SO,Somalia,Sub-Saharan Africa,2021,,223,,17271431.0,
+SO,Somalia,Sub-Saharan Africa,2022,4,417,,17801897.0,0.225
+SO,Somalia,Sub-Saharan Africa,2023,8,569,3,18358615.0,0.436
+SO,Somalia,Sub-Saharan Africa,2024,4,784,1,19009151.0,0.21
+SO,Somalia,Sub-Saharan Africa,2025,12,1139,4,19654739.0,0.611
+ZA,South Africa,Sub-Saharan Africa,2015,60,24007,5,56723537.0,1.058
+ZA,South Africa,Sub-Saharan Africa,2016,73,25712,6,57259551.0,1.275
+ZA,South Africa,Sub-Saharan Africa,2017,88,26316,6,57635162.0,1.527
+ZA,South Africa,Sub-Saharan Africa,2018,121,26917,10,58613001.0,2.064
+ZA,South Africa,Sub-Saharan Africa,2019,134,29079,14,59587885.0,2.249
+ZA,South Africa,Sub-Saharan Africa,2020,218,32556,27,60562381.0,3.6
+ZA,South Africa,Sub-Saharan Africa,2021,218,34652,28,61502603.0,3.545
+ZA,South Africa,Sub-Saharan Africa,2022,265,35089,39,62378410.0,4.248
+ZA,South Africa,Sub-Saharan Africa,2023,305,35559,45,63212384.0,4.825
+ZA,South Africa,Sub-Saharan Africa,2024,390,39602,48,64007187.0,6.093
+ZA,South Africa,Sub-Saharan Africa,2025,530,43885,64,64747319.0,8.186
+SS,South Sudan,Sub-Saharan Africa,2015,,32,,11107561.0,
+SS,South Sudan,Sub-Saharan Africa,2016,,35,,10830102.0,
+SS,South Sudan,Sub-Saharan Africa,2017,,50,,10259154.0,
+SS,South Sudan,Sub-Saharan Africa,2018,,46,,10122977.0,
+SS,South Sudan,Sub-Saharan Africa,2019,,62,,10423384.0,
+SS,South Sudan,Sub-Saharan Africa,2020,,101,,10698467.0,
+SS,South Sudan,Sub-Saharan Africa,2021,,145,,10865780.0,
+SS,South Sudan,Sub-Saharan Africa,2022,1,229,,11021177.0,0.091
+SS,South Sudan,Sub-Saharan Africa,2023,,159,,11483374.0,
+SS,South Sudan,Sub-Saharan Africa,2024,,206,,11943408.0,
+SS,South Sudan,Sub-Saharan Africa,2025,2,305,1,12188788.0,0.164
+SD,Sudan,Sub-Saharan Africa,2015,13,1328,,40024431.0,0.325
+SD,Sudan,Sub-Saharan Africa,2016,14,1507,,41259892.0,0.339
+SD,Sudan,Sub-Saharan Africa,2017,19,1770,1,42714306.0,0.445
+SD,Sudan,Sub-Saharan Africa,2018,27,1841,4,44230596.0,0.61
+SD,Sudan,Sub-Saharan Africa,2019,22,2090,1,45548175.0,0.483
+SD,Sudan,Sub-Saharan Africa,2020,26,2474,3,46789231.0,0.556
+SD,Sudan,Sub-Saharan Africa,2021,36,2976,4,48066924.0,0.749
+SD,Sudan,Sub-Saharan Africa,2022,18,3187,2,49383346.0,0.364
+SD,Sudan,Sub-Saharan Africa,2023,36,3068,6,50042791.0,0.719
+SD,Sudan,Sub-Saharan Africa,2024,21,3224,2,50448963.0,0.416
+SD,Sudan,Sub-Saharan Africa,2025,47,4081,5,51662147.0,0.91
+TZ,Tanzania,Sub-Saharan Africa,2015,1,1905,,52020962.0,0.019
+TZ,Tanzania,Sub-Saharan Africa,2016,,2079,,53824013.0,
+TZ,Tanzania,Sub-Saharan Africa,2017,1,2275,,55652890.0,0.018
+TZ,Tanzania,Sub-Saharan Africa,2018,1,2536,,57437145.0,0.017
+TZ,Tanzania,Sub-Saharan Africa,2019,3,2912,,59174891.0,0.051
+TZ,Tanzania,Sub-Saharan Africa,2020,4,3433,1,60972798.0,0.066
+TZ,Tanzania,Sub-Saharan Africa,2021,6,3955,,62830412.0,0.095
+TZ,Tanzania,Sub-Saharan Africa,2022,8,4678,2,64711821.0,0.124
+TZ,Tanzania,Sub-Saharan Africa,2023,17,5321,1,66617606.0,0.255
+TZ,Tanzania,Sub-Saharan Africa,2024,19,6492,3,68560157.0,0.277
+TZ,Tanzania,Sub-Saharan Africa,2025,41,8281,3,70545865.0,0.581
+TG,Togo,Sub-Saharan Africa,2015,,294,,7071502.0,
+TG,Togo,Sub-Saharan Africa,2016,,317,,7200884.0,
+TG,Togo,Sub-Saharan Africa,2017,,336,,7324386.0,
+TG,Togo,Sub-Saharan Africa,2018,,381,,7458206.0,
+TG,Togo,Sub-Saharan Africa,2019,,435,,7619925.0,
+TG,Togo,Sub-Saharan Africa,2020,1,474,,7788054.0,0.128
+TG,Togo,Sub-Saharan Africa,2021,,636,,7936176.0,
+TG,Togo,Sub-Saharan Africa,2022,1,691,1,8068616.0,0.124
+TG,Togo,Sub-Saharan Africa,2023,1,762,1,8223850.0,0.122
+TG,Togo,Sub-Saharan Africa,2024,,856,,8406558.0,
+TG,Togo,Sub-Saharan Africa,2025,1,1075,,8591626.0,0.116
+TN,Tunisia,North Africa,2015,195,8208,10,11402264.0,17.102
+TN,Tunisia,North Africa,2016,229,9327,11,11528674.0,19.864
+TN,Tunisia,North Africa,2017,294,9670,11,11650498.0,25.235
+TN,Tunisia,North Africa,2018,248,9101,9,11765514.0,21.079
+TN,Tunisia,North Africa,2019,248,8885,22,11875081.0,20.884
+TN,Tunisia,North Africa,2020,260,9359,26,11974057.0,21.714
+TN,Tunisia,North Africa,2021,241,10643,26,12048622.0,20.002
+TN,Tunisia,North Africa,2022,343,11173,20,12119334.0,28.302
+TN,Tunisia,North Africa,2023,377,11415,33,12200431.0,30.901
+TN,Tunisia,North Africa,2024,390,12436,26,12277109.0,31.766
+TN,Tunisia,North Africa,2025,464,13601,34,12348573.0,37.575
+UG,Uganda,Sub-Saharan Africa,2015,,1855,,37531446.0,
+UG,Uganda,Sub-Saharan Africa,2016,1,1986,,38799152.0,0.026
+UG,Uganda,Sub-Saharan Africa,2017,4,2242,1,40177388.0,0.1
+UG,Uganda,Sub-Saharan Africa,2018,5,2459,,41565831.0,0.12
+UG,Uganda,Sub-Saharan Africa,2019,8,2677,2,42999637.0,0.186
+UG,Uganda,Sub-Saharan Africa,2020,7,3310,,44457152.0,0.157
+UG,Uganda,Sub-Saharan Africa,2021,11,3927,1,45910930.0,0.24
+UG,Uganda,Sub-Saharan Africa,2022,21,4157,5,47312719.0,0.444
+UG,Uganda,Sub-Saharan Africa,2023,24,5627,4,48656601.0,0.493
+UG,Uganda,Sub-Saharan Africa,2024,42,6623,4,50015092.0,0.84
+UG,Uganda,Sub-Saharan Africa,2025,67,8210,10,51384894.0,1.304
+ZM,Zambia,Sub-Saharan Africa,2015,,530,,16399089.0,
+ZM,Zambia,Sub-Saharan Africa,2016,2,649,,16914423.0,0.118
+ZM,Zambia,Sub-Saharan Africa,2017,,763,,17441320.0,
+ZM,Zambia,Sub-Saharan Africa,2018,,816,,17973569.0,
+ZM,Zambia,Sub-Saharan Africa,2019,3,974,,18513839.0,0.162
+ZM,Zambia,Sub-Saharan Africa,2020,2,1255,1,19059395.0,0.105
+ZM,Zambia,Sub-Saharan Africa,2021,3,1466,,19603607.0,0.153
+ZM,Zambia,Sub-Saharan Africa,2022,4,1584,1,20152938.0,0.198
+ZM,Zambia,Sub-Saharan Africa,2023,11,2555,1,20723965.0,0.531
+ZM,Zambia,Sub-Saharan Africa,2024,7,2102,,21314956.0,0.328
+ZM,Zambia,Sub-Saharan Africa,2025,13,2973,1,21913874.0,0.593
+ZW,Zimbabwe,Sub-Saharan Africa,2015,,1047,,14399013.0,
+ZW,Zimbabwe,Sub-Saharan Africa,2016,,1043,,14600294.0,
+ZW,Zimbabwe,Sub-Saharan Africa,2017,5,1258,,14812482.0,0.338
+ZW,Zimbabwe,Sub-Saharan Africa,2018,,1226,,15034452.0,
+ZW,Zimbabwe,Sub-Saharan Africa,2019,3,1318,,15271368.0,0.196
+ZW,Zimbabwe,Sub-Saharan Africa,2020,2,1628,,15526888.0,0.129
+ZW,Zimbabwe,Sub-Saharan Africa,2021,3,1789,,15797210.0,0.19
+ZW,Zimbabwe,Sub-Saharan Africa,2022,7,1915,,16069056.0,0.436
+ZW,Zimbabwe,Sub-Saharan Africa,2023,7,1964,1,16340822.0,0.428
+ZW,Zimbabwe,Sub-Saharan Africa,2024,14,2205,2,16634373.0,0.842
+ZW,Zimbabwe,Sub-Saharan Africa,2025,28,3006,1,16950795.0,1.652
