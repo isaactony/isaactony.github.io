@@ -1,0 +1,107 @@
+chart,group,label,value,unit
+inflation-2026,,Jan,4.4,% a year
+inflation-2026,,Feb,4.3,% a year
+inflation-2026,,Mar,4.4,% a year
+inflation-2026,,Apr,5.6,% a year
+inflation-2026,,May,6.7,% a year
+inflation-2026,,Jun,6.4,% a year
+inflation-2026,,Jul,6.5,% a year
+inflation-2026,,Aug,6.6,% a year
+inflation-2026,,Sep,6.8,% a year
+inflation-2026,,Oct,7.3,% a year
+inflation-2026,,Nov,7.6,% a year
+inflation-2026,,Dec,7.7,% a year
+maize-output,President Ruto said,2022,38,million 90kg bags
+maize-output,President Ruto said,2025,72,million 90kg bags
+maize-output,,2018,44.6,million 90kg bags
+maize-output,,2019,44,million 90kg bags
+maize-output,,2020,42.1,million 90kg bags
+maize-output,,2021,36.7,million 90kg bags
+maize-output,,2022,34.2,million 90kg bags
+maize-output,,2023,47.6,million 90kg bags
+maize-output,,2024,44.8,million 90kg bags
+maize-output,,2025,45.8,million 90kg bags
+flour-price,When he took office (September 2022),President Ruto said,240,Ksh per 2kg
+flour-price,When he took office (September 2022),"Official average, sifted",180.8,Ksh per 2kg
+flour-price,Now,President Ruto said,150,Ksh per 2kg
+flour-price,Now,"Official average, Sept 2026",152,Ksh per 2kg
+fertiliser-price,,Price President Ruto cited,7500,Ksh per 50kg
+fertiliser-price,,"Apr 2022, earlier DAP subsidy",2800,Ksh per 50kg
+fertiliser-price,,Sept 2022,3500,Ksh per 50kg
+fertiliser-price,,Aug 2023,2500,Ksh per 50kg
+fertiliser-price,,Aug 2026,2000,Ksh per 50kg
+milk-price,When he took office (2022),President Ruto said,32,Ksh per litre
+milk-price,When he took office (2022),"Official average, 2022",47.2,Ksh per litre
+milk-price,Now,President Ruto said,55,Ksh per litre
+milk-price,Now,"Official average, 2025",49.58,Ksh per litre
+milk-ranking,,Kenya,6.97,million tonnes
+milk-ranking,,Egypt,6.17,million tonnes
+milk-ranking,,Sudan,4.57,million tonnes
+milk-ranking,,Tanzania,4.4,million tonnes
+milk-ranking,,South Africa,3.88,million tonnes
+coffee-price,Before,31 December (60 to 70),65,Ksh per kg cherry
+coffee-price,Before,"8 October, national average",78.99,Ksh per kg cherry
+coffee-price,Now,31 December (120 to 130),125,Ksh per kg cherry
+coffee-price,Now,"8 October, national average",114.17,Ksh per kg cherry
+cane-output,,2021,223,thousand hectares
+cane-output,,2022,242.5,thousand hectares
+cane-output,,2023,259,thousand hectares
+cane-output,,2024,293.3,thousand hectares
+cane-output,,2025 (provisional),283.6,thousand hectares
+debt-line,,June 2019,5.81,Ksh trillion
+debt-line,,June 2020,6.69,Ksh trillion
+debt-line,,June 2021,7.7,Ksh trillion
+debt-line,,June 2022,8.63,Ksh trillion
+debt-line,,September 2022,8.7,Ksh trillion
+debt-line,,June 2023,10.28,Ksh trillion
+debt-line,,June 2024,10.58,Ksh trillion
+debt-line,,June 2025,11.81,Ksh trillion
+debt-line,,June 2026,13.01,Ksh trillion
+debt-line,,September 2026,13.53,Ksh trillion
+debt-pace,,President Ruto said,25,Ksh trillion
+debt-pace,,"My estimate, 18% a year",17.8,Ksh trillion
+debt-pace,,"Actual debt, Sept 2026",13.53,Ksh trillion
+reserves,When he took office,President Ruto said,5.7,US$ billion
+reserves,When he took office,"Central Bank, 29 Sept 2022",7.42,US$ billion
+reserves,Now,President Ruto said,14.7,US$ billion
+reserves,Now,"Central Bank, 23 Dec 2026",13.36,US$ billion
+budget,,Original budget,3.34,Ksh trillion
+budget,,If cut by Ksh300bn,3.04,Ksh trillion
+budget,,Revised budget,3.37,Ksh trillion
+budget,,Actually spent,3.22,Ksh trillion
+shilling,,29 September 2022,120.7,Ksh per US$
+shilling,,June 2023,140.5,Ksh per US$
+shilling,,25 January 2024,160.8,Ksh per US$
+shilling,,23 December 2026,130.3,Ksh per US$
+policy-rate,,When he was sworn in,7.5,%
+policy-rate,,"Peak, from February 2024",13,%
+policy-rate,,December 2026,8.75,%
+real-pay,,2022,-3.2,% change
+real-pay,,2023,-4.1,% change
+real-pay,,2024,-0.3,% change
+real-pay,,2025,2,% change
+jobs-claims,"Housing, markets and hostels",President Ruto said,1100000,people
+jobs-claims,"Housing, markets and hostels",State-commissioned survey,640442,people
+jobs-claims,Work abroad,President Ruto said,700000,people
+jobs-claims,Work abroad,"Placements, government count",701481,people
+jobs-claims,Digital work (no independent count found),President Ruto said,350000,people
+jobs-claims,NYOTA business grants,President Ruto said,133000,people
+jobs-claims,NYOTA business grants,"World Bank, June 2026",121800,people
+nssf,,December 2022,308,Ksh billion
+nssf,,December 2023,328,Ksh billion
+nssf,,Mid-2024,402,Ksh billion
+nssf,,June 2025,558,Ksh billion
+nssf,,November 2026,850,Ksh billion
+nssf,,"President Ruto, 31 December 2026",870,Ksh billion
+teachers,,Hired on permanent terms,56000,teachers
+teachers,,Hired as interns,44000,teachers
+teachers,,"Still needed, July 2026",84573,teachers
+classrooms,,"President Ruto, 31 December",26000,classrooms
+classrooms,,"Education minister, 29 December",23000,classrooms
+protest-deaths,,Under investigation,46,cases
+protest-deaths,,Closed,9,cases
+protest-deaths,,With public prosecutors,3,cases
+protest-deaths,,Under legal review,1,cases
+protest-deaths,,In court,3,cases
+health-cover,,Registered,30.13,million people
+health-cover,,Actively contributing,4.78,million people
